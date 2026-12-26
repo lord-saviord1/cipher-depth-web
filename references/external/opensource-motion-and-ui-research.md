@@ -68,7 +68,7 @@ The root LICENSE was inspected and is MIT with an explicit scope notice: it cove
 - **curve-gallary**: a Three.js gallery places image planes along exported Blender curves and changes the path with buttons; camera progress follows input and focused objects scale forward. Transfer the concept of a navigable visual path only when users benefit from exploratory browsing. The source uses wheel/touch/pointer observation and a perpetual render loop, which need careful accessibility/performance adaptation.
 - **Creative-Clutter**: GSAP Flip animates a collection of objects between chaos, cleanup and notebook arrangements. This demonstrates that a page's layout can be an interaction state, not just a fixed grid. Preserve readable object labels, deterministic arrangement, semantic order and mobile layout.
 
-All selected Animmaster repositories still have no declared repository licence surfaced in metadata. Treat them as inspiration only until the owner provides terms or a compatible licence is verified.
+Licence and reuse status must be checked per repository and per asset. This research note does not claim that the repository owner granted a private permission or agreement. Public visibility, attribution and permission to copy code are distinct questions.
 
 
 
@@ -103,6 +103,7 @@ These examples reinforce the rule: route architecture follows the actual content
 6. Keep external repositories as research inputs; do not mirror code into this skill.
 7. Add a technique to a playbook only with use cases, failure modes, accessibility, responsive and performance requirements.
 8. Do not claim visual inspection without viewing rendered output.
+9. Every reusable technique entry must include a clickable source URL, exact repository path/file where known, inspection status, licence/reuse status and a clear statement of whether code was reused or independently authored. Do not publish private comments or imply an agreement that has not been established.
 
 ## 5. Further research queue
 
