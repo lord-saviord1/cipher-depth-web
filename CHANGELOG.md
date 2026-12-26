@@ -42,7 +42,7 @@
 ## Unreleased — Creative motion research and procedural media
 - Clarified that the Animmaster search result of 86 is not a verified complete inventory: a profile snapshot showed 90, leaving four entries to reconcile.
 - Expanded the research mandate from selected examples to a tracked, account-wide inventory and staged source review of every accessible repository.
-- Recorded the maintainer's permission for independent recreation of techniques from the friend's repositories, while prohibiting verbatim code and unverified third-party asset reuse.
+- Clarified that external repositories are research references; source attribution, licence status, code reuse and any private permission are recorded as separate facts. No private agreement is asserted.
 - Added a code-generated audiovisual production capability for original procedural scenes, rendered video, and optional synthesized sound when supplied media is unavailable.
 - Added media strategy to cross-niche composition so the agent chooses between CSS/SVG/Canvas/WebGL, code-generated video, procedural audio, image generation and real capture based on the brief and available tools.
 - Claude Directory remains an ecosystem taxonomy and research reference only; its projects and assets are not to be copied.
@@ -61,3 +61,11 @@
 - Added original motion recipes and a multi-model 3D configurator recipe; no third-party code or assets were copied.
 - Expanded industry playbook examples with food/FMCG, ecommerce, entertainment, creator tools, travel, furniture, architecture, non-profit and real-estate site structures.
 - The account-wide profile inventory remains unresolved: the cached profile snapshot showed 90 while connector search returned 86.
+
+
+## Unreleased — Material-led transitions and source provenance
+- Added a source-attribution/provenance standard so every reusable technique points to its repository, file and evidence status without implying permission or code reuse.
+- Added ASCII glyph-field route transitions as distinct from ASCII loaders.
+- Added a folding-paper route handoff as a new material-led transition, with exact source marked unknown until the visual reference is identified.
+- Added water-droplet refraction and moving-light recipes, grounded in the inspected Animmaster water-effect shader.
+- Added a tiled flip-field recipe and clarified that tile flipping is not the same effect as a continuous folding-paper transition.
