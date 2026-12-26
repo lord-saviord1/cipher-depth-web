@@ -17,3 +17,19 @@ Use authentic product/people/place assets where possible. Establish crop, lighti
 
 ## Responsive art direction
 Recompose, do not merely shrink. Change crop, ordering, type scale, object placement and interaction model for mobile. Remove or simplify effects that consume space or compute. Check landscape and intermediate widths, not just one phone size.
+
+## Good vs poor examples
+**Good — consumer product:** a real package render is the hero focal point; one flavour colour is used as a controlled accent; the benefit and purchase path remain obvious; mobile moves the object below the copy and preserves its scale.
+
+**Poor — consumer product:** several floating bottles, multiple gradients, a noisy particle field and ghost typography compete with a tiny product name; the actual package is inaccurate.
+
+**Good — fintech:** restrained palette roles, strong numeric hierarchy, readable fee explanations, visible security information and a clear primary action.
+
+**Poor — fintech:** neon glow, fake balances, vague "bank-grade" claims, illegible legal copy and animated numbers that imply real account data.
+
+**Good — editorial:** typography, whitespace and image sequencing create pace while navigation and reading remain predictable.
+
+**Poor — editorial:** oversized type covers body copy, scroll is hijacked and decorative transitions hide the next section.
+
+## Required output
+Translate these decisions into `templates/art-direction.md` before implementation. Avoid selecting effects before the project's purpose and audience are known.
