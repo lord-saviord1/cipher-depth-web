@@ -15,7 +15,7 @@ Cipher Depth Web is a modular skill for interviewing, researching, planning, des
 Start with SKILL.md and follow the single canonical process in core/workflow.md.
 
 ## Repository map
-- core/ — autonomous build contract, cross-niche composition, user-project pattern learning, canonical workflow, discovery and experience classification.
+- core/ — canonical workflow, autonomous build contract, cross-niche composition, evidence-based knowledge ingestion, visual review checkpoints, user-project pattern learning and discovery.
 - templates/ — required project brief and art-direction artefacts.
 - playbooks/ and visual-playbooks/ — industry-specific user journeys, content, trust and visual decisions.
 - design/ — visual systems, composition, typography, motion and interaction.
@@ -40,6 +40,10 @@ The distributable package uses an explicit allowlist. See DISTRIBUTION.md. Maint
 
 ## Current status
 The workflow, templates, cross-niche composition logic, autonomous build contract, capability preflight, starter implementations, measurable quality gates and selected reference analyses have been expanded. They still require execution tests and fresh-account blind testing. Authored examples are not automatically runtime-verified.
+
+## Research and iterative visual review
+
+Cipher Depth Web learns from raw source code, live websites, technical documentation, research papers, engineering reports and design/development articles. Findings are curated into evidence-backed mechanisms, decision rules, implementation recipes and tests rather than collected as unfiltered links. Visual work is shared at meaningful checkpoints—direction, structure, first implementation, responsive review and final validation—and can be revised through repeated feedback loops. See [knowledge ingestion and curation](core/knowledge-ingestion-and-curation.md) and [visual review checkpoints](core/visual-review-checkpoints.md).
 
 ## Creative motion and media production
 
