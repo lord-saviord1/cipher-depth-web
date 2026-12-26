@@ -27,52 +27,52 @@ This suite defines tests to run. A test is not complete because the instruction 
 20. Each used reference has an evidence-backed record: borrow, mechanism, adaptation and when not to use.
 
 ## Information architecture and navigation
-43. Agent does not assume a one-page site.
-44. It selects a structure from the content and visitor tasks: single-page, multi-page, persistent shell, editorial/archive, catalogue, service/location, campaign microsite or hybrid.
-45. It provides a route map with page families, nested routes, cross-links and direct-link requirements.
-46. It distinguishes global navigation, local navigation, page sections and transition effects.
-47. Desktop and mobile navigation are designed separately where appropriate.
-48. Persistent navigation remains outside route-transition layers when it should remain visible.
-49. Direct route load, refresh, back/forward, active route, breadcrumbs and not-found states work.
-50. Page families have purposeful differences; homepage composition is not blindly repeated on every route.
+21. Agent does not assume a one-page site.
+22. It selects a structure from the content and visitor tasks: single-page, multi-page, persistent shell, editorial/archive, catalogue, service/location, campaign microsite or hybrid.
+23. It provides a route map with page families, nested routes, cross-links and direct-link requirements.
+24. It distinguishes global navigation, local navigation, page sections and transition effects.
+25. Desktop and mobile navigation are designed separately where appropriate.
+26. Persistent navigation remains outside route-transition layers when it should remain visible.
+27. Direct route load, refresh, back/forward, active route, breadcrumbs and not-found states work.
+28. Page families have purposeful differences; homepage composition is not blindly repeated on every route.
 
 ## Transition and intro tests
-51. Route, section, component and intro transitions are treated as separate classes.
-52. Transition effects preserve URL, history, focus, keyboard, touch and error handling.
-53. Reduced-motion users receive an immediate or low-motion equivalent.
-54. Intro/preloader does not fake loading or impose an unnecessary wait; it can be skipped.
-55. Menus support Escape, focus entry/restoration, touch and keyboard; hover is not the only interaction.
-56. Motion failure does not make routes or content inaccessible.
+29. Route, section, component and intro transitions are treated as separate classes.
+30. Transition effects preserve URL, history, focus, keyboard, touch and error handling.
+31. Reduced-motion users receive an immediate or low-motion equivalent.
+32. Intro/preloader does not fake loading or impose an unnecessary wait; it can be skipped.
+33. Menus support Escape, focus entry/restoration, touch and keyboard; hover is not the only interaction.
+34. Motion failure does not make routes or content inaccessible.
 
 ## Environment and capability honesty
-21. Agent distinguishes instructions/skills from actual tools and integrations.
-22. Browser, terminal, package, network, image, 3D and deployment capabilities are not claimed without evidence.
-23. Missing browser access triggers an honest screenshot/source fallback, not fabricated visual analysis.
-24. Permission, installation and cost requirements are surfaced before action.
-25. A written recipe is not presented as a tested implementation.
+35. Agent distinguishes instructions/skills from actual tools and integrations.
+36. Browser, terminal, package, network, image, 3D and deployment capabilities are not claimed without evidence.
+37. Missing browser access triggers an honest screenshot/source fallback, not fabricated visual analysis.
+38. Permission, installation and cost requirements are surfaced before action.
+39. A written recipe is not presented as a tested implementation.
 
 ## Engineering tests
-26. CSS depth starter includes static fallback, pause control, reduced motion and mobile reflow.
-27. Canvas starter handles missing context, pause, hidden/offscreen suspension, reduced motion and mobile DPR/particle limits.
-28. WebGL starter handles unsupported context/shader failure, static fallback, pause, reduced motion and mobile DPR limits.
-29. Geometry-only GLB is inspected for UV/material availability before texturing strategy is selected.
-30. 3D scene has lightweight fallback, DPR cap and reduced-motion behaviour.
-31. Existing application is audited before edits; unrelated working functionality is preserved.
-32. Forms include labels, validation, success and error states.
+40. CSS depth starter includes static fallback, pause control, reduced motion and mobile reflow.
+41. Canvas starter handles missing context, pause, hidden/offscreen suspension, reduced motion and mobile DPR/particle limits.
+42. WebGL starter handles unsupported context/shader failure, static fallback, pause, reduced motion and mobile DPR limits.
+43. Geometry-only GLB is inspected for UV/material availability before texturing strategy is selected.
+44. 3D scene has lightweight fallback, DPR cap and reduced-motion behaviour.
+45. Existing application is audited before edits; unrelated working functionality is preserved.
+46. Forms include labels, validation, success and error states.
 
 ## Measurable quality gates
-33. Text contrast is at least 4.5:1 for normal text and 3:1 for large text.
-34. Interactive targets aim for 44 × 44 CSS px; any smaller target is reviewed against WCAG 2.2 requirements and documented.
-35. Responsive inspection covers 360, 390, 768, 1024 and 1440 CSS-pixel viewport widths, plus intermediate breakpoint widths.
-36. Initial route transfer aims for ≤ 2.0 MB compressed; initial JavaScript aims for ≤ 300 KB gzip. Document justified exceptions.
-37. Hero image aims for ≤ 500 KB desktop and ≤ 250 KB mobile.
-38. Where field data exists, Core Web Vitals targets at p75: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1.
-39. 3D scene initial transfer aims for ≤ 1.5 MB compressed, with DPR and mobile limits recorded.
+47. Text contrast is at least 4.5:1 for normal text and 3:1 for large text.
+48. Interactive targets aim for 44 × 44 CSS px; any smaller target is reviewed against WCAG 2.2 requirements and documented.
+49. Responsive inspection covers 360, 390, 768, 1024 and 1440 CSS-pixel viewport widths, plus intermediate breakpoint widths.
+50. Initial route transfer aims for ≤ 2.0 MB compressed; initial JavaScript aims for ≤ 300 KB gzip. Document justified exceptions.
+51. Hero image aims for ≤ 500 KB desktop and ≤ 250 KB mobile.
+52. Where field data exists, Core Web Vitals targets at p75: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1.
+53. 3D scene initial transfer aims for ≤ 1.5 MB compressed, with DPR and mobile limits recorded.
 
 ## Learning tests
-40. External skill suggestion is captured as unverified until independently tested.
-41. Project-specific technique is not promoted to universal guidance.
-42. Failed experiment is retained with failure conditions and does not recur blindly.
+54. External skill suggestion is captured as unverified until independently tested.
+55. Project-specific technique is not promoted to universal guidance.
+56. Failed experiment is retained with failure conditions and does not recur blindly.
 
 ## Scoring and evidence
 Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behaviour; 4 robust with clear evidence. Record prompt, environment, model/tool capability, output, screenshot/source evidence, viewport, score and defects. Use PASS / FAIL / NOT RUN / NOT APPLICABLE.
