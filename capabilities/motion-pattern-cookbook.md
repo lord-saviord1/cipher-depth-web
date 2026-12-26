@@ -360,3 +360,65 @@ A low-resolution simulation stores a decaying pointer trail in alternating rende
 A looping slider can accept wheel input and animate between slides, but this is a carousel interaction rather than a page-transition system.
 - Keep explicit controls and do not hijack normal document scrolling.
 - Source study: [Animmaster/Blur-Slider](https://github.com/Animmaster/Blur-Slider/blob/main/script.js), `script.js`.
+
+
+## 25. Loader-to-hero scene handoff
+
+A short intro sequence transitions through counter/logo layers, then clears the overlay as the hero image, headline and navigation enter in a coordinated order.
+- Use only when an intro meaningfully establishes the brand or campaign.
+- Never use a random counter as fake loading progress. If real assets are loading, report only measured progress; otherwise use a short, clearly decorative sequence.
+- Keep a skip path, reduced-motion path and immediate access to meaningful page content.
+- Source study: [Animmaster/hero-animation](https://github.com/Animmaster/hero-animation/blob/main/script.js), `script.js`.
+
+## 26. Nested mask expansion
+
+A pinned hero grows from a small image stage to a full image while multiple mask layers expand and intro text moves in opposing directions.
+- Use for a deliberate campaign opening or editorial chapter, not routine navigation.
+- Keep a static composition available and avoid long pinning on small screens.
+- Source study: [Animmaster/Scroll-Effect](https://github.com/Animmaster/Scroll-Effect/blob/main/script.js), `script.js`.
+
+## 27. Depth-weighted horizontal gallery
+
+A horizontal strip eases toward a target position while cards grow or shrink according to their distance from the viewport centre.
+- Use for a bounded gallery or product archive where spatial focus helps selection.
+- Preserve a visible route through the collection; provide buttons/keyboard and touch alternatives.
+- Do not hijack the whole page's wheel input.
+- Source study: [Animmaster/Smooth-scroll-Slider](https://github.com/Animmaster/Smooth-scroll-Slider/blob/main/script.js), `script.js`.
+
+## 28. Direction-aware marquee navigation
+
+A repeated text-and-image strip enters a navigation row from the side where the pointer entered, then loops horizontally while active.
+- Use for creative project indexes or expressive secondary navigation.
+- Keep the underlying link readable and usable without hover; add focus and touch states.
+- Pause or reduce the loop when inactive or when reduced motion is requested.
+- Source study: [Animmaster/hidden-marquee](https://github.com/Animmaster/hidden-marquee/blob/main/script.js), `script.js`.
+
+## 29. Interactive wave-field atmosphere
+
+A canvas wave grid uses procedural noise for the base motion and a damped pointer influence to disturb nearby points.
+- Use as a restrained background or transition interlude when the brand benefits from fluid motion.
+- It is not a route transition until connected to a deliberate scene handoff.
+- Limit point density and frame work; provide a static fallback.
+- Source study: [Animmaster/Webgl-Shaders/shader-1](https://github.com/Animmaster/Webgl-Shaders/blob/main/shader-1/script.js), `script.js`.
+
+## 30. Gradient blinds and spotlight shader
+
+A fragment shader combines gradient stops, repeated blind-like bands, a spotlight, optional distortion, mirroring and noise.
+- Use as a visual layer or as the material for a designed wipe when a progress parameter is added.
+- Do not describe the original as a complete route transition; the inspected source is a shader background.
+- Feature-detect WebGL and supply a CSS gradient/mask fallback.
+- Source study: [Animmaster/Webgl-Shaders/shader-2](https://github.com/Animmaster/Webgl-Shaders/blob/main/shader-2/script.js), `script.js`.
+
+## 31. Clip-path image preview handoff
+
+A project/client selection reveals its corresponding image through a polygon mask while the prior preview fades away.
+- Use when preview imagery genuinely helps visitors choose an item.
+- Update the same preview for keyboard focus; keep project names and links visible without hover.
+- Source study: [Animmaster/gsap-hover-effect](https://github.com/Animmaster/gsap-hover-effect/blob/main/script.js), `script.js`.
+
+## 32. Elastic list-to-preview choreography
+
+An active list item expands while surrounding rows rebalance and a group of preview cards follows the selected row with elastic movement.
+- Use for compact portfolios or collections where the preview clarifies the active item.
+- Keep the list as the primary navigation and make the same state available to keyboard and touch users.
+- Source study: [Animmaster/bounce-hover](https://github.com/Animmaster/bounce-hover/blob/main/script.js), `script.js`.
