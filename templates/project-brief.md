@@ -1,6 +1,6 @@
 # Project Brief
 
-> Complete before implementation. Replace prompts with project-specific facts. Mark genuinely unknown items as **OPEN — ask user**; do not silently invent them.
+> Complete before implementation. Replace prompts with project-specific facts. Mark genuinely unknown items as OPEN — ask user; do not silently invent them.
 
 ## 1. Project
 - Project / brand:
@@ -19,32 +19,48 @@
 - Secondary actions:
 - What should a visitor understand before acting?
 
-## 4. Content and structure
-- Required pages:
-- Required sections:
-- Products/services/content:
-- Available copy, photography, video, 3D models and brand assets:
-- Missing content/assets that need user input:
+## 4. Content and information architecture
+- Required content groups / entities:
+- Proposed page/route list:
+- Proposed route hierarchy and relationships:
+- Which pages need direct links, search indexing or shareable URLs:
+- Which content belongs in sections vs separate routes:
+- Expected future content growth:
+- Sitemap / route map:
+- Content that must be reachable from multiple routes:
 
-## 5. Functionality
+## 5. Navigation and page behaviour
+- Desktop navigation model: persistent top / sticky top / static / side rail / full-screen / drawer / mega-menu / contextual / other:
+- Mobile navigation model:
+- Header visibility and scroll behaviour:
+- Active route / breadcrumb / local navigation behaviour:
+- Menu open, close, dismissal and focus behaviour:
+- Page shell shared across routes:
+- Page-specific composition differences:
+- Route transition style, if any:
+- Section transition / scroll choreography, if any:
+- Intro or preloader purpose, duration and skip behaviour:
+- Browser history, deep-link and refresh requirements:
+
+## 6. Functionality
 - Required interactions:
 - Forms / booking / commerce / authentication / search / CMS / integrations:
 - Data or backend requirements:
 - What must be genuinely functional at delivery?
 
-## 6. Brand and references
+## 7. Brand and references
 - Existing identity and non-negotiables:
 - Desired tone/personality:
 - Reference URLs:
 - What the user likes/dislikes about each reference:
 
-## 7. Visual depth and 3D level
+## 8. Visual depth and 3D level
 - Selected level: none / CSS depth / Canvas 2D / Three.js or R3F / raw WebGL / recommend after trade-off
 - Why this level serves the goal:
 - Real asset available? ownership/licence confirmed?
 - Mobile and low-power fallback:
 
-## 8. Technical and delivery constraints
+## 9. Technical and delivery constraints
 - Existing stack:
 - Preferred stack or allowed changes:
 - Hosting/deployment:
@@ -52,14 +68,14 @@
 - Deadline/budget/integration constraints:
 - Accessibility, privacy, security or regulatory needs:
 
-## 9. Assumptions and open questions
+## 10. Assumptions and open questions
 - Explicit user-approved assumptions:
 - Discovery questions answered:
 - Discovery questions waived by user:
 - Remaining blockers:
 
-## 10. Acceptance criteria
-Write observable pass/fail statements. Include content, functionality, responsive, accessibility, performance and delivery criteria as applicable.
-- [ ] 
-- [ ] 
-- [ ] 
+## 11. Acceptance criteria
+Write observable pass/fail statements for content, route coverage, navigation, functionality, responsive behaviour, accessibility, performance and delivery.
+- [ ]
+- [ ]
+- [ ]
