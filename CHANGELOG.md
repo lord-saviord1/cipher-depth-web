@@ -53,3 +53,11 @@
 - Added host-specific skill/tool discovery rules so the portable core can operate across different AI accounts and runtimes.
 - Clarified that Claude Directory is a capability taxonomy/reference only and is not a dependency or a source for copied project files.
 - Added fallback and acceptance rules for environments with missing specialist skills, browser tools, image generation, media rendering or 3D tooling.
+
+
+## Unreleased — Expanded Animmaster research and reusable recipes
+- Added a tracked inventory of all 86 repositories surfaced by GitHub search, including the profile/search count discrepancy, coverage states and repositories still requiring deeper inspection.
+- Expanded selected source research into fluid pointer trails, clip-path chapter transitions, Lottie mascot motion, scroll-led text choreography, multi-model GLB configurators and multi-route site architectures.
+- Added original motion recipes and a multi-model 3D configurator recipe; no third-party code or assets were copied.
+- Expanded industry playbook examples with food/FMCG, ecommerce, entertainment, creator tools, travel, furniture, architecture, non-profit and real-estate site structures.
+- The account-wide profile inventory remains unresolved: the cached profile snapshot showed 90 while connector search returned 86.
