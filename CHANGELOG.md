@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Site architecture, navigation and motion research
+- Added information architecture guidance for single-page, multi-page, persistent-shell, editorial, catalogue, service/location, campaign and hybrid websites.
+- Added navigation planning for persistent headers, drawers, full-screen menus, side rails, mobile variants, route maps and deep links.
+- Added route, section, component, intro and preloader transition systems with accessibility and failure requirements.
+- Added practical motion recipes informed by source inspection of Animmaster experiments and pulkitxm repositories.
+- Added source and licence cautions; no third-party source/assets were copied into the skill.
+
 ## Unreleased — Autonomous composition and environment foundations
 - Added an autonomous build contract so the agent interviews from supplied evidence, makes routine decisions, builds when asked and escalates only consequential choices.
 - Added cross-niche composition logic so industry, visual language, interaction patterns and technical mechanisms can be combined by purpose rather than siloed by sector.
