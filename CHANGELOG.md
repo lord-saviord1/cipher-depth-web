@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased — Autonomous composition and environment foundations
+- Added an autonomous build contract so the agent interviews from supplied evidence, makes routine decisions, builds when asked and escalates only consequential choices.
+- Added cross-niche composition logic so industry, visual language, interaction patterns and technical mechanisms can be combined by purpose rather than siloed by sector.
+- Added environment/tool detection states, minimal preflight tests and capability fallback rules.
+- Added specialist skill/tool orchestration and task-scope prioritisation.
+- Expanded the canonical workflow and routing to enforce capability honesty, cross-niche research, autonomous implementation and evidence-based delivery.
+- Added fresh-host environment and autonomy test scenarios.
+- These authored rules and tests have not yet been validated in a fresh independent AI account/runtime.
+
 ## 0.1.0 — 2026-12-26
 - Reconstructed portable core skill and initial industry playbooks.
 - Added visual systems, motion, 3D, architecture and QA guidance.
