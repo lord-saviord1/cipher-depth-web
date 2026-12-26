@@ -39,3 +39,7 @@ The distributable package uses an explicit allowlist. See DISTRIBUTION.md. Maint
 
 ## Current status
 The workflow, templates, cross-niche composition logic, autonomous build contract, capability preflight, starter implementations, measurable quality gates and selected reference analyses have been expanded. They still require execution tests and fresh-account blind testing. Authored examples are not automatically runtime-verified.
+
+## Creative motion and media production
+
+Cipher Depth Web treats interaction and motion as a cross-niche capability, not a fixed aesthetic. It can select route transitions, loaders, click/hover responses, scroll choreography, procedural visuals and code-generated audiovisual assets when they serve the brief. See [the motion and UI research](references/external/opensource-motion-and-ui-research.md) and [code-generated audiovisual production](capabilities/code-generated-audiovisual-production.md). The skill must check actual tool availability and preserve accessible, responsive fallbacks.
