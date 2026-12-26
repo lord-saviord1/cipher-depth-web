@@ -60,9 +60,11 @@ Read core/workflow.md first; it is the single source of truth. Then use:
 - core/cross-niche-composition.md to combine techniques across industries and disciplines.
 - core/skill-orchestration.md to select specialist skills and tools without unnecessary dependency stacking.
 - core/task-scope-and-prioritisation.md to keep work proportional and on brief.
+- architecture/website-information-architecture-and-navigation.md to choose single-page, multi-page, hybrid, editorial, catalogue, app-shell and other structures.
+- design/page-transition-systems.md and capabilities/motion-pattern-cookbook.md for route, section, component, intro and preloader motion.
 - core/question-first-discovery.md for interview prompts and core/scene-intelligence.md for experience classification and spatial decisions.
 
-Before relying on tools, load capabilities/environment-and-tool-detection.md and establish actual availability, permissions and limitations. For reference inspection, load capabilities/visual-reference-inspection.md. Load relevant industry playbooks, but do not restrict technique selection to the project's industry. Load design mechanisms and technical modules only as needed.
+Before relying on tools, load capabilities/environment-and-tool-detection.md and establish actual availability, permissions and limitations. For reference inspection, load capabilities/visual-reference-inspection.md. Choose the site's information architecture and navigation deliberately; do not assume a single-page landing page. Read architecture/website-information-architecture-and-navigation.md before creating the sitemap and design/page-transition-systems.md before specifying motion. Load relevant industry playbooks, but do not restrict technique selection to the project's industry. Load design mechanisms and technical modules only as needed.
 
 Complete the templates in templates/ before code. Consult architecture/performance-budgets.md and tests/release-validation.md for quality gates. Use tests/environment-capability-tests.md for fresh-host testing.
 
