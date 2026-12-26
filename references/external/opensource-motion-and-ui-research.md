@@ -92,7 +92,7 @@ These examples reinforce the rule: route architecture follows the actual content
 - Difference: 4 repositories are not accounted for by the connector search result. The profile snapshot is cached/stale, so re-check the live profile count before publishing a definitive total.
 - The connector's `list_repositories` action lists repositories accessible to the linked account, not arbitrary public repositories by owner; filtering it to `Animmaster` returned no rows. Do not mistake that for the owner's full list.
 - Coverage labels must be explicit: `catalogued`, `tree inspected`, `source inspected`, `live visual inspected`, `executed/tested`, or `not accessible`.
-- The current 86-result set is a working research set, not proof that all profile repositories have been reviewed. In addition to the earlier sample, this batch adds 18 repositories with tree inspection and selected source review; the account-wide audit is still in progress. Reconcile the four missing entries and then process the complete visible inventory in batches.
+- The current 86-result set is a working research set, not proof that all profile repositories have been reviewed. In addition to the earlier sample, two subsequent batches add 36 further repositories with tree inspection and selected source review; the account-wide audit is still in progress. Some large compiled bundles were only inspected at a structural level. Reconcile the four missing entries and then process the complete visible inventory in batches.
 
 ## 4. Research rules
 1. Distinguish repository metadata, source inspection, live visual inspection and execution testing.
