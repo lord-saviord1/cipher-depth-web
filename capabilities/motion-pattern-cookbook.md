@@ -260,3 +260,41 @@ A project image can warp through a displacement field, while a small media contr
 - Keep the actual link and project title visible; add focus/touch equivalents.
 - Bound the effect to the hovered item, avoid global cursor capture and provide a static image fallback.
 - Source study: [Animmaster/Obys-clone](https://github.com/Animmaster/Obys-clone), documented in README and selected source ranges. This repository recreates another agency's site; do not copy its design or assets.
+
+
+## 35. ASCII glyph-field route transition
+
+Treat ASCII as a transition material, not only as a preloader.
+- Convert a lightweight luminance/noise field into a grid of characters; animate density, character choice, opacity and position to break the outgoing scene into glyphs.
+- Re-form the glyph field into the incoming page's wordmark, heading silhouette or a clean reveal, then remove the overlay.
+- Keep the destination content mounted and navigable underneath; the glyph layer is visual, not a loading gate.
+- Use a short deterministic sequence, cap glyph count on mobile and avoid a continuous full-screen character simulation.
+- Provide a simple fade or instant route change for reduced motion and low-power devices.
+- Reference trail: the maintainer described adapting an ASCII idea into their own site introductions; the exact originating repository/file has not yet been identified. Do not attribute this recipe to a specific source until that reference is supplied. Related but not identical source study: https://github.com/Animmaster/words-preloader, index.html and script.js, which uses animated SVG text paths and an orbital loader rather than an ASCII transition.
+
+## 36. Folding-paper page handoff
+
+A page surface folds inward over itself along visible creases, compresses into a fully folded sheet, then makes a small spring-like snap or flip that reveals the next scene.
+- Use for editorial chapters, portfolios, invitations, campaign storytelling or a brand whose material language supports paper.
+- Build the fold from a small number of layered panels with shared perspective, realistic crease shading, edge highlights and consistent fold direction.
+- Keep the outgoing and incoming content as real DOM routes; the paper is a transition overlay, not the navigation system.
+- Avoid excessive panel counts, severe perspective distortion or long blocking sequences. The final fully folded state should be legible and intentional, not an accidental blank screen.
+- On mobile, reduce the number of panels and depth; for reduced motion, crossfade or switch instantly.
+- Source status: visual idea described by the maintainer; exact original reference URL/repository has not yet been identified. This is a design brief for an original implementation, not a claim of copied code.
+
+## 37. Water-droplet refraction and moving light
+
+A simulated water surface records pointer/tap disturbances as pressure waves. The surface gradient distorts the image beneath it while a directional specular highlight moves across the ripple.
+- Use for a water-related brand, beauty/skin-care story, beverage campaign, reflective product reveal or a single atmospheric interaction where liquid material is meaningful.
+- Keep the simulation resolution bounded; pause when idle/offscreen; cap device pixel ratio and handle WebGL context loss.
+- Use a static glass/water texture or simple CSS/SVG ripple if WebGL is unavailable. Never make essential content readable only through distortion.
+- Support tap input without blocking page scroll and respect reduced motion.
+- Source: https://github.com/Animmaster/water-effect, script.js. Inspected shader sections include a wave/pressure field, gradient-derived distortion and a specular light term. This is a source study; this recipe does not claim that its code has been reused.
+
+## 38. Tiled flip field
+
+A surface is divided into tiles that flip around a shared axis, either individually on hover or in a controlled staggered wave.
+- Use for a deliberate image/colour reveal, campaign reset or playful gallery state change.
+- Keep tile count responsive and avoid requiring hover; provide click/tap and keyboard equivalents.
+- Ensure each tile reveals a meaningful visual state rather than a blank or misleading fragment.
+- Source: https://github.com/Animmaster/flip-effect, index.html, script.js and styles.css. The inspected demo creates a 6×6 tile field with front/back image faces and staggered rotation. A paper fold is a different, more continuous material transition; do not conflate the two.
