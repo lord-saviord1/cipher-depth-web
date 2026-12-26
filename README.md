@@ -6,28 +6,31 @@ Cipher Depth Web is a modular skill for researching, planning, designing, buildi
 
 ## Start here
 1. Read `SKILL.md`.
-2. Read `core/scene-intelligence.md` to understand the decision model.
-3. Select the relevant industry playbook(s) in `playbooks/`.
-4. Load only the design and engineering capabilities needed for the project.
-5. Use `tests/release-validation.md` before describing work as validated.
+2. Follow the single mandatory process in `core/workflow.md`.
+3. Complete `templates/project-brief.md` and `templates/art-direction.md` before writing website code.
+4. Select relevant industry and visual playbooks.
+5. Load only the design and engineering capabilities needed.
+6. Apply measurable gates in `architecture/performance-budgets.md` and `tests/release-validation.md`.
 
 ## Repository map
-- `core/` — operating principles and scene/brief intelligence.
-- `playbooks/` — industry-specific journeys, content, trust and design considerations.
+- `core/` — canonical workflow, discovery and experience classification.
+- `templates/` — required project brief and art-direction artefacts.
+- `playbooks/` and `visual-playbooks/` — industry-specific user journeys, content, trust and visual decisions.
 - `design/` — visual systems, composition, typography, motion and interaction.
-- `capabilities/` — 3D, graphics, responsive and accessibility engineering.
-- `architecture/` — discovery, stack selection, security and integration patterns.
-- `case-studies/` — lessons extracted from real projects and code reviews.
-- `references/` — external references with evidence labels and usage notes.
+- `capabilities/` — practical CSS, Canvas, WebGL, 3D, responsive and interaction engineering.
+- `architecture/` — stack selection, accessibility, measurable performance and quality.
+- `references/external/` — evidence-backed external reference analyses.
 - `learning/` — controlled continuous-learning process.
-- `tests/` — release and blind-test suite.
-- `profiles/` — optional maintainer preferences, never required for portability.
+- `tests/` — process, engineering, blind-test and release validation.
 
 ## Portability
-The skill must work without prior conversation history. Project-specific and maintainer-specific context is optional and must not be treated as universal policy. Check available tools and permissions before relying on them. If a capability is unavailable, explain the limitation and choose a supported fallback.
+The skill must work without prior conversation history. Project-specific and maintainer-specific context is not required. Check available tools and permissions before relying on them. If a capability is unavailable, explain the limitation and choose a supported fallback.
 
 ## Contribution model
-Use focused commits and pull requests. Add a source/evidence note to every new reusable reference. Label knowledge as `proven`, `experimental`, `project-specific`, `failed`, `unverified` or `deprecated`. Include the project context and validation method. Do not promote one project's solution into a universal rule without independent evidence.
+Use focused commits and pull requests. Add a source/evidence note to every new reusable reference. Label knowledge as `proven`, `experimental`, `project-specific`, `failed`, `unverified` or `deprecated`. Include project context and validation method. Do not promote one project's solution into a universal rule without independent evidence.
+
+## Distribution
+The distributable package uses an explicit allowlist. See `DISTRIBUTION.md`. Maintainer profiles, named internal case studies and private project/security notes must not be included in the paid/portable package. Do not sell or publish a paid release until the licence and fresh-account blind tests are complete.
 
 ## Current status
-This is a reconstructed foundational release based on the available project history. Some case studies are summaries of previously inspected source; external references may be live-page observations rather than source-code audits. See each document's evidence notes. The release test suite is defined but has not been executed in a fresh Claude account.
+The workflow, templates, starter implementations, measurable quality gates and selected reference analyses have been expanded. They still require execution tests and fresh-account blind testing. Authored examples are not automatically runtime-verified.
