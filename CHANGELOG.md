@@ -46,3 +46,10 @@
 - Added a code-generated audiovisual production capability for original procedural scenes, rendered video, and optional synthesized sound when supplied media is unavailable.
 - Added media strategy to cross-niche composition so the agent chooses between CSS/SVG/Canvas/WebGL, code-generated video, procedural audio, image generation and real capture based on the brief and available tools.
 - Claude Directory remains an ecosystem taxonomy and research reference only; its projects and assets are not to be copied.
+
+
+## Unreleased — Cross-account capability portability
+- Added a capability ecosystem taxonomy covering discovery, design, content, frontend, motion, procedural media, 3D, accessibility, performance, backend, integrations and delivery.
+- Added host-specific skill/tool discovery rules so the portable core can operate across different AI accounts and runtimes.
+- Clarified that Claude Directory is a capability taxonomy/reference only and is not a dependency or a source for copied project files.
+- Added fallback and acceptance rules for environments with missing specialist skills, browser tools, image generation, media rendering or 3D tooling.
