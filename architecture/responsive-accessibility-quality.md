@@ -1,9 +1,24 @@
 # Responsive, Accessibility and Quality Engineering
 
-Use semantic landmarks and heading order; labels for controls; keyboard navigation; visible focus; sufficient contrast; meaningful alt text; accessible names; and clear validation messages. Do not communicate status by colour alone.
+Use this guide with `architecture/performance-budgets.md`, which defines the measurable project baselines.
 
-Test widths at mobile, tablet, laptop and wide desktop, plus intermediate widths. Check overflow, sticky elements, nav menus, long content, zoom, orientation, touch targets, forms and image crops.
+## Accessibility
+Use semantic landmarks and heading order; labels for controls; keyboard navigation; visible focus; sufficient text and non-text contrast; meaningful alt text; accessible names; and clear validation messages. Do not communicate status by colour alone. Provide semantic HTML equivalents for Canvas/WebGL content and keep essential actions outside the canvas.
 
-Performance: optimise images, lazy-load noncritical media, reduce JavaScript, avoid unnecessary third-party scripts, reserve layout space, minimise layout shift and measure real page metrics where possible.
+## Responsive behaviour
+Recompose, do not merely shrink. Test navigation, long labels, image crops, overlapping layers, sticky elements, forms, tables, dialogs, orientation and browser zoom. Use the viewport matrix in the performance-budget document, plus intermediate widths around breakpoints.
 
-Functional QA: test all links, navigation, CTAs, forms, validation, persistence, authentication boundaries, loading/error/empty/success states, browser back/forward and network failure. Record exactly what was tested and on which environment.
+## Performance
+Measure production output where possible. Optimise images, defer noncritical media, reduce JavaScript, avoid unnecessary third-party scripts, reserve layout space, minimise layout shift and measure real page metrics when available. Apply explicit budgets to 3D assets, Canvas particle counts and animation lifecycle.
+
+## Functional QA
+Test all links, navigation, CTAs, forms, validation, persistence, authentication boundaries, loading/error/empty/success states, browser back/forward and network failure. Record exactly what was tested, where and with what result.
+
+## Good vs poor implementation
+**Good:** a mobile navigation has a keyboard-operable trigger, clear expanded state, focus handling and a sensible close action; the page still works when animation is disabled.
+
+**Poor:** a menu opens only on hover, focus is invisible, the hero text is baked into a canvas, and the mobile layout clips the CTA.
+
+**Good:** a product scene has an accurate static image fallback, semantic product details and a real pause control.
+
+**Poor:** a full-screen WebGL scene is the only way to read product information or reach the purchase action.
