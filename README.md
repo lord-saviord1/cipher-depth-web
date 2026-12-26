@@ -15,7 +15,7 @@ Cipher Depth Web is a modular skill for interviewing, researching, planning, des
 Start with SKILL.md and follow the single canonical process in core/workflow.md.
 
 ## Repository map
-- core/ — autonomous build contract, cross-niche composition, canonical workflow, discovery and experience classification.
+- core/ — autonomous build contract, cross-niche composition, user-project pattern learning, canonical workflow, discovery and experience classification.
 - templates/ — required project brief and art-direction artefacts.
 - playbooks/ and visual-playbooks/ — industry-specific user journeys, content, trust and visual decisions.
 - design/ — visual systems, composition, typography, motion and interaction.
