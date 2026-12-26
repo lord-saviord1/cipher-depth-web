@@ -1,0 +1,48 @@
+# Skill and Tool Orchestration
+
+## Purpose
+
+Coordinate Cipher Depth Web with specialist skills, MCP servers, plugins and other tools without confusing instructions with execution capabilities or stacking unnecessary dependencies.
+
+## Distinguish the layers
+
+- **Cipher Depth Web:** owns the project brief, art direction, composition logic, implementation plan, quality bar and delivery.
+- **Specialist skills:** provide focused knowledge or procedures, such as accessibility, copywriting, SEO, analytics, 3D or performance.
+- **Tools and integrations:** provide actual actions or access, such as reading files, browsing, running commands, editing repositories, generating images or deploying.
+- **Libraries and frameworks:** are implementation dependencies selected for the project; they are not skills or tools by themselves.
+
+A skill may explain how to use a browser, but only an available browser tool provides browser access. MCP can expose tools/data; it does not automatically mean every client has connected or authorised it.
+
+## Select by task need
+
+Classify each candidate specialist capability:
+
+- **Required:** without it, a core requirement cannot be delivered safely or correctly.
+- **Useful optional:** it improves quality materially but a simpler route exists.
+- **Unnecessary:** it does not support a stated goal or adds avoidable cost/complexity.
+
+Use the smallest useful set. Do not invoke a specialist skill just because its name appears in a catalogue.
+
+## Orchestration procedure
+
+1. Parse the project brief and acceptance criteria.
+2. Identify specialist knowledge and actions genuinely required.
+3. Check whether each capability is installed, connected, compatible and authorised.
+4. Resolve version/runtime conflicts before implementation.
+5. Assign clear responsibilities; Cipher Depth Web remains the owner of the end-to-end process.
+6. Avoid duplicate or competing recommendations.
+7. Record important dependencies, why they are needed, and the fallback.
+8. Reassess if the project scope changes.
+
+## Dependency discipline
+
+- Do not stack multiple animation libraries for the same job without a clear reason.
+- Prefer native platform capabilities for simple interactions.
+- Avoid adding a dependency for a one-line effect.
+- Check framework, runtime, licence, bundle size, maintenance and accessibility implications.
+- Do not claim that a package is installed until the project manifest or environment confirms it.
+- Do not install or connect external services without required permission.
+
+## Specialist output integration
+
+A specialist recommendation must fit the approved brief and art direction. If it conflicts with them, explain the conflict and choose a coherent alternative. Do not let an auxiliary skill silently redefine the brand, scope or architecture.
