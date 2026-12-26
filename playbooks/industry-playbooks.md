@@ -46,3 +46,20 @@ These playbooks are starting lenses, not fixed templates. Select and combine onl
 
 ## 15. Specialist and niche industries
 Start with regulation, vocabulary, user risk and operational workflow. Interview or research domain experts; map the decision journey; identify proof and compliance requirements; choose a familiar interaction model before expressive styling. Document unknowns. Never invent technical, legal, scientific or safety claims. Create a dedicated playbook once repeated patterns are evidenced.
+
+
+## Research examples from the Animmaster collection
+
+These examples demonstrate different content and route needs; they are not templates to clone.
+
+- **Food/FMCG — Wildsoul:** the page connects brand concept, product range, recipes, account/cart actions and language selection. This is a useful reminder that a food brand can make its philosophy and usage occasions part of product discovery.
+- **Commerce — shop.co:** home, category, product detail and cart are separate page families. This helps keep discovery, evaluation and purchase tasks clear.
+- **Entertainment — StreamVibe:** home, catalogue, detail, subscription and support routes are distinct. Do not compress all of these tasks into a single landing page when the content model needs routes.
+- **Creator tools — SPLICE:** navigation separates Studio, Community, Sounds, Plugins and Blog, with account actions. This is a useful platform taxonomy for products that serve several related creator jobs.
+- **Travel — trxlv:** category and destination discovery lead the experience.
+- **Furniture — Furniking:** collection, product and editorial/article content work together.
+- **Architecture — ARK:** home, project archive, history, contact and individual project pages form a clear portfolio system.
+- **Non-profit — AidEasy:** About, Projects, Impact and Get Involved support a mission-led narrative with a prominent Donate action.
+- **Real estate — Flatter:** the experience frames a home-buying journey and guides visitors through search/finance messaging.
+
+Use these examples to expand the question set and page-family vocabulary. Inspect the actual business goals, content, proof and functionality before selecting a structure.
