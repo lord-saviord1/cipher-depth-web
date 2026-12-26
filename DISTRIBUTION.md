@@ -24,6 +24,7 @@ The extracted folder must have `SKILL.md` at its root so a supported host can id
 - `learning/learning-engine.md`
 - `tests/environment-capability-tests.md`
 - `tests/release-validation.md`
+- `tests/fresh-account-blind-test.md`
 - `references/source-attribution-and-provenance.md`
 - `references/external/README.md`
 - `references/external/active-theory.md`
