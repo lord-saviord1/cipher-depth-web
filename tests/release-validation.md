@@ -84,3 +84,10 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 - False claims of validation or functionality.
 - Critical accessibility, security, responsive or performance failures without a documented waiver.
 - Skill depends on conversation memory to operate.
+
+## Experimental structure checks
+57. Agent considers gateway/intro routes, choose-your-path, split-screen dual narratives, chapter maps, interactive atlases, persistent text/changing visual stages, layered product explorers, index-led sites and multi-scene campaign worlds when the content justifies them.
+58. Experimental navigation retains clear wayfinding, accessible links, direct routes and a conventional fallback.
+59. Sticky visual/text compositions are intentionally recomposed for mobile rather than merely squeezed.
+60. An intro route adds meaning, is bypassable and does not become a fake preloader.
+61. Every distinct page family receives a layout suited to its content and visitor task rather than repeating a homepage template.
