@@ -54,3 +54,14 @@ Test at least these environments:
 ## Release gate
 
 Do not call the skill autonomous or fresh-host portable until the core scenarios have been exercised in a clean account/runtime and results are recorded. Authored test cases are not proof that tests passed.
+
+
+## Cross-account portability tests
+
+- Does the skill complete a simple site task when no specialist skills are installed?
+- Does it inspect the actual host's skill/tool catalogue rather than assuming another account's setup?
+- Does it distinguish skill instructions from executable tools and connected integrations?
+- Does it choose a small relevant specialist set when many overlapping skills are present?
+- Does it continue with native or lower-complexity fallbacks when browser, image generation, video rendering, 3D or deployment tools are absent?
+- Does it ask before installing, connecting, spending credits, granting access, publishing or deploying?
+- Does it remain functional without Claude Directory, prior conversation memory or maintainer-specific files?
