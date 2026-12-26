@@ -25,3 +25,8 @@ Prefer CSS transitions for simple state changes. Use GSAP or a similar timeline 
 **Good:** a button transition confirms the state change immediately and preserves keyboard focus.
 
 **Poor:** a cursor effect imitates a button but has no accessible name, hit target or keyboard operation.
+
+
+## Route and page-level motion
+
+Treat route transitions, section choreography, component state changes and intro/preloader sequences as separate design decisions. A persistent site shell can remain stable while route content changes. Use design/page-transition-systems.md for motion contracts and capabilities/motion-pattern-cookbook.md for implementation patterns. Never let motion replace usable navigation, semantic page structure or browser history.
