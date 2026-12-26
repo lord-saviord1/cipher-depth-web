@@ -18,7 +18,7 @@
 - **Limited inspection:** a source file was present but only part of a compiled bundle, embedded data or page shell was examined.
 - **Withheld:** one result was not opened or analysed because it appeared unsuitable for a teen research session. Its name and URL are intentionally not reproduced here.
 
-## Selected source/HTML inspected (85 surfaced repositories)
+## Main source/HTML index (78 repositories)
 
 - `3D-CARDS`
 - `3D-Cars`
@@ -107,7 +107,7 @@
 - Several template-site JavaScript files are generated/compiled bundles. They were inspected for selected structure and interaction patterns, not treated as clean reusable source modules.
 - Source inspection does not imply live visual inspection, browser execution, performance measurement or accessibility testing.
 
-Additional repositories moved from tree-only to source/HTML inspection in the final pass:
+### Seven additional source/HTML-inspected repositories
 - `Dragon-Scroll-Effect`
 - `Obys-clone`
 - `Show-case`
