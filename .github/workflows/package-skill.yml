@@ -1,0 +1,64 @@
+name: Package Cipher Depth Web skill
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'SKILL.md'
+      - 'README.md'
+      - 'core/**'
+      - 'templates/**'
+      - 'playbooks/**'
+      - 'visual-playbooks/**'
+      - 'design/**'
+      - 'capabilities/**'
+      - 'architecture/**'
+      - 'learning/learning-engine.md'
+      - 'tests/environment-capability-tests.md'
+      - 'tests/release-validation.md'
+      - 'tests/fresh-account-blind-test.md'
+      - 'references/source-attribution-and-provenance.md'
+      - 'references/external/README.md'
+      - 'references/external/active-theory.md'
+      - 'references/external/and-walsh.md'
+      - 'references/external/backdoor-ai.md'
+      - 'references/external/mschf.md'
+      - 'references/external/opensource-motion-and-ui-research.md'
+      - 'references/external/wework.md'
+      - 'references/external/wild-plus.md'
+      - '.github/workflows/package-skill.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Build portable ZIP from allowlist
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -f cipher-depth-web-skill.zip
+          zip -r cipher-depth-web-skill.zip \
+            SKILL.md README.md core templates playbooks visual-playbooks design capabilities architecture \
+            learning/learning-engine.md \
+            tests/environment-capability-tests.md tests/release-validation.md tests/fresh-account-blind-test.md \
+            references/source-attribution-and-provenance.md \
+            references/external/README.md \
+            references/external/active-theory.md references/external/and-walsh.md \
+            references/external/backdoor-ai.md references/external/mschf.md \
+            references/external/opensource-motion-and-ui-research.md \
+            references/external/wework.md references/external/wild-plus.md
+          unzip -t cipher-depth-web-skill.zip
+          test "$(unzip -Z1 cipher-depth-web-skill.zip | grep -c '^SKILL.md$')" -eq 1
+      - name: Upload downloadable skill ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: cipher-depth-web-skill
+          path: cipher-depth-web-skill.zip
+          if-no-files-found: error
+          retention-days: 30
