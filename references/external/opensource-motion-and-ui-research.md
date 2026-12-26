@@ -1,0 +1,61 @@
+# Open-source Motion and UI Research
+
+**Research status:** repository metadata, trees and selected source files inspected on 2026-12-26. This is source inspection, not proof every live demo was rendered or tested.
+
+## 1. Animmaster motion studies
+Owner page: https://github.com/Animmaster
+
+GitHub repository search returned 86 public repositories at research time. The collection spans transitions, preloaders, menus, scroll effects, 3D, shaders, galleries, sliders, hover effects and full website builds.
+
+| Repository | Inspected material | Reusable idea | Caution |
+|---|---|---|---|
+| [SVG-Page-transition](https://github.com/Animmaster/SVG-Page-transition) | script.js, styles.css, tree | SVG stroke-dash wipe between route states | Prototype uses hash routing and innerHTML; do not copy routing into production |
+| [LandingPage-Reveal](https://github.com/Animmaster/LandingPage-Reveal) | script.js, tree | Split text, clip-path image reveal, staggered intro | GSAP/SplitText dependency; entrance duration needs adaptation |
+| [Insane-PRELOADER](https://github.com/Animmaster/Insane-PRELOADER) | script.js, style.css | Numeric counter, progress bars, geometric loader exit | Long timed sequence can block users; never fake loading |
+| [cyber-menu](https://github.com/Animmaster/cyber-menu) | script.js, tree | Full-screen menu, staggered items, character shuffle | Hover/focus/touch handling needs production redesign |
+| [gsap-flip-effect](https://github.com/Animmaster/gsap-flip-effect) | script.js, tree | FLIP gallery reordering | Smooth-scroll dependency should not be automatic |
+| [3d-scroll-effect](https://github.com/Animmaster/3d-scroll-effect) | script.js, tree | Curved plane, canvas texture atlas, scroll-linked Three.js gallery | WebGL cost, textures, mobile fallback and native scroll need tests |
+| [Dragon-Scroll-Effect](https://github.com/Animmaster/Dragon-Scroll-Effect) | tree only | Candidate scroll/image-sequence narrative | Not analysed until source/runtime review |
+| [Obys-clone](https://github.com/Animmaster/Obys-clone) | tree/metadata | Large vanilla HTML/CSS/JS agency-site study | Clone assets/source not cleared for reuse |
+| [Show-case-effect](https://github.com/Animmaster/Show-case-effect) | metadata/tree | Candidate showcase interaction | Targeted source inspection pending |
+| [Parallax-website](https://github.com/Animmaster/Parallax-website) | metadata/tree | Candidate parallax composition | Source/runtime inspection pending |
+
+No explicit licence surfaced in repository metadata for the selected Animmaster examples. Treat their source as inspiration and learning material only. Do not copy code, assets, fonts, images or branding into a distributable or client project without permission or a compatible licence.
+
+## 2. pulkitxm/opus-in-motion
+Repository: https://github.com/pulkitxm/opus-in-motion
+
+Metadata describes a code-generated motion showreel. The README describes eight visual chapters. Inspected: README, src/lib/motion.ts, src/Showreel.tsx, src/scenes/Liquid.tsx, src/scenes/Orb3D.tsx and src/scenes/KineticType.tsx.
+
+Useful systems thinking:
+- One central timeline controls chapters, beat divisions and impact points.
+- Shared easing, interpolation, deterministic seeded randomness and spring functions create a consistent motion grammar.
+- Each chapter has a distinct visual concept and hands off to the next.
+- Typography, grid, liquid, 3D, panels and particles are modular scenes.
+- Remotion, SVG filters, Three.js/R3F and audio synthesis are composed deliberately.
+
+Transfer the central motion grammar and chapter handoffs to selected website moments. Do not run a continuous showreel as a substitute for navigation/content. No explicit repository licence surfaced in metadata during inspection; do not copy code/assets without permission or licence verification.
+
+## 3. pulkitxm/claude-directory
+Repository: https://github.com/pulkitxm/claude-directory
+
+Metadata describes a large UI experiment catalogue. Its README lists 145 projects across nine categories, including landing pages, portfolios, shaders, hero sections, UI design, templates, animations/loaders and components.
+
+Important discovery: this is not only a screenshot gallery. It has per-project source, category indexes and a compliance system for dependency licences, source integrations, icon/inline artwork provenance and third-party notices.
+
+The root README says the root MIT licence covers contributor-owned code/documentation while third-party software/resources retain their own terms. LICENSING.md and ASSET_PROVENANCE.md explain project-level and source-level compliance. A root MIT licence is not blanket permission for every asset or integration. Verify exact item notices and source licences before reuse.
+
+Transfer this provenance model to Cipher Depth Web: record the technique, source path, code/asset provenance, exact licence, attribution and whether the implementation is independent.
+
+## 4. Research rules
+1. Distinguish repository metadata, source inspection, live visual inspection and execution testing.
+2. Record exact paths and observed mechanisms.
+3. Extract principles and rebuild independently rather than cloning whole implementations.
+4. Verify licences at exact source, asset and dependency level.
+5. Never infer a repository licence from another repository by the same author.
+6. Keep external repositories as research inputs; do not mirror code into this skill.
+7. Add a technique to a playbook only with use cases, failure modes, accessibility, responsive and performance requirements.
+8. Do not claim visual inspection without viewing rendered output.
+
+## 5. Further research queue
+Inspect additional Animmaster repositories by mechanism: Dragon-Scroll-Effect, scroll-section-animation, floating-videos, shader-gallary, Webgl-Shaders, Particle-logo-simulation, mask-image-hover, curve-gallary and Creative-Clutter. Inspect representative claude-directory examples for transitions/loaders, shaders, multi-page patterns, editorial and product storytelling, including exact third-party notices. Review Opus timeline, chapter boundaries, grain/HUD and sound generation only as needed for web transfer. Promote techniques only after source review and practical browser tests.
