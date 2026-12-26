@@ -69,3 +69,11 @@
 - Added a folding-paper route handoff as a new material-led transition, with exact source marked unknown until the visual reference is identified.
 - Added water-droplet refraction and moving-light recipes, grounded in the inspected Animmaster water-effect shader.
 - Added a tiled flip-field recipe and clarified that tile flipping is not the same effect as a continuous folding-paper transition.
+
+
+## Unreleased — Expanded transition source studies
+- Inspected additional Animmaster source files across shader dissolves, paired image masks, scroll-led typography, fluid image reveals, radial galleries, directional sliders, marquee navigation, variable typography, 3D cards, Lottie motion and product-scene controls.
+- Expanded the motion-pattern cookbook with distinct, source-linked recipes and production cautions; recipe numbering is sequential.
+- Kept atmosphere effects, carousel interactions, hover previews and actual route/section transitions clearly distinguished.
+- Recorded that paper folding remains a user-described concept without a verified matching source in this research batch.
+- Source review remains in progress; tree inspection and source inspection are not browser execution or a complete account-wide audit.
