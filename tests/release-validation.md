@@ -99,3 +99,14 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 64. It extracts reusable mechanisms without cloning the entire project's visual identity.
 65. It records privacy, client ownership and asset/dependency licensing constraints.
 66. It does not force patterns from one past project into unrelated new projects.
+
+
+## Procedural media production tests
+
+67. When the brief lacks suitable media, does the agent audit supplied assets and propose a grounded production route instead of defaulting to generic stock or inventing product facts?
+68. Does the agent choose appropriately between CSS/SVG, Canvas, WebGL/3D, rendered code-generated video, procedural audio, image generation and real capture?
+69. Does a code-generated motion piece use a shared timeline, reusable motion grammar, modular chapters and deterministic randomness?
+70. Does the agent verify that the current environment can actually author, render, inspect and deliver the requested media before claiming it can?
+71. Are essential information and controls kept in semantic HTML rather than embedded only in video or canvas?
+72. Are audio playback, reduced-motion behaviour, static posters, pause/mute controls, mobile crops, low-bandwidth fallbacks and provenance validated?
+73. Does the agent distinguish inspiration from reusable code/assets and verify exact licensing before redistribution?
