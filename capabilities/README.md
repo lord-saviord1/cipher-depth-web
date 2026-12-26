@@ -9,7 +9,7 @@ Load only capabilities required by the brief and available runtime. Check depend
 - visual-reference-inspection.md — browser/screenshot inspection, reference analysis and tool onboarding.
 
 ## Layout, motion and rendering
-- motion-pattern-cookbook.md — practical SVG wipe, ASCII intro and route transition, folding-paper handoff, water/refraction, tiled flip, full-screen menu, FLIP gallery, curved 3D scroll and shader recipes.
+- motion-pattern-cookbook.md — practical route/section transitions, folding-paper and material handoffs, water/refraction, tiled and 3D flips, pinned scroll sequences, variable typography, elastic spotlight previews, particle logos, 3D product configurators, image fields and shader recipes.
 - css-layout-and-spatial-composition.md — responsive CSS, grid, perspective, stacking contexts and spatial layouts.
 - css-depth-starter.md — copyable CSS layered-scene starter with pause control, reduced-motion behaviour and mobile reflow.
 - motion-systems.md — CSS, Web Animations, GSAP, React motion and lifecycle.
