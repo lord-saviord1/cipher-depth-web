@@ -19,3 +19,8 @@ Model loading, empty, error, success, retry and offline states. Make payment, bo
 
 ## Deployment
 Document build command, output directory, environment variables, domain and rollback. Prefer simple browser-based GitHub workflows if requested. Never expose private environment values in documentation or client bundles.
+
+
+## Site structure is an architectural decision
+
+Before choosing a framework or routing library, establish whether the project is a single-page narrative, multi-page brand site, persistent-shell application, editorial archive, catalogue, service/location network, campaign microsite or hybrid. Route count, nested content, deep-linking, search needs, content management and shared navigation should influence the stack. Do not choose a one-page structure simply because it is easiest to scaffold. See architecture/website-information-architecture-and-navigation.md.
