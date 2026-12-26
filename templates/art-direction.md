@@ -11,6 +11,25 @@ One sentence describing the visual idea and why it belongs to this project.
 - Brand/product cues to preserve:
 - What this experience must not resemble:
 
+## Information architecture and navigation direction
+- Chosen site architecture and why:
+- Page/route family and hierarchy:
+- Persistent site shell:
+- Desktop navigation behaviour:
+- Mobile navigation behaviour:
+- Menu visual language and interaction:
+- Active route / breadcrumbs / contextual navigation:
+- How page families differ while retaining brand coherence:
+- Route map and deep-link requirements:
+
+## Page composition
+- Homepage composition:
+- Index/category page composition:
+- Detail page composition:
+- Editorial/content page composition:
+- Utility/task/conversion page composition:
+- Which page types need unique visual treatment:
+
 ## Visual system
 - Palette roles:
 - Typography roles and rationale:
@@ -32,29 +51,28 @@ One sentence describing the visual idea and why it belongs to this project.
 Do not add more effects merely because the library contains them.
 
 ## Cross-niche composition
-Borrow techniques by purpose, not by the industry they came from. Leave this section empty when cross-niche borrowing adds no value.
+Borrow techniques by purpose, not by the industry they came from. Leave empty when cross-niche borrowing adds no value.
 
 | Project need/outcome | Selected technique | Source niche/playbook/reference | Adaptation to this brand | Evidence/confidence | Cost/fallback |
 |---|---|---|---|---|---|
 | | | | | | |
 
-- How the selected techniques form one coherent system:
+- How selected techniques form one coherent system:
 - Conflicting techniques considered and rejected:
-- Why the composition is not simply a collage of references:
+- Why this is not simply a collage of references:
 
 ## Reference translation
-For each reference:
-- Observed evidence:
-- Borrowable principle:
-- Adaptation to this brand:
-- What must not be copied:
-- Confidence / missing inspection:
+For each reference: observed evidence; borrowable principle; adaptation; what not to copy; confidence and missing inspection.
 
-## Motion and interaction
-- Motion purpose:
-- Trigger and duration:
-- Pause/stop control:
-- Reduced-motion behaviour:
+## Transition and motion direction
+- Route transition:
+- Section transition:
+- Component transitions:
+- Intro/preloader purpose:
+- Trigger, duration and easing:
+- Skip/cancel behaviour:
+- Focus and accessibility behaviour:
+- Reduced-motion equivalent:
 - Keyboard/touch equivalent:
 
 ## Responsive art direction
