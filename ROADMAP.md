@@ -38,3 +38,10 @@ Do not claim a milestone is complete because documents were written. A release i
 4. Add code-generated audiovisual production so the skill can create original procedural visuals and rendered video, plus optional synthesized audio, when the brief requires strong media but suitable source assets are unavailable.
 5. Expand the Claude Directory capability taxonomy and tool-orchestration logic so the skill adapts to different Claude accounts, installed skills and available tools without assuming identical environments. Use it for capability discovery, not project/code copying.
 6. Keep Opus in Motion as a source of motion-system ideas; verify exact licensing before any code or asset reuse. Prefer independently authored implementations.
+
+
+## Cross-account compatibility track
+- Keep Cipher Depth Web independent of any one AI account's installed skills, marketplace or MCP configuration.
+- Expand the capability taxonomy and provider adapters only where they improve a real project workflow.
+- Test a fresh host with no specialist skills, then a host with overlapping specialist skills, then hosts with missing browser/image/video/3D capabilities.
+- Treat Claude Directory as an ecosystem map; do not copy its skill files, prompts, project code or assets.
