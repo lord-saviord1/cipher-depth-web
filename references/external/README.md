@@ -19,3 +19,7 @@ A reference is useful only when its mechanism, evidence and limits are recorded.
 3. Record observed visual mechanisms separately from implementation hypotheses.
 4. Explain what to borrow, how to adapt it and when not to use it.
 5. Record the date and confidence; re-check before relying on stale references.
+
+
+- [Source attribution and provenance](../source-attribution-and-provenance.md) — required source links, exact file paths, evidence levels, licence status and code-reuse status.
+- [Animmaster repository inventory](animmaster-repository-inventory.md) — indexed research coverage and account-count discrepancy.
