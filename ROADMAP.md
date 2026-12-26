@@ -1,28 +1,31 @@
 # Cipher Depth Web — Expansion Roadmap
 
 ## Release 0.1.0 — Reconstructed foundation
-A portable core skill, consolidated 15-industry playbook, initial design/architecture guidance, case-study summaries, learning process and release-test plan. This was a reconstructed baseline; fresh-account tests were not executed at release.
+Portable core skill, consolidated industry playbooks, initial design/architecture guidance, learning process and release-test plan. Fresh-account tests were not executed.
 
-## Release 0.2.0 — Visual intelligence and technical capability expansion
-Added separate visual playbooks for depth/layering, FMCG, food/beverage, fintech, commerce, editorial/experimental, SaaS, hospitality and education/community. Added technical modules for CSS spatial composition, motion systems, Canvas 2D, WebGL/shaders, Three.js/R3F, 3D asset pipelines, interaction engineering and frontend performance/validation.
+## Release 0.2.0 — Visual intelligence and technical expansion
+Added visual playbooks for depth/layering, FMCG, food/beverage, fintech, commerce, editorial/experimental, SaaS, hospitality and education/community. Added CSS spatial composition, motion, Canvas 2D, WebGL/shaders, Three.js/R3F, 3D asset pipeline, interaction and performance modules.
 
-## Release 0.2.1 — Agent workflow and implementation enablement
-- Made the skill's mission explicit: the agent must use it to discover, design, implement, validate and deliver the requested website—not merely discuss possibilities.
-- Added a question-first discovery gate with adaptive quick, standard and complex modes.
-- Added visual-reference inspection guidance and browser-tool onboarding, including Playwright MCP, Firecrawl and screenshot handoff fallbacks.
-- Added practical 3D implementation recipes for R3F product stages, CSS scene depth, raw Three.js lifecycle, shader-coordinate mapping and split-orbit composition.
-- Updated capability routing so the new modules are loaded when relevant.
-
-This is a documentation and workflow expansion. It has not yet been independently blind-tested in a fresh Claude account.
+## Release 0.2.1 — Workflow enforcement and measurable quality
+- Established `core/workflow.md` as the single canonical website workflow.
+- Required a completed project brief and art direction before website code.
+- Made goal, audience, primary visitor action, look/identity and depth/3D level mandatory discovery dimensions unless already answered or explicitly waived.
+- Added copyable CSS depth, Canvas 2D and WebGL2 starters with pause controls, reduced-motion behaviour, fallbacks and mobile limits.
+- Added contrast, touch-target, viewport, transfer-size and Core Web Vitals baselines.
+- Added evidence-backed reference analyses for Active Theory, WeWork, &Walsh and MSCHF; Wild Plus is recorded as pending visual inspection.
+- Added an explicit distributable allowlist and removed maintainer profile/internal case-study files from the current main tree.
+- Runtime execution and fresh-account blind tests remain pending.
 
 ## Next expansion tracks
-1. **Visual playbook depth:** add fashion/beauty, travel/automotive, real estate, corporate services, events, personal experiences, health/wellness and specialist verticals as standalone documents.
-2. **FMCG and food sub-playbooks:** beverage, packaged snacks, personal care, household products, restaurant groups, cafes, QSR, premium dining and food delivery.
-3. **Design mechanism library:** typography systems, image art direction, colour strategy, grid systems, brand assets, illustration, data visualisation, navigation and page transitions.
-4. **Engineering recipes:** expand practical recipes for product configurators, scroll scenes, image trails, procedural graphics, texture/UV handling, loading and accessible fallbacks.
-5. **Tool onboarding:** capability detection, dependency installation guidance, version compatibility and fallback strategies for environments that lack browser automation, image generation, 3D tooling or local execution.
-6. **Evaluation:** preserve the user's independent Claude v0.1 website exercise as a baseline; then test the expanded skill in a fresh session, collect prompt/output/source/screenshots, score against acceptance criteria, fix failures and repeat on a different industry.
-7. **Packaging:** versioned skill ZIP, changelog, install instructions and portability test before Agency distribution.
+1. **Reference library:** continue detailed evidence-backed reviews for the remaining user-selected references, with screenshots, interaction observations, transferable mechanisms and when-not-to-use notes.
+2. **Design mechanism library:** standalone guides for typography systems, image art direction, colour strategy, grids, brand assets, illustration, data visualisation, navigation and page transitions. Each guide needs good/bad examples.
+3. **Industry depth:** add fashion/beauty, travel/automotive, real estate, corporate services, events, personal experiences, health/wellness and specialist verticals as standalone playbooks.
+4. **FMCG/food sub-playbooks:** beverage, packaged snacks, personal care, household products, restaurant groups, cafes, QSR, premium dining and food delivery.
+5. **Engineering recipes:** expand tested patterns for product configurators, scroll scenes, image trails, procedural graphics, texture/UV handling and accessible fallbacks.
+6. **Tool onboarding:** capability detection, dependency installation guidance, version compatibility and fallback strategies for browser automation, image generation, 3D tooling and local execution.
+7. **Licensing:** maintainer must select the intended licence and approve exact terms before paid distribution.
+8. **Evaluation:** preserve the independent Claude v0.1 output as baseline; then test this expanded version in a fresh session, collect prompt/output/source/screenshots, score against acceptance criteria, fix failures and repeat in another industry.
+9. **Packaging:** build a versioned ZIP from `DISTRIBUTION.md` allowlist, validate archive integrity and links, and test portability.
 
 ## Release discipline
-Do not claim a milestone is complete because documents were written. A release is ready only after links, package integrity, portability, output quality and relevant implementation tests are checked and recorded. Do not overwrite the user's v0.1 Claude baseline until its output has been captured.
+Do not claim a milestone is complete because documents were written. A release is ready only after links, package integrity, portability, output quality and relevant implementation tests are checked and recorded. Do not overwrite the user's v0.1 Claude baseline until its output has been captured. Deleting a file from the current branch does not erase it from Git history.
