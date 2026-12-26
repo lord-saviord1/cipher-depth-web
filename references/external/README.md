@@ -9,7 +9,8 @@ A reference is useful only when its mechanism, evidence and limits are recorded.
 | [&Walsh](and-walsh.md) | Concept-led identity, typographic motif and flexible brand systems | Official portfolio and case study reviewed |
 | [MSCHF](mschf.md) | Conceptual drops, format-as-storytelling and independent campaign worlds | Official project archive reviewed; microsites not all inspected |
 | [Wild Plus](wild-plus.md) | User-selected creative reference | Pending visual inspection; no mechanism claims |
-| [Open-source motion and UI research](opensource-motion-and-ui-research.md) | Source-inspected transitions, loaders, menus, scroll scenes, shader experiments, FLIP layouts and UI provenance | Selected GitHub source files inspected; licence and live-render limitations documented |
+| [Open-source motion and UI research](opensource-motion-and-ui-research.md) | Source-inspected transitions, loaders, menus, scroll scenes, shader experiments, FLIP layouts, complete-site patterns and UI provenance | Selected GitHub source files inspected; profile/search inventory discrepancy and remaining audit coverage documented |
+| [Code-generated audiovisual production](../../capabilities/code-generated-audiovisual-production.md) | Original procedural scenes, code-composed video, optional synthesized sound and media fallbacks | Capability design documented; tool/runtime execution and rendered output tests pending |
 
 ## Reference research protocol
 1. Capture the page at desktop and mobile sizes.
