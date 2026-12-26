@@ -48,3 +48,8 @@ Cipher Depth Web treats interaction and motion as a cross-niche capability, not 
 ## Portable skill and tool ecosystem
 
 The skill is designed to work across different AI accounts and agent hosts. It checks which specialist skills, plugins, browser tools, code runtimes, image/video/3D capabilities and integrations are actually available, then selects only what the project needs. Missing tools trigger an honest fallback, not a false promise. See [capability ecosystem compatibility](core/capability-ecosystem-compatibility.md).
+
+
+## Source attribution and provenance
+
+External inspiration is documented with source links and exact inspected files where known. Cipher Depth Web distinguishes a visual idea, a source-code study, an independently authored implementation and verified code reuse. It does not imply private agreements or permissions. When an original visual reference has not been identified, that uncertainty is stated rather than inventing a source.
