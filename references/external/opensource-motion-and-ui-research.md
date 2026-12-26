@@ -318,3 +318,37 @@ These case studies are useful for information architecture, product storytelling
 | [Mars brand experience platform (Cognizant case study PDF)](https://www.cognizant.com/en_us/case-studies/documents/experiences-platform-revolutionizes-mars-brand-promotion.pdf) | Shared platform supports many brand campaign sites, governance, accessibility and rapid deployment | Use reusable content and technical foundations while allowing each brand to retain its own identity |
 
 Do not turn these cases into a single FMCG template. Choose between corporate manufacturer, consumer brand, product catalogue, DTC commerce, education-led launch, recipe/content platform, campaign hub and multi-market ecosystem according to the actual brief. Vendor-reported conversion or growth metrics are not independently validated here and must not be repeated as guaranteed outcomes.
+ 
+
+## 8. Cross-device animation benchmark and web sustainability guidance
+
+### Cross-device and cross-OS benchmark of modern web animation systems
+
+**Paper:** [A Cross-Device and Cross-OS Benchmark of Modern Web Animation Systems](https://www.mdpi.com/2313-433X/12/1/45), *Journal of Imaging*, 15 January 2026, DOI: 10.3390/jimaging12010045.
+
+The study compares eight web rendering approaches across desktop and mobile platforms, varying animation complexity and object counts. It measures frame rate, CPU use and GPU memory. Its reported results show DOM-based methods remaining stable at lower object counts but degrading as complexity rises; Canvas extends practical scale, while WebGL handles the largest tested scenes most consistently. The authors explicitly describe the workload as a stress-oriented benchmark, not a representative average UI workload. It also notes that canvas pixels do not inherently expose semantic content to assistive technology.
+
+**How to use this evidence**
+- Do not convert the paper's tested object counts into universal thresholds. Device, browser, shader complexity, blending, image size, memory and scene structure all matter.
+- Use semantic HTML for meaningful text, controls, labels and navigation. Canvas/WebGL should render visual layers, not replace the accessible content model.
+- Select DOM/SVG for small semantic interfaces and precise vector artwork; Canvas for larger decorative particle/image fields; WebGL for genuinely complex spatial scenes or shader-driven visuals.
+- Benchmark on the actual target devices and browsers, including a lower-powered mobile device. Record frame rate, CPU/GPU/memory where available, interaction latency, load time and thermal/battery behaviour.
+- Reduce complexity before adding rendering technology: fewer particles, less overdraw, smaller textures, capped DPR, fewer simultaneous effects and visibility-based suspension.
+- Keep a static or reduced-cost fallback for unsupported or constrained devices.
+
+### W3C Web Sustainability Guidelines (2026)
+
+**Primary source:** [W3C Web Sustainability Guidelines](https://www.w3.org/TR/2026/DNOTE-web-sustainability-guidelines-20261208/), published December 2026.
+
+The guidance treats animation as a purposeful design decision: use it when it supports understanding or actions, limit frequency and resource cost, give users control over moving content, and prefer efficient native platform capabilities when they meet the need.
+
+**Transfer into Cipher Depth Web**
+1. Every persistent or repeating animation needs a user-experience reason, bounded replay/iteration or a clear stop condition.
+2. Avoid shipping decorative motion that competes with content or consumes resources without improving comprehension, feedback or brand meaning.
+3. Prefer browser-native animation when it achieves the same result with less main-thread work.
+4. Include a control for meaningful continuous motion, and respect reduced-motion preferences.
+5. Evaluate page weight, image/video dimensions, texture resolution, CPU/GPU load and battery impact as part of visual quality—not as a later engineering concern.
+
+### Evidence boundary
+
+The benchmark is a peer-reviewed technical study with a stress-test methodology; its findings inform renderer selection but do not establish universal performance limits. The W3C sustainability document is a standards-track draft note, not a normative WCAG success criterion. Keep these evidence types distinct.
