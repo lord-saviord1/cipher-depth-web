@@ -22,6 +22,7 @@ Start with SKILL.md and follow the single canonical process in core/workflow.md.
 - capabilities/ — environment detection, browser inspection, practical CSS, Canvas, WebGL, 3D, responsive and interaction engineering.
 - architecture/ — stack selection, accessibility, measurable performance and quality.
 - references/external/ — evidence-backed external reference analyses.
+- references/source-attribution-and-provenance.md — required traceability standard for sources, file paths, licences and code reuse.
 - learning/ — controlled continuous-learning process.
 - tests/ — process, environment, engineering, blind-test and release validation.
 
