@@ -12,7 +12,16 @@ Motion should explain state, hierarchy, continuity or spatial relationships. Eve
 - Forms: visible labels, inline validation, clear success/error states and keyboard operation.
 
 ## Motion accessibility
-Respect `prefers-reduced-motion`. Avoid flashing, excessive scale/rotation, scroll hijacking and motion that delays access to content. Provide pause/stop for persistent nonessential movement where appropriate.
+Respect `prefers-reduced-motion`. Persistent nonessential movement must have a pause/stop mechanism. Avoid flashing, excessive scale/rotation, scroll hijacking and motion that delays access to content. Do not make essential information appear only after an animation completes.
 
 ## Engineering guidance
 Prefer CSS transitions for simple state changes. Use GSAP or a similar timeline library when sequencing complexity justifies it. Use IntersectionObserver for reveal triggers. Pause expensive loops when offscreen or tab-hidden. Avoid layout-thrashing animation; prefer transform and opacity where suitable. Test touch devices and keyboard focus.
+
+## Good vs poor examples
+**Good:** a product gently floats, has a visible pause control, stops when the page is hidden, becomes static under reduced-motion preference and is replaced by a composed still on small/low-power devices.
+
+**Poor:** a full-page scroll animation prevents normal scrolling, the visitor cannot stop it, text moves while being read and the mobile GPU struggles.
+
+**Good:** a button transition confirms the state change immediately and preserves keyboard focus.
+
+**Poor:** a cursor effect imitates a button but has no accessible name, hit target or keyboard operation.
