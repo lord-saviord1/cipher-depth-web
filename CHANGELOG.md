@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased — Site architecture, navigation and motion research
+- Added a project-pattern learning process for inspecting user-owned prior websites and extracting adaptable mechanisms from their actual code, route structure, navigation, intros, doodles, depth and interactions.
 - Added information architecture guidance for single-page, multi-page, persistent-shell, editorial, catalogue, service/location, campaign and hybrid websites.
 - Added navigation planning for persistent headers, drawers, full-screen menus, side rails, mobile variants, route maps and deep links.
 - Added route, section, component, intro and preloader transition systems with accessibility and failure requirements.
