@@ -19,6 +19,9 @@ Load only capabilities required by the brief and available runtime. Check depend
 - 3d-examples-and-recipes.md — practical R3F product stage, CSS scene depth, raw Three.js lifecycle, shader mapping and split-orbit recipes.
 - 3d-asset-pipeline.md — asset inspection, conversion, geometry, UVs, LOD and compression.
 
+## Procedural media production
+- code-generated-audiovisual-production.md — choose between live procedural scenes and rendered code-generated video/audio; design original motion chapters, sound, media contracts and accessible fallbacks when supplied assets are limited.
+
 ## Product engineering and quality
 - interaction-engineering.md — accessible controls, state, forms, overlays and persistence.
 - frontend-performance-and-validation.md — budgets, measurement, visual regression and release evidence.
