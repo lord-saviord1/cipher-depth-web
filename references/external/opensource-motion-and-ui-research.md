@@ -57,6 +57,19 @@ Also inspected animations-loaders/apex-scroll-hero. It maps native scroll progre
 
 The root LICENSE was inspected and is MIT with an explicit scope notice: it covers contributor-authorised material while third-party resources retain their own licences. A root MIT licence is not blanket permission for all included materials. A project-level THIRD_PARTY_NOTICES file was not present at one selected path; verify exact notices and provenance before reuse.
 
+
+### Further Animmaster source inspections
+
+- **Dragon-Scroll-Effect**: GSAP ScrollTrigger ties per-character SplitText reveals to each work item and uses clip-path polygons to reveal and then taper the image at the end of its scroll interval. Transfer the paired image/title choreography; avoid creating one ScrollTrigger per glyph at scale without profiling and clean teardown.
+- **scroll-section-animation**: each panel's inner container rotates toward a flat state while the next section approaches; earlier panels are pinned with pinSpacing disabled. This is a layered chapter handoff pattern. It can create overlap and depth, but pinning must be checked for mobile, keyboard, reduced motion and scroll restoration.
+- **floating-videos**: click-triggered media cards spawn near the pointer, rise and fade. It demonstrates playful, user-triggered media composition; production versions need bounded item counts, accessible controls, touch alternatives, media pause, reduced motion and no unsolicited sound.
+- **shader-gallary**: a Three.js spiral of image tiles uses custom geometry and shaders, Lenis scroll input, velocity-based rotation and pointer parallax. Transfer the idea of a spatial image archive, not the permanent render loop or smooth-scroll dependency by default.
+- **mask-image-hover**: a pointer-following circular clip-path reveals a second image layer. This is a useful image comparison/reveal mechanism; provide a non-pointer equivalent and avoid hover-only content.
+- **curve-gallary**: a Three.js gallery places image planes along exported Blender curves and changes the path with buttons; camera progress follows input and focused objects scale forward. Transfer the concept of a navigable visual path only when users benefit from exploratory browsing. The source uses wheel/touch/pointer observation and a perpetual render loop, which need careful accessibility/performance adaptation.
+- **Creative-Clutter**: GSAP Flip animates a collection of objects between chaos, cleanup and notebook arrangements. This demonstrates that a page's layout can be an interaction state, not just a fixed grid. Preserve readable object labels, deterministic arrangement, semantic order and mobile layout.
+
+All selected Animmaster repositories still have no declared repository licence surfaced in metadata. Treat them as inspiration only until the owner provides terms or a compatible licence is verified.
+
 ## 4. Research rules
 1. Distinguish repository metadata, source inspection, live visual inspection and execution testing.
 2. Record exact paths and observed mechanisms.
