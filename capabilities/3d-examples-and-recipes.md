@@ -219,3 +219,23 @@ A split orbit can create depth around a central product without requiring a full
 - Can keyboard and touch users access equivalent information and actions?
 - Are loading, error and context-loss states handled?
 - Has the scene been checked on a real mobile device or clearly marked as untested?
+
+
+## Recipe 6 — Multi-model product configurator
+
+Use when a catalogue contains several real 3D models and visitors need to switch between them in one persistent stage.
+
+Architecture:
+- Keep the selector and product facts in semantic HTML.
+- Store each model's asset URL, scale, position, orientation and optional material/environment preset in a data map.
+- Load only the selected model where possible; show a useful loading state and preserve the previous selection if a new asset fails.
+- Normalise model scale, pivot, orientation and material response during asset preparation rather than relying on scattered arbitrary scale values.
+- Keep camera controls constrained to useful inspection angles; avoid allowing the model to disappear from view.
+- Dispose geometries, materials and textures when replacing models.
+- Provide a static product image, accessible selector and clear product name/description when WebGL is unavailable.
+
+Source studies:
+- [Animmaster/3D-Cars](https://github.com/Animmaster/3D-Cars): multiple GLB assets selected through a React Three Fiber scene, with environment lighting and contact shadows.
+- [Animmaster/CustomWheels](https://github.com/Animmaster/CustomWheels): model selection and environment preset switching with Valtio state.
+
+These are reference implementations, not production-ready code to transplant. Validate the rights and technical quality of every supplied GLB.
