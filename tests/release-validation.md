@@ -121,3 +121,16 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 78. Does a multi-page commerce or entertainment site receive a route architecture matching its distinct catalogue, detail, cart/subscription and support tasks?
 79. Does the agent treat repository examples as evidence and independently recreate techniques rather than copying source or bundled assets?
 80. Does the agent record exact source paths, licence state, inspection depth and what remains unverified?
+
+
+## Source attribution and material-transition tests
+
+81. Does every external technique cite a clickable source URL and the exact file/page inspected where known?
+82. Does the agent distinguish an idea reference, source study, independent implementation and verified code reuse?
+83. Does it avoid implying a private agreement, code permission or asset licence that has not been established?
+84. Does it avoid publishing private comments, DMs or unrelated conversation material as evidence?
+85. Does an ASCII route transition behave differently from an ASCII preloader and preserve real route content underneath?
+86. Does the folding-paper transition have a clearly labelled source status when the original reference has not yet been identified?
+87. Does the water/refraction recipe cite the inspected water-effect shader and include a non-WebGL fallback?
+88. Does the tiled flip recipe cite flip-effect and avoid describing it as the same thing as a continuous paper fold?
+89. Does the deployment report distinguish a GitHub-hosted development repository from a production website/server deployment?
