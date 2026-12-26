@@ -43,3 +43,8 @@ The workflow, templates, cross-niche composition logic, autonomous build contrac
 ## Creative motion and media production
 
 Cipher Depth Web treats interaction and motion as a cross-niche capability, not a fixed aesthetic. It can select route transitions, loaders, click/hover responses, scroll choreography, procedural visuals and code-generated audiovisual assets when they serve the brief. See [the motion and UI research](references/external/opensource-motion-and-ui-research.md) and [code-generated audiovisual production](capabilities/code-generated-audiovisual-production.md). The skill must check actual tool availability and preserve accessible, responsive fallbacks.
+
+
+## Portable skill and tool ecosystem
+
+The skill is designed to work across different AI accounts and agent hosts. It checks which specialist skills, plugins, browser tools, code runtimes, image/video/3D capabilities and integrations are actually available, then selects only what the project needs. Missing tools trigger an honest fallback, not a false promise. See [capability ecosystem compatibility](core/capability-ecosystem-compatibility.md).
