@@ -547,3 +547,57 @@ A GSAP or equivalent timeline owns transition progress and animates shader unifo
 - Use one source of truth for progress; avoid independent timers fighting route state.
 - Keep pointer/click/touch input scoped to the intended component.
 - Source: [Codrops GSAP Shader Ripples and Reveals](https://tympanus.net/codrops/2025/10/08/how-to-animate-webgl-shaders-with-gsap-ripples-reveals-and-dynamic-blur-effects/).
+
+## 72. Elastic spotlight list with floating previews
+
+A list item expands while neighbouring rows contract according to distance; a small set of preview cards follows the active row with elastic offsets and randomized rotation.
+- Use for a compact portfolio, product family or editorial index where each row needs a visual preview without turning the whole page into a card grid.
+- Treat pointer hover as enhancement only: support keyboard focus, click/tap selection and a stable selected state. Keep row heights readable and avoid layout thrash by measuring after fonts/images settle.
+- Use deterministic offsets for repeatability; randomize once per item rather than on every pointer event. Disable the floating layer on coarse pointers and reduced motion.
+- Source study: [Animmaster/bounce-hover](https://github.com/Animmaster/bounce-hover/blob/main/script.js), `script.js` (GSAP, CustomEase, Lenis).
+
+## 73. Pinned image sequence with geometric aperture changes
+
+A pinned story stage advances through a sequence of images. Each image is revealed through a changing polygon aperture while image scale and copy visibility are coordinated to the same scroll progress.
+- Use for a campaign narrative or product story where the images form a deliberate progression, not for ordinary content pages.
+- Model each stage as explicit progress intervals; use native scroll timelines when possible and GSAP/ScrollTrigger only when orchestration needs exceed CSS.
+- Keep pin duration short and content legible. Provide a sequential non-pinned layout and reduced-motion mode; recalculate on resize and avoid scroll hijacking.
+- Source study: [Animmaster/Dive-in-effect](https://github.com/Animmaster/Dive-in-effect/blob/main/script.js), `script.js`.
+
+## 74. Cursor-distance variable typography
+
+Each character in a heading receives variable-font axis values based on its distance from a smoothed pointer position, creating a moving pressure field across the text.
+- Use for a short expressive headline or identity moment when a suitable variable font exposes the required axes.
+- Verify actual font axis support (for example `wght`, `wdth` and `ital`) instead of assuming all variable fonts support them. Keep copy selectable and semantic.
+- Use a static weight/width state for touch, keyboard, reduced motion and missing-font cases. Stop animation when offscreen or document-hidden; do not run an unconditional animation frame loop.
+- Source study: [Animmaster/Dynamic-font-weight](https://github.com/Animmaster/Dynamic-font-weight/blob/main/script.js), `script.js`.
+
+## 75. Multi-model 3D product configurator
+
+A persistent Three.js/R3F stage swaps between a catalogue of GLB models while HTML controls select the active model; lighting, environment reflections, contact shadows and post-processing establish a consistent product stage.
+- Use when accurate geometry is supplied and inspecting shape is genuinely useful to the buying or learning decision.
+- Store each model's URL, scale, position, camera framing and loading weight as explicit metadata; do not assume one scale fits all assets. Lazy-load non-selected models and dispose of replaced resources.
+- Keep selectors in semantic HTML, show model-specific readiness/errors, cap DPR and effects, and provide equivalent product photography for unsupported or low-powered devices.
+- Source study: [Animmaster/3D-Cars](https://github.com/Animmaster/3D-Cars/blob/main/src/index.js), `src/index.js`; [models.js](https://github.com/Animmaster/3D-Cars/blob/main/src/models.js); [effects.js](https://github.com/Animmaster/3D-Cars/blob/main/src/effects.js). The inspected demo includes hard-coded model transforms and a high-cost environment/post-processing setup; treat it as a study, not a production blueprint.
+
+## 76. Pointer-disturbed particle logo
+
+A raster logo is sampled into point particles. Pointer proximity applies a force field, velocity is damped, and a restoring force returns displaced particles toward their original positions; WebGL buffers render the field.
+- Use for a brand intro or interactive identity moment where a logo can become a responsive material.
+- Keep particle count bounded and profile the full update loop: a per-particle CPU physics pass can become expensive even when rendering is GPU-backed. Use visibility suspension, DPR caps, pointer/touch alternatives and a static SVG/PNG fallback.
+- Do not make the logo the only way to identify the brand or access navigation.
+- Source study: [Animmaster/Particle-logo-simulation](https://github.com/Animmaster/Particle-logo-simulation/blob/main/js/app.min.js), `js/app.min.js` (minified bundle; mechanism inspected, maintainability limited).
+
+## 77. Six-face 3D card with post-flip pointer tilt
+
+A card is built as a six-face CSS 3D cuboid. Hover first flips the cube to reveal its reverse, then pointer position adds a separate tilt; pointer exit resets both states.
+- Use sparingly for tactile project tiles, feature cards or playful product details where the reverse side contains genuinely useful information.
+- Separate flip and tilt state so the pointer cannot interrupt the flip midway. Support focus and click/tap activation, preserve a readable non-3D card, and avoid requiring hover to discover content.
+- Source study: [Animmaster/3D-CARDS](https://github.com/Animmaster/3D-CARDS/blob/main/script.js), `script.js`.
+
+## 78. Readiness-gated hero reveal
+
+A staged intro reveals the logo, hero image, headline and navigation in a coordinated sequence after an initial loading phase.
+- Use only when there is a meaningful short brand introduction; do not block access to content merely to perform a loader animation.
+- Gate on actual critical asset readiness, not a random or fabricated percentage. Add a skip path, timeout/error escape, reduced-motion path and a useful initial hero fallback.
+- Source study: [Animmaster/hero-animation](https://github.com/Animmaster/hero-animation/blob/main/script.js), `script.js`. The inspected example increments a random counter to 100 and uses fixed delays; do not reproduce that fake-progress behaviour.
