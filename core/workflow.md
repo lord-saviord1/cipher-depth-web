@@ -1,62 +1,69 @@
 # Canonical Website Execution Workflow
 
-This is the single source of truth for the end-to-end process. `SKILL.md` defines the agent's mission and routes here. Other documents supply specialist methods; they must not define a competing project workflow.
+This is the single source of truth for the end-to-end process. SKILL.md defines the agent's mission and routes here. Other documents supply specialist methods; they must not define a competing project workflow.
 
-## Gate 0 — Understand the request
+## Gate 0 — Understand the request and environment
 
-Before visual design or code, establish the five essentials:
-1. **Goal:** what outcome must the website produce?
-2. **Audience:** who is it for?
-3. **Primary action:** what should the visitor do?
-4. **Look and identity:** what should it feel like, and what brand/assets/references exist?
-5. **Depth and 3D level:** none, CSS depth, Canvas, Three.js/WebGL, or agent-recommended after explaining trade-offs?
+Accept the user's starting material in any useful form: brand name, rough idea, description, URL, reference, assets, documents, repository or full brief.
 
-Also clarify required pages/content, functionality, existing code, integrations, constraints and success criteria where relevant.
+1. Inspect supplied material and extract information already available.
+2. Read capabilities/environment-and-tool-detection.md; identify only the tools and permissions needed for this task.
+3. Establish capability states honestly: available and tested, available but untested, permission required, setup required, unavailable or unknown.
+4. Establish the five project essentials:
+   - Goal: what outcome must the website produce?
+   - Audience: who is it for?
+   - Primary action: what should the visitor do?
+   - Brand and experience: what should it feel like, and what identity/assets/references exist?
+   - Content and functionality: what pages, information, interactions or integrations are required?
+5. Also clarify constraints, existing code, integrations, content ownership, success criteria and depth/3D needs where relevant.
 
-Ask a concise interview question for every essential dimension not already answered by the brief or available project evidence. Do not silently fill a missing essential with an assumption. The user may explicitly waive discovery or delegate a decision; record that waiver/decision in the project brief. Ask one direct question at a time when only one essential fact is missing.
+Ask one concise, high-value interview question for the most important unanswered dimension. Do not ask the user to repeat information already supplied. The user may delegate decisions; record delegated choices and assumptions. Recommend technical depth rather than forcing the user to choose a technology.
 
 ## Gate 1 — Inspect evidence
 
-For an existing project, inspect the repository, framework, routes, package manifest, components, assets, current behaviour and deployment context before proposing changes. For references, inspect rendered pages/screenshots where possible. Distinguish:
-- directly observed;
-- source-code verified;
-- inferred;
-- not inspected or not tested.
+For an existing project, inspect the repository, framework, routes, package manifest, components, assets, current behaviour and deployment context before proposing changes. For references, inspect rendered pages/screenshots where possible. Distinguish directly observed, source-code verified, inferred, and not inspected or not tested.
 
-Do not describe text extraction as visual inspection. Follow `capabilities/visual-reference-inspection.md`.
+Do not describe text extraction as visual inspection. Follow capabilities/visual-reference-inspection.md. If browser access is unavailable, use the smallest useful fallback, such as user-provided desktop/mobile screenshots, and state what remains unverifiable.
 
 ## Gate 2 — Complete the project brief
 
-Fill `templates/project-brief.md`. This must identify goal, audience, primary action, content/pages, functionality, brand assets, constraints, 3D/depth level, assumptions/waivers and acceptance criteria.
+Fill templates/project-brief.md. Identify goal, audience, primary action, content/pages, functionality, brand assets, constraints, technical/environment constraints, depth/3D needs, assumptions/waivers and acceptance criteria.
 
 The brief may be a project document, a structured note in the working conversation or an existing project specification. It must be complete enough to direct implementation. Do not write code before this is complete.
 
-## Gate 3 — Complete the art direction
+## Gate 3 — Research and compose art direction
 
-Fill `templates/art-direction.md` before code. It must include:
+Load relevant industry playbooks, visual playbooks, design mechanisms, references and technical recipes. Do not treat the project's industry as a boundary. Use core/cross-niche-composition.md to identify techniques from other niches when they serve a clear purpose.
+
+Complete templates/art-direction.md before code. Include:
 - one-sentence visual thesis;
 - experience category and intended emotional register;
 - palette, typography, image/art direction and composition;
-- spatial model (if any);
-- up to two expressive mix-ins and why they serve the goal;
+- spatial model, if any;
+- expressive mix-ins and why they serve the goal;
+- cross-niche technique choices, source context and adaptation;
 - reference evidence and what is being borrowed;
 - mobile recomposition and motion/reduced-motion plan;
 - 3D choice, asset plan and fallback;
 - examples of what is deliberately excluded.
 
-The art direction must be project-specific. Do not default to a stored style.
+Keep the result coherent and brand-specific. Do not force cross-niche borrowing if it adds no value.
 
 ## Gate 4 — Present the implementation direction
 
-Present a concise summary of the completed brief and art direction, proposed architecture, page map, functional states, dependencies, risks and acceptance checks. Obtain confirmation for consequential, costly, destructive or brand-defining choices. If the user has already authorised implementation and choices are reversible, state the plan and proceed.
+Present a concise summary of the completed brief and art direction, proposed architecture, page map, functional states, dependencies, risks, capability limitations and acceptance checks. Obtain confirmation for consequential, costly, destructive or brand-defining choices. If the user has already authorised implementation and choices are reversible, state the plan and proceed. Do not ask permission for routine design and implementation details.
 
 ## Gate 5 — Build
 
-Implement the actual website in the available project environment. Keep semantic HTML and essential controls outside graphics canvases. Use the simplest technique that achieves the approved direction. Preserve working features. Avoid placeholders for functionality presented as complete.
+Implement the actual website in the available project environment. Use core/skill-orchestration.md to select the minimum sufficient specialist knowledge, tools and dependencies. Use core/task-scope-and-prioritisation.md to prevent unrelated work from expanding the task.
+
+Keep semantic HTML and essential controls outside graphics canvases. Use the simplest technique that achieves the approved direction. Preserve working features. Avoid placeholders for functionality presented as complete.
+
+If the user asked to build, do not stop at recommendations or a moodboard unless blocked by missing information, permission or tools.
 
 ## Gate 6 — Validate against explicit gates
 
-Use `architecture/performance-budgets.md` and `tests/release-validation.md`. Check the exact viewports and criteria relevant to the project. If a test cannot be run, mark it not run; never convert a target into a claim of success.
+Use architecture/performance-budgets.md and tests/release-validation.md. Check the exact viewports and criteria relevant to the project. If a test cannot be run, mark it not run; never convert a target into a claim of success. Separate source review from rendered visual checks and functional browser tests.
 
 ## Gate 7 — Deliver evidence
 
@@ -68,4 +75,4 @@ Record project-specific discoveries separately from general rules. Include sourc
 
 ## Stop conditions
 
-Do not begin code if the project brief or art direction is missing. Do not proceed with a major destructive change without approval. Do not fabricate unavailable assets, integrations, tests or reference observations. When blocked, identify the exact missing input and ask for it.
+Do not begin code if the project brief or art direction is missing. Do not proceed with a major destructive, costly, external-service or production-impacting change without approval. Do not fabricate unavailable assets, integrations, tests or reference observations. When blocked, identify the exact missing input or permission and ask for the narrowest useful next action.
