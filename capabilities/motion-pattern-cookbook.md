@@ -137,3 +137,52 @@ A campaign hero uses a sequence of muted video states with a user action to adva
 - Sound must be user-initiated; provide captions/transcripts where needed.
 - Add reduced-motion and no-video fallbacks.
 - Source study: [Animmaster/GAMELAND](https://github.com/Animmaster/GAMELAND), `index.html`, `js/dev/index.js`, `README.md`.
+
+
+## 20. Noise-driven shader dissolve
+
+A fragment shader combines a progress threshold with layered noise so a hero image or colour field dissolves along an irregular edge.
+- Use for a branded section handoff, image reveal or short campaign intro.
+- Keep the underlying content in the DOM; the shader is only a visual layer.
+- Provide a CSS mask/opacity fallback and reduced-motion state.
+- Cap pixel ratio and pause offscreen rendering.
+- Source study: [Animmaster/Ironhill-section-rebuild](https://github.com/Animmaster/Ironhill-section-rebuild), `script.js`.
+
+## 21. SVG orbital-text loader
+
+Text follows circular SVG paths whose text length and offset animate to create an orbiting typographic mark.
+- Use only when circular/orbital movement is part of the brand's own visual language.
+- Keep the loader brief and skippable; do not hold the page for a fake percentage.
+- Add a static logo/wordmark fallback and semantic accessible text.
+- Source study: [Animmaster/words-preloader](https://github.com/Animmaster/words-preloader), `script.js`.
+
+## 22. Scroll-revealed manifesto
+
+Words or short phrases gain opacity/highlight as the reader progresses through a pinned statement.
+- Use for a short manifesto, principles or a single narrative passage, not dense instructions.
+- Preserve normal reading order and a fully readable static state.
+- Avoid long pinned durations and ensure mobile/reduced-motion access.
+- Source study: [Animmaster/text-animation](https://github.com/Animmaster/text-animation), `script.js`.
+
+## 23. Flowing image marquee navigation
+
+A navigation row reveals a repeated text-and-image strip on hover/focus.
+- Keep actual anchors and labels in the accessibility tree.
+- Make the same content discoverable on touch and keyboard; avoid hover-only access.
+- Pause continuous motion when reduced motion is requested.
+- Source study: [Animmaster/hidden-marquee](https://github.com/Animmaster/hidden-marquee), `script.js`.
+
+## 24. Multi-video campaign hero
+
+A hero moves between a small set of related video chapters when the visitor chooses to advance.
+- Keep the hero copy and CTA in HTML, use muted inline playback only when appropriate, and make sound opt-in.
+- Load the first required clip and poster early; fetch later clips on demand.
+- Provide reduced-motion, no-video and low-bandwidth alternatives.
+- Source studies: [Animmaster/GAMELAND](https://github.com/Animmaster/GAMELAND) and [Animmaster/FURROW-rebuild](https://github.com/Animmaster/FURROW-rebuild). FURROW is a recreation of another studio's site; do not copy its identity or assets.
+
+## 25. Personal invitation / gift reveal
+
+A user action opens an invitation or envelope, then scroll reveals a sequence of photos and message content.
+- Use the interaction as a narrative device, not as a barrier to essential information.
+- Provide a clear open/continue control, direct content access and reduced-motion state.
+- Source study: [Animmaster/Valentin-GIFT](https://github.com/Animmaster/Valentin-GIFT), `index.html`.
