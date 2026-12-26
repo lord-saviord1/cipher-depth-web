@@ -601,3 +601,25 @@ A staged intro reveals the logo, hero image, headline and navigation in a coordi
 - Use only when there is a meaningful short brand introduction; do not block access to content merely to perform a loader animation.
 - Gate on actual critical asset readiness, not a random or fabricated percentage. Add a skip path, timeout/error escape, reduced-motion path and a useful initial hero fallback.
 - Source study: [Animmaster/hero-animation](https://github.com/Animmaster/hero-animation/blob/main/script.js), `script.js`. The inspected example increments a random counter to 100 and uses fixed delays; do not reproduce that fake-progress behaviour.
+
+ 
+## 79. Renderer selection by scene complexity and semantics
+
+Choose the rendering medium according to what the visual elements do, not according to novelty.
+- **DOM/HTML:** semantic text, controls, navigation, forms, small interactive lists and accessible content.
+- **SVG:** crisp vector illustration, logos, diagrams, paths and moderate numbers of individually addressable shapes.
+- **Canvas 2D:** larger decorative particle fields, image mosaics and many lightweight visual objects that do not each need native semantics.
+- **WebGL/WebGPU:** complex spatial scenes, dense particle systems, shader materials, 3D product stages and image deformation when the experience justifies their cost.
+- Keep meaningful content and controls in semantic HTML even when a canvas/WebGL layer visually surrounds them.
+- Profile actual target devices; no object-count threshold is universal. Reduce overdraw, texture size, DPR, particle count and concurrent effects before escalating renderer complexity.
+- Research basis: [2026 cross-device web animation benchmark](https://www.mdpi.com/2313-433X/12/1/45). The paper uses a stress-test workload; treat its results as comparative evidence, not a universal cutoff.
+
+## 80. Motion and resource budget
+
+Treat motion as part of the page's performance and sustainability budget.
+- Give each repeating animation a clear purpose, bounded iteration or explicit stop/control.
+- Avoid simultaneous decorative loops that compete for attention or keep the GPU active without user benefit.
+- Pause or reduce offscreen, hidden-tab and inactive effects; cap DPR and texture resolution on constrained devices.
+- Prefer native browser timelines and compositor-friendly properties when they meet the design need.
+- Provide meaningful reduced-motion and static states; do not leave content hidden when animation is suppressed.
+- Research basis: [W3C Web Sustainability Guidelines (2026)](https://www.w3.org/TR/2026/DNOTE-web-sustainability-guidelines-20261208/). This is a draft note, not a normative WCAG success criterion.
