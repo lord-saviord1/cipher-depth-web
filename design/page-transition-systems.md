@@ -50,3 +50,16 @@ ASCII progress, terminal status or typewriter can express an authentic technical
 Test first load, deep links, refresh, internal navigation, rapid clicks, back/forward, slow network, failed assets, reduced motion, keyboard, screen reader announcements, touch, narrow screens, low-power devices, focus, scroll restoration and no-animation fallback.
 
 Related: architecture/website-information-architecture-and-navigation.md; capabilities/motion-systems.md; tests/release-validation.md.
+
+## Material-led route transitions
+
+A transition can be built around the physical behaviour of a material rather than a generic fade/slide.
+
+### ASCII field
+The outgoing composition resolves into a character field; glyph density and position then reassemble into the incoming title or image silhouette. Keep the real route available underneath and treat this as a short visual handoff, not a preloader. See recipe 35 in capabilities/motion-pattern-cookbook.md.
+
+### Folding paper
+A layered sheet folds along a few controlled creases, compresses into a fully folded form, then snaps or flips to reveal the next scene. Use consistent perspective, fold shadows and edge highlights. Provide a short fade/instant fallback. See recipe 36 in the motion cookbook. The exact visual source has not yet been identified; the recipe records the maintainer's described reference rather than inventing a source citation.
+
+### Water and light
+A ripple field distorts the outgoing/incoming image while specular highlights respond to surface normals. Use only where a liquid material is relevant; preserve readable content and provide a non-WebGL fallback. Source study: https://github.com/Animmaster/water-effect, script.js. See recipe 37 in the motion cookbook.
