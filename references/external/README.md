@@ -9,7 +9,6 @@ A reference is useful only when its mechanism, evidence and limits are recorded.
 | [&Walsh](and-walsh.md) | Concept-led identity, typographic motif and flexible brand systems | Official portfolio and case study reviewed |
 | [MSCHF](mschf.md) | Conceptual drops, format-as-storytelling and independent campaign worlds | Official project archive reviewed; microsites not all inspected |
 | [Wild Plus](wild-plus.md) | User-selected creative reference | Pending visual inspection; no mechanism claims |
-| [Animmaster repository inventory](animmaster-repository-inventory.md) | Tracked public repository search results, source-review coverage, tree-only items and count discrepancy | 86 connector-search results; cached profile snapshot showed 90; not a verified complete account list |
 | [Open-source motion and UI research](opensource-motion-and-ui-research.md) | Source-inspected transitions, loaders, menus, scroll scenes, shader experiments, FLIP layouts and complete-site patterns | Selected source files inspected; runtime/browser validation remains separate |
 | [Code-generated audiovisual production](../../capabilities/code-generated-audiovisual-production.md) | Original procedural scenes, code-composed video, optional synthesized sound and media fallbacks | Capability design documented; tool/runtime execution and rendered output tests pending |
 
@@ -36,4 +35,3 @@ A reference is useful only when its mechanism, evidence and limits are recorded.
 
 - [Source attribution and provenance](../source-attribution-and-provenance.md) — required source links, exact file paths, evidence levels, licence status and code-reuse status.
 - [Knowledge ingestion and curation](../../core/knowledge-ingestion-and-curation.md) — source intake, evidence grading and promotion into reusable capability.
-- [Animmaster repository inventory](animmaster-repository-inventory.md) — indexed research coverage and account-count discrepancy.
