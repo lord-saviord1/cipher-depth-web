@@ -298,3 +298,65 @@ A surface is divided into tiles that flip around a shared axis, either individua
 - Keep tile count responsive and avoid requiring hover; provide click/tap and keyboard equivalents.
 - Ensure each tile reveals a meaningful visual state rather than a blank or misleading fragment.
 - Source: https://github.com/Animmaster/flip-effect, index.html, script.js and styles.css. The inspected demo creates a 6×6 tile field with front/back image faces and staggered rotation. A paper fold is a different, more continuous material transition; do not conflate the two.
+
+
+## 17. Noise-dissolve scene reveal
+
+A full-viewport shader plane uses a noise field to create an irregular edge that progressively uncovers or erases the next visual state.
+- Use for a deliberate campaign or portfolio chapter handoff, not every route.
+- Drive one progress uniform from a controlled timeline or scroll section; do not make route completion depend on scroll position.
+- Keep destination content in the DOM, preserve focus and provide a CSS mask/fade fallback.
+- Cap pixel ratio, pause offscreen and handle WebGL failure.
+- Source study: [Animmaster/Ironhill-section-rebuild](https://github.com/Animmaster/Ironhill-section-rebuild/blob/main/script.js), `script.js`.
+
+## 18. Spatial typography and horizontal showcase
+
+A pinned chapter moves a card strip horizontally while repeated letters travel along 3D curves and a canvas grid shifts with progress.
+- Use when the work itself benefits from a staged, immersive showcase.
+- Keep scroll progress understandable; provide a sequential mobile composition and reduced-motion path.
+- Avoid long forced pin durations and stop render loops when the scene is not visible.
+- Source study: [Animmaster/Show-case-effect](https://github.com/Animmaster/Show-case-effect/blob/main/script.js), `script.js`.
+
+## 19. Paired outgoing/incoming image masks
+
+A fixed preview stack closes the previous image with a clip-path while the next image opens in sync with the content section.
+- Use for editorial chapters, case studies or image-led product stories with a clear one-to-one section mapping.
+- Keep image meaning available in the document flow; mobile can use ordinary sequential images.
+- Test direct links, keyboard reading order and reduced motion.
+- Source study: [Animmaster/Gabriel-Contassot-Scroll-Animation](https://github.com/Animmaster/Gabriel-Contassot-Scroll-Animation/blob/main/script.js), `script.js`.
+
+## 20. Typography-led section handoff
+
+Large headings reveal through a clip boundary, travel in opposing directions and scale as the next section takes over.
+- Use when the brand's language or typography is the main visual identity.
+- Keep actual text selectable; do not replace meaningful copy with canvas glyphs.
+- Avoid pinning the only copy or hiding the content needed to understand a service.
+- Source study: [Animmaster/Scroll-Animation-WonJyou](https://github.com/Animmaster/Scroll-Animation-WonJyou/blob/main/script.js), `script.js`.
+
+## 21. Radial collection-to-feature focus
+
+A circular collection of cards rotates/scales to bring a selected item into focus, then reveals its title or detail state.
+- Keep every item reachable as a semantic button/link and provide a direct route to its detail.
+- Include keyboard operation, explicit close/back action and a mobile list/grid alternative.
+- Source study: [Animmaster/Circular-Gallery](https://github.com/Animmaster/Circular-Gallery/blob/main/script.js), `script.js`.
+
+## 22. Three-panel clip-mask slider
+
+Previous, current and next panels occupy stable positions; a directional change opens the incoming mask, closes the outgoing mask, counter-rotates image wrappers and moves title characters.
+- Coordinate slide identity, title, counter and preview through one state machine.
+- Provide visible previous/next controls, keyboard support and a labelled slide position.
+- Source study: [Animmaster/Smooth-slider](https://github.com/Animmaster/Smooth-slider/blob/main/script.js), `script.js`.
+
+## 23. Fluid-trail image reveal
+
+A low-resolution simulation stores a decaying pointer trail in alternating render targets. A display shader uses that field as a mask between two images.
+- This is a reveal transition, not merely a liquid-looking background.
+- Separate simulation resolution from display resolution; feature-detect float textures and WebGL.
+- Do not globally cancel touch scrolling; keep the interaction scoped to its canvas and offer a static/tap alternative.
+- Source study: [Animmaster/LandoNorris-Effect](https://github.com/Animmaster/LandoNorris-Effect/blob/main/script.js) and [its shader pair](https://github.com/Animmaster/LandoNorris-Effect/blob/main/shaders.js).
+
+## 24. Wheel-driven carousel (not a route transition)
+
+A looping slider can accept wheel input and animate between slides, but this is a carousel interaction rather than a page-transition system.
+- Keep explicit controls and do not hijack normal document scrolling.
+- Source study: [Animmaster/Blur-Slider](https://github.com/Animmaster/Blur-Slider/blob/main/script.js), `script.js`.
