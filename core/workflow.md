@@ -16,6 +16,7 @@ Accept the user's starting material in any useful form: brand name, rough idea, 
    - Brand and experience: what should it feel like, and what identity/assets/references exist?
    - Content and functionality: what pages, information, interactions or integrations are required?
 5. Also clarify constraints, existing code, integrations, content ownership, success criteria and depth/3D needs where relevant.
+6. Determine whether the project needs a single-page narrative, multi-page site, persistent shell, editorial/archive, catalogue, location/service network, campaign microsite or hybrid. Never default to one page. Use architecture/website-information-architecture-and-navigation.md.
 
 Ask one concise, high-value interview question for the most important unanswered dimension. Do not ask the user to repeat information already supplied. The user may delegate decisions; record delegated choices and assumptions. Recommend technical depth rather than forcing the user to choose a technology.
 
@@ -31,7 +32,11 @@ Fill templates/project-brief.md. Identify goal, audience, primary action, conten
 
 The brief may be a project document, a structured note in the working conversation or an existing project specification. It must be complete enough to direct implementation. Do not write code before this is complete.
 
-## Gate 3 — Research and compose art direction
+## Gate 3 — Design information architecture and navigation
+
+Create a route map and page-family plan before visual styling. Decide which content belongs on distinct routes, how pages cross-link, what navigation persists, how desktop/mobile menus behave, and whether the shell remains stable across route changes. Record deep-link, refresh, history, active-route, breadcrumb and not-found requirements. Do not confuse page architecture with transition effects.
+
+## Gate 4 — Research and compose art direction
 
 Load relevant industry playbooks, visual playbooks, design mechanisms, references and technical recipes. Do not treat the project's industry as a boundary. Use core/cross-niche-composition.md to identify techniques from other niches when they serve a clear purpose.
 
@@ -49,11 +54,11 @@ Complete templates/art-direction.md before code. Include:
 
 Keep the result coherent and brand-specific. Do not force cross-niche borrowing if it adds no value.
 
-## Gate 4 — Present the implementation direction
+## Gate 5 — Present the implementation direction
 
-Present a concise summary of the completed brief and art direction, proposed architecture, page map, functional states, dependencies, risks, capability limitations and acceptance checks. Obtain confirmation for consequential, costly, destructive or brand-defining choices. If the user has already authorised implementation and choices are reversible, state the plan and proceed. Do not ask permission for routine design and implementation details.
+Present a concise summary of the completed brief and art direction, proposed architecture, full route map, navigation model, page-family layouts, transition language and functional states, dependencies, risks, capability limitations and acceptance checks. Obtain confirmation for consequential, costly, destructive or brand-defining choices. If the user has already authorised implementation and choices are reversible, state the plan and proceed. Do not ask permission for routine design and implementation details.
 
-## Gate 5 — Build
+## Gate 6 — Build
 
 Implement the actual website in the available project environment. Use core/skill-orchestration.md to select the minimum sufficient specialist knowledge, tools and dependencies. Use core/task-scope-and-prioritisation.md to prevent unrelated work from expanding the task.
 
@@ -61,15 +66,15 @@ Keep semantic HTML and essential controls outside graphics canvases. Use the sim
 
 If the user asked to build, do not stop at recommendations or a moodboard unless blocked by missing information, permission or tools.
 
-## Gate 6 — Validate against explicit gates
+## Gate 7 — Validate against explicit gates
 
 Use architecture/performance-budgets.md and tests/release-validation.md. Check the exact viewports and criteria relevant to the project. If a test cannot be run, mark it not run; never convert a target into a claim of success. Separate source review from rendered visual checks and functional browser tests.
 
-## Gate 7 — Deliver evidence
+## Gate 8 — Deliver evidence
 
 Deliver the website or exact repository changes, how to run/deploy, what works, what was tested, what remains untested, known limitations and any follow-up needed. Include screenshots or preview links only when actually captured and verified.
 
-## Gate 8 — Capture learning
+## Gate 9 — Capture learning
 
 Record project-specific discoveries separately from general rules. Include source/evidence, conditions, confidence and failure modes. Promote a technique to a reusable rule only after it works in more than one relevant context or has strong external evidence.
 
