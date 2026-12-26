@@ -5,7 +5,7 @@
 ## 1. Animmaster motion studies
 Owner page: https://github.com/Animmaster
 
-GitHub repository search returned 86 public repositories at research time. The collection spans transitions, preloaders, menus, scroll effects, 3D, shaders, galleries, sliders, hover effects and full website builds.
+GitHub repository search surfaced 86 public repositories for this owner query. A separately opened profile snapshot displayed a repository tab count of 90, so the search result is not a reliable account-wide total. The four-item discrepancy is unresolved: the search endpoint may omit repositories it does not index or otherwise return. Do not report 86 as the complete account inventory. The 86 surfaced repositories are the current connector-searchable working set; continue reconciling against the profile's full repository listing before calling the account audit complete. The collection spans transitions, preloaders, menus, scroll effects, 3D, shaders, galleries, sliders, hover effects and full website builds.
 
 | Repository | Inspected material | Reusable idea | Caution |
 |---|---|---|---|
@@ -85,6 +85,15 @@ All selected Animmaster repositories still have no declared repository licence s
 
 These examples reinforce the rule: route architecture follows the actual content and visitor jobs. A floating nav, multiple sections or scroll choreography does not by itself make a site multi-page; distinct visitor tasks and content entities may.
 
+### Account-wide inventory and coverage status
+
+- Profile snapshot observed: 90 repositories shown in the profile's repository tab.
+- Connector repository search observed: 86 results for `user:Animmaster` (including a `fork:true` search, which returned the same 86).
+- Difference: 4 repositories are not accounted for by the connector search result. The profile snapshot is cached/stale, so re-check the live profile count before publishing a definitive total.
+- The connector's `list_repositories` action lists repositories accessible to the linked account, not arbitrary public repositories by owner; filtering it to `Animmaster` returned no rows. Do not mistake that for the owner's full list.
+- Coverage labels must be explicit: `catalogued`, `tree inspected`, `source inspected`, `live visual inspected`, `executed/tested`, or `not accessible`.
+- The current 86-result set is a working research set, not proof that all profile repositories have been reviewed. Reconcile the four missing entries and then process the complete visible inventory in batches.
+
 ## 4. Research rules
 1. Distinguish repository metadata, source inspection, live visual inspection and execution testing.
 2. Record exact paths and observed mechanisms.
@@ -96,4 +105,19 @@ These examples reinforce the rule: route architecture follows the actual content
 8. Do not claim visual inspection without viewing rendered output.
 
 ## 5. Further research queue
-Inspect additional Animmaster repositories by mechanism: Dragon-Scroll-Effect, scroll-section-animation, floating-videos, shader-gallary, Webgl-Shaders, Particle-logo-simulation, mask-image-hover, curve-gallary and Creative-Clutter. Inspect representative claude-directory examples for transitions/loaders, shaders, multi-page patterns, editorial and product storytelling, including exact third-party notices. Review Opus timeline, chapter boundaries, grain/HUD and sound generation only as needed for web transfer. Promote techniques only after source review and practical browser tests.
+
+### Animmaster — complete accessible inventory
+
+Continue from the 86 repositories returned by connector search, while reconciling the four-profile/search discrepancy. First catalogue every surfaced repository's description, default branch, language, topics, licence metadata, root tree and asset types. Then inspect source in priority batches: complete sites and page systems; route transitions and loaders; menus and click/hover interactions; scroll choreography; SVG/Canvas/WebGL/shader work; 3D scenes and galleries; typography and cursor effects; gift/personal experiences. Do not stop at the previously sampled 18 repositories. Record every repository's coverage state and source paths so the audit is measurable. Where code or assets cannot be accessed, mark the gap rather than infer.
+
+The maintainer has explicitly authorised independent recreation of techniques from this friend's public repositories, but not verbatim copying. This permission applies to studying and rebuilding the underlying ideas in original Cipher Depth Web implementations. It does not automatically grant rights to redistribute source files, artwork, fonts, images, video, audio, trademarks or third-party dependencies. Keep the source link, observed mechanism, original implementation notes, independent implementation plan and asset provenance separate.
+
+### Opus in Motion — code-generated audiovisual production
+
+Study the project's visual chapters, timing grammar, deterministic procedural generation, scene modularity, Remotion/video composition, SVG filters, Three.js/R3F and sound-generation concepts. Translate the ideas into an independently authored media-production capability. Do not copy code or bundled media unless the exact licence and provenance permit it. See `capabilities/code-generated-audiovisual-production.md`.
+
+### Claude Directory — ecosystem breadth
+
+Use its category structure as a map of capabilities commonly available in Claude environments: design systems, components, animation, loaders, shaders, page templates, accessibility, content, testing and integrations. Build a capability taxonomy and orchestration/fallback rules so Cipher Depth Web can work in accounts with different skill/tool availability. Do not copy its projects, prompts, assets or code. Respect its licence and each project's third-party notices.
+
+Inspect representative examples for transitions/loaders, shaders, multi-page patterns, editorial and product storytelling, including exact third-party notices. Promote techniques only after source review and practical browser tests.
