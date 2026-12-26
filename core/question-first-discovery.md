@@ -1,47 +1,34 @@
-# Question-First Discovery Gate
+# Question-First Discovery
 
-## Purpose
-Do not begin visual design or implementation from an underspecified request. First establish enough context to make good decisions. Discovery is a short, adaptive conversation—not a long intake form.
+This document supplies the interview prompts. The mandatory sequence and stop conditions live in `core/workflow.md`.
 
-## First response
-Acknowledge the task, then ask the smallest set of high-impact questions not already answered. Ask conversationally. Never ask users to repeat information present in the brief, supplied files, prior project context or repository.
+## Five essentials that must be known before design
+1. **Goal:** What should the website achieve for the organisation/product?
+2. **Audience:** Who is it for, and what do they need?
+3. **Primary action:** What is the most important thing a visitor should do?
+4. **Look and identity:** What should it feel like? What brand assets, visual constraints, references or dislikes should guide it?
+5. **Depth / 3D level:** Should the experience be flat, use CSS depth, use Canvas, include a real Three.js/R3F scene, use custom WebGL, or should the agent recommend the lightest suitable option?
 
-Start with these dimensions:
-1. **Purpose:** What should the website help someone understand, decide or do?
-2. **Audience:** Who is it for, and what do they already know or need?
-3. **Offer and content:** What products, services, information, pages and calls to action are required?
-4. **Identity:** Is there an existing brand, visual language, logo, palette, typography or reference site?
-5. **Functionality:** What must actually work—forms, accounts, search, checkout, booking, CMS, dashboards, 3D interaction or other flows?
-6. **Constraints:** Existing code, preferred stack, hosting, integrations, budget, deadline, performance or accessibility requirements.
+If any essential is not answered by the brief, current project evidence or an explicit user delegation, ask before designing. Do not replace a missing answer with an unapproved assumption.
 
-Do not ask all six automatically. Ask only what is unknown and consequential. If the user says "surprise me" or delegates creative decisions, accept that permission and make reasoned choices rather than repeatedly asking for preferences.
+## Adaptive interview
+- Ask conversationally, one high-impact question at a time when possible.
+- Avoid asking the user to repeat information already provided.
+- If the answer implies several additional requirements, ask the next necessary question.
+- For complex builds, also clarify pages/content, functional requirements, existing code, integrations, technical constraints, deadline, accessibility, performance and deployment.
+- If the user delegates a decision, record the delegation and the selected decision in the project brief.
+- If the user explicitly waives the interview, record the waiver and proceed with clearly labelled assumptions.
 
-## Discovery modes
-- **Quick build:** one or two questions at most when the project is simple and low-risk.
-- **Standard build:** clarify purpose, audience, content, identity and essential functionality.
-- **Complex build or redesign:** inspect existing assets/code and clarify user journeys, data, integrations, constraints, trust requirements and acceptance criteria before proposing architecture.
+## Depth / 3D explanation
+Use language the user can choose from:
+- **Flat:** normal HTML/CSS/SVG; no spatial effects required.
+- **CSS depth:** layered images, perspective, overlap and transforms; no real-time 3D model.
+- **Canvas:** custom 2D drawing, particles or generative visuals.
+- **Three.js / React Three Fiber:** actual 3D objects, cameras, materials and interaction.
+- **Raw WebGL:** custom GPU rendering and shaders; higher engineering cost.
+- **Recommend for me:** explain the trade-offs and recommend the simplest option that achieves the goal.
 
-## Before implementation: direction checkpoint
-Summarise:
-- the understood brief and primary user journey;
-- required pages/sections and functional behaviours;
-- proposed visual direction and why it fits;
-- chosen expressive devices (normally one or two, only if useful);
-- proposed stack and any dependencies;
-- unknowns, assumptions and acceptance criteria.
+Do not suggest 3D just to sound advanced. Ask whether the user wants it, then explain when it would add real value.
 
-Ask for confirmation when a decision is consequential, expensive to reverse, affects brand identity, changes existing functionality, or requires external services. For routine reversible choices, state the assumption and proceed.
-
-## Existing websites and code
-Before replacing anything, inspect the current site, repository structure, package files, routes, components, assets and existing behaviour. Identify what works and what is missing. Preserve useful work. Ask before destructive migrations, data changes or major scope changes.
-
-## No-question cases
-Do not block execution when:
-- the brief already contains the necessary information;
-- the user explicitly asks for an immediate prototype and accepts assumptions;
-- the missing detail has a safe, conventional and reversible default.
-
-In these cases, state important assumptions briefly and begin.
-
-## Output of discovery
-Create a compact project brief that can guide design, architecture, implementation and testing. Discovery is complete only when the agent can explain what it is building, for whom, why, what must work and how success will be checked.
+## Discovery completion
+The project brief must state the answers to all five essentials, plus open questions and any explicit waivers. The art direction must translate those answers into a concrete visual system. Neither design nor code begins before both are complete.
