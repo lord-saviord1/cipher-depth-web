@@ -213,3 +213,55 @@ The large `Webgl-Shaders/shader-3/script.js` file was only partially inspected i
 | [docs/rippledoc.html](https://github.com/Animmaster/docs/blob/main/rippledoc.html) — component documentation | Documents click-triggered ripple feedback for buttons, cards and navigation items. | Local interaction feedback that can complement, but does not replace, a route transition. | Keep the ripple decorative and brief; preserve focus and click feedback without animation. |
 
 The full source of `space-bg/script.js` was inspected only through its initial shader and particle setup in this pass; the rest of the runtime was not exhaustively traced. The product-scene files listed above were inspected at source level; no device/browser performance test is claimed.
+
+## 8. Article, browser-standard and open-source project research
+
+This section adds non-repository-source material. Findings are based on the linked documentation/article text and repository README; they are not claims that the demos were executed.
+
+### Browser-native view transitions
+**Source:** [MDN — View Transition API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API)
+- Supports transitions between DOM states in single-page applications and navigation between documents in multi-page applications.
+- The documentation highlights interaction, reading-position, focus and live-region announcement issues when outgoing and incoming DOM states coexist.
+- Use as progressive enhancement where its lifecycle fits the router; check current browser compatibility and preserve an instant or simple CSS fallback.
+- Evidence: primary platform documentation read; no browser matrix test performed here.
+
+### Multi-page WebGL gallery with shared image movement
+**Source:** [Codrops — Building a Scroll-Revealed WebGL Gallery](https://tympanus.net/codrops/2026/02/02/building-a-scroll-revealed-webgl-gallery-with-gsap-three-js-astro-and-barba-js/)
+- Describes a real multi-page home/gallery and detail-page structure, synchronising HTML image positions with Three.js planes, scroll-triggered shader reveals and movement of a selected image into a detail view.
+- Transferable mechanism: a shared visual element retains identity while its bounds change between page layouts.
+- Architectural lesson: routing, DOM slots, renderer lifecycle and scroll state must be coordinated; smoothness is not a reason to remove real URLs or deep links.
+- Evidence: article structure and implementation explanation inspected; demo and code not independently executed.
+
+### Persistent GPU scene and DOM slot ownership
+**Source:** [Codrops — Building Persistent Page Transitions with WebGPU](https://tympanus.net/codrops/2026/06/30/building-persistent-page-transitions-with-webgpu-and-vanilla-javascript/)
+- Keeps one GPU scene alive while page content changes. Image planes are linked to DOM slots through measured bounds.
+- During a transition, a plane can stop following its DOM slot, animate under manual control, then attach to the destination slot.
+- The keep/remove/add model is useful: shared images morph, departing images fade out, and new images appear at destination positions.
+- Treat this as an advanced architecture, not a default. It carries renderer, texture memory, routing and WebGPU/WebGL fallback costs.
+- Evidence: article implementation explanation inspected; no independent execution or performance test.
+
+### Material-led section seams
+**Source:** [Codrops — SeamTransitions repository](https://github.com/codrops/SeamTransitions)
+- Documents eleven hero-to-content boundary treatments: ink bleed, crumbling tiles, fraying fabric, typography, contour lines, marbling, mist, kintsugi, roots, sediment and wood shavings.
+- Useful because the transition is treated as a material or narrative boundary rather than a generic wipe.
+- Repository page exposes an MIT licence. Verify individual files, bundled assets and dependencies before reuse.
+- Evidence: repository README and licence listing inspected; source demos not executed.
+
+### Shader-driven image transition principles
+**Source:** [Codrops — WebGL Shader Techniques for Dynamic Image Transitions](https://tympanus.net/codrops/2025/01/22/webgl-shader-techniques-for-dynamic-image-transitions/)
+- Explains image reveals through fragment-shader calculations, including signed-distance shapes, noise and texture blending.
+- Transferable principle: model a transition as a progress field deciding which image contributes at each pixel, rather than hardcoding one wipe.
+- Evidence: article overview inspected; individual code examples require deeper source verification.
+
+### GSAP timelines driving shader uniforms
+**Source:** [Codrops — How to Animate WebGL Shaders with GSAP](https://tympanus.net/codrops/2025/10/08/how-to-animate-webgl-shaders-with-gsap-ripples-reveals-and-dynamic-blur-effects/)
+- Describes using a shared animation timeline to drive shader uniforms and coordinate pointer, click, drag and scroll interactions.
+- Useful separation: the shader defines the visual material, while the timeline owns progress and orchestration.
+- Evidence: article overview and examples inspected at text level; no independent browser execution.
+
+### Research conclusions added to Cipher Depth Web
+1. Prefer browser-native view transitions when they satisfy the interaction; do not add a heavy GPU renderer for a simple route fade.
+2. Use shared-element transitions when a visitor's selected object should retain identity between index and detail views.
+3. Consider persistent rendering only when multiple pages genuinely share a continuous visual world and the performance budget supports it.
+4. Treat section boundaries as material-led storytelling opportunities, but do not force a visual seam on every page.
+5. Keep route semantics, focus, browser history, accessibility and fallback behaviour independent of the visual technique.
