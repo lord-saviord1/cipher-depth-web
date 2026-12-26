@@ -29,3 +29,12 @@ Added visual playbooks for depth/layering, FMCG, food/beverage, fintech, commerc
 
 ## Release discipline
 Do not claim a milestone is complete because documents were written. A release is ready only after links, package integrity, portability, output quality and relevant implementation tests are checked and recorded. Do not overwrite the user's v0.1 Claude baseline until its output has been captured. Deleting a file from the current branch does not erase it from Git history.
+
+
+## Added research commitments — 2026-12-26
+1. Reconcile the Animmaster profile count with the 86 results returned by GitHub repository search; record the full accessible inventory and coverage state for every repository before declaring the audit complete.
+2. Continue systematic source inspection across all surfaced repositories, prioritising complete site builds, transitions, loaders, click/hover effects, scroll systems, procedural visuals, shaders, 3D and personal/interactive experiences.
+3. Translate permitted Animmaster techniques into independently authored Cipher Depth Web recipes; do not copy code or third-party media verbatim.
+4. Add code-generated audiovisual production so the skill can create original procedural visuals and rendered video, plus optional synthesized audio, when the brief requires strong media but suitable source assets are unavailable.
+5. Expand the Claude Directory capability taxonomy and tool-orchestration logic so the skill adapts to different Claude accounts, installed skills and available tools without assuming identical environments. Use it for capability discovery, not project/code copying.
+6. Keep Opus in Motion as a source of motion-system ideas; verify exact licensing before any code or asset reuse. Prefer independently authored implementations.
