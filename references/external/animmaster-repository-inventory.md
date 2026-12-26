@@ -107,15 +107,9 @@
 - Several template-site JavaScript files are generated/compiled bundles. They were inspected for selected structure and interaction patterns, not treated as clean reusable source modules.
 - Source inspection does not imply live visual inspection, browser execution, performance measurement or accessibility testing.
 
-## Tree/metadata only (7 surfaced repositories)
+## Tree/metadata only
 
-- `Circular-Effect`
-- `Draggable-menu`
-- `Dragon-Scroll-Effect`
-- `Obys-clone`
-- `Samurai`
-- `Show-case`
-- `SOS`
+None of the 85 age-appropriate search results remain tree-only: the seven previously listed items now have at least one source or HTML file inspected. Their inspection depth remains selective and is documented in the research notes.
 
 ## Research principles and permissions
 
