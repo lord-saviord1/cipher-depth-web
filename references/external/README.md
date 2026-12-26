@@ -41,3 +41,6 @@ A reference is useful only when its mechanism, evidence and limits are recorded.
 | [MDN: Scroll-driven animation timelines](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations/Timelines) | CSS scroll and view progress timelines | Primary platform documentation reviewed |
 | [web.dev: Understanding INP](https://web.dev/codelabs/understanding-inp) | Main-thread work and input responsiveness | Google web performance learning material reviewed |
 | [Food, beverage and FMCG case studies](opensource-motion-and-ui-research.md#7-food-beverage-and-fmcg-digital-case-studies) | NASCO, Zubrew, MILKLAB, Heck!, No.1 Living, Gehl, OREO and Mars examples | Secondary case studies; use qualitative patterns, not unverified outcome claims |
+
+| [A Cross-Device and Cross-OS Benchmark of Modern Web Animation Systems (2026)](https://www.mdpi.com/2313-433X/12/1/45) | Cross-device comparison of DOM, CSS, SVG, Canvas, JavaScript and WebGL rendering costs | Peer-reviewed stress-test benchmark; use comparatively, not as universal object-count thresholds |
+| [W3C Web Sustainability Guidelines (December 2026 draft note)](https://www.w3.org/TR/2026/DNOTE-web-sustainability-guidelines-20261208/) | Purposeful motion, resource efficiency, user control and native capabilities | Standards-track draft note; not a normative WCAG success criterion |
