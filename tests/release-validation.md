@@ -164,3 +164,13 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 110. FMCG direction selects the right information architecture (corporate, consumer, DTC, education, recipe/content, campaign or multi-market) instead of forcing one template.
 111. Case-study metrics from agencies/vendors are labelled as reported claims, not independently verified outcomes.
 112. Source inspection records exact file paths and does not imply runtime, visual or accessibility validation.
+
+ 
+## Cross-device rendering and sustainability checks
+113. Meaningful text, controls, labels and navigation remain semantic HTML even when Canvas/WebGL provides the visual presentation.
+114. Renderer selection is justified by scene complexity, semantic needs and target device constraints.
+115. No universal object-count threshold is claimed from a stress-test paper; the chosen implementation is profiled on target devices.
+116. Decorative animation has a purpose, bounded repetition or a stop/control mechanism where appropriate.
+117. Hidden/offscreen motion is suspended or reduced; texture size, DPR, particle count and overdraw are budgeted.
+118. Reduced-motion mode preserves content and navigation rather than leaving animation-dependent content hidden.
+119. The team distinguishes standards-track drafts, normative standards, sufficient techniques and research findings accurately.
