@@ -227,3 +227,36 @@ A gallery can present spatially scaled cards along a horizontal track.
 - Avoid mapping all vertical wheel movement to horizontal motion; preserve normal page scrolling.
 - If animated scaling is used, pause when idle and provide a static list/grid.
 - Source study: [Animmaster/Smooth-scroll-Slider](https://github.com/Animmaster/Smooth-scroll-Slider), `script.js`.
+
+
+## 31. Drag-to-dock navigation drawer
+
+A compact floating drawer expands to show navigation items and can be dragged within the viewport, with a visible snap zone that returns it to a known position.
+- Use only when the playful physical interaction supports the brand and desktop context.
+- Never require drag to open, close or reach navigation; keep ordinary buttons/links and keyboard controls.
+- On touch, prefer a normal drawer so the gesture does not conflict with page scrolling.
+- Source study: [Animmaster/Draggable-menu](https://github.com/Animmaster/Draggable-menu), inline script in `index.html`.
+
+## 32. Motion-path image orbit
+
+Image cards are distributed along an SVG path and rotate as a group, with optional inertial drag.
+- Use for a spatial archive or a small collection with a clear central focus.
+- Provide explicit previous/next buttons and keyboard selection; preserve vertical page scroll.
+- Reduce the orbit to a grid/list on small screens or for reduced motion.
+- Source study: [Animmaster/Circular-Effect](https://github.com/Animmaster/Circular-Effect), inline script in `index.html`.
+
+## 33. Deep-perspective image-flow interlude
+
+A field of images begins far behind the viewport and moves into a distributed perspective composition through a pinned scroll sequence.
+- Use as a short campaign or editorial interlude, not as a substitute for navigation or content.
+- Keep the sequence short enough that visitors do not feel trapped in a long scroll.
+- Provide mobile/static image grid and reduced-motion alternatives.
+- Source study: [Animmaster/Show-case](https://github.com/Animmaster/Show-case), inline script in `index.html`.
+
+## 34. Displacement hover and cursor-following media
+
+A project image can warp through a displacement field, while a small media control follows the pointer within the active project region.
+- Use only when the interaction helps preview a project or reveals useful media.
+- Keep the actual link and project title visible; add focus/touch equivalents.
+- Bound the effect to the hovered item, avoid global cursor capture and provide a static image fallback.
+- Source study: [Animmaster/Obys-clone](https://github.com/Animmaster/Obys-clone), documented in README and selected source ranges. This repository recreates another agency's site; do not copy its design or assets.
