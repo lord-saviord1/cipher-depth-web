@@ -1,7 +1,20 @@
-[object Object]
+# Roadmap
 
-## Animmaster research status
-- The connector search surfaced 86 repositories; the cached profile snapshot displayed 90, so the complete live account inventory is not yet verified.
-- Current coverage snapshot: 78 repositories have at least one selected source/HTML file inspected, seven are tree-only, and one is withheld from content inspection for age-suitability.
-- Continue with deeper source review of tree-only and limited-inspection projects, then reconcile the search results with the complete paginated profile listing.
-- Prioritise practical transfer into independently authored motion, transition, loader, procedural visual, 3D configurator and cross-industry site recipes.
+## Current priorities
+1. Complete the material-led transition library: ASCII glyph fields, folding paper, water/refraction and light, plus additional image/material transitions.
+2. Maintain a traceable source ledger with repository URL, exact file path, evidence status, licence status and code-reuse status for every external reference.
+3. Expand the technique library into original, accessible, responsive implementation recipes.
+4. Validate representative recipes in real browser projects before marking them tested.
+5. Run blind tests in fresh AI accounts with different tool and skill availability.
+6. Reconcile the external repository inventory against its full live paginated listing.
+
+## Research coverage snapshot
+- GitHub search surfaced 86 repositories; a cached profile snapshot showed 90. The complete live account total remains unverified.
+- 78 repositories appear in the main source-inspection index; seven additional repositories were subsequently inspected at source/HTML level; one search result was withheld from content inspection.
+- Source inspection is selective and is not equivalent to a full code audit, visual inspection or runtime test.
+
+## Deployment and release
+- The development repository is hosted on GitHub. This does not mean a website or production server has been deployed.
+- No production hosting target, server, domain, CI/CD pipeline or deployment has been configured for the skill itself.
+- Website projects built with the skill should choose deployment per project: static hosting for static sites; serverless/edge functions or a managed app host when server-side routes, APIs or dynamic rendering are needed.
+- Before release, validate the distributable allowlist, licence choice, archive integrity and fresh-account behaviour. Do not generate a release ZIP prematurely.
