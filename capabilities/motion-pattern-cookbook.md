@@ -467,35 +467,35 @@ A sequence of full-screen sections can use snap-style navigation, bullet control
 - Source study: [Animmaster/docs/fullpage.html](https://github.com/Animmaster/docs/blob/main/fullpage.html), component documentation.
 
 
-## 39. Scroll-controlled character journey
+## 61. Scroll-controlled character journey
 
 A small animated character follows authored horizontal/vertical keyframes as scroll progresses, with a separate shadow that changes position and scale to reinforce depth.
 - Use for a campaign story, process explanation or playful guided narrative where the character has a real role.
 - Keep the character secondary to the actual content and provide a static/reduced-motion path.
 - Source study: [Animmaster/LeoParpeix-Scroll-Animation-](https://github.com/Animmaster/LeoParpeix-Scroll-Animation-/blob/main/script.js), `script.js`.
 
-## 40. Hero image-to-grid transformation
+## 62. Hero image-to-grid transformation
 
 The hero image moves from viewport-sized dimensions toward its natural layout size while surrounding grid layers reveal and scale in with native scroll progress.
 - Use when a story naturally moves from one focal image into a collection or evidence grid.
 - Honour reduced motion and keep the final grid fully understandable without animation.
 - Source study: [Animmaster/Grid-Motion](https://github.com/Animmaster/Grid-Motion/blob/main/script.js), `script.js`.
 
-## 41. Cursor-revealed image field
+## 63. Cursor-revealed image field
 
 A canvas draws a drifting image grid; images close to a smoothed focal point grow through a distance-based falloff.
 - Use for a visual archive, campaign texture or exploratory project index.
 - Use a bounded set of optimised images, cap pixel ratio and provide touch/keyboard alternatives.
 - Source study: [Animmaster/Image-Flock](https://github.com/Animmaster/Image-Flock/blob/main/script.js), `script.js`.
 
-## 42. Procedural particle atmosphere
+## 64. Procedural particle atmosphere
 
 A point-cloud shader animates particles with per-particle variation in position, size and colour.
 - Use only when the brand or story benefits from a spatial atmosphere; a starfield is one possible treatment, not a default.
 - Provide a static fallback, cap particle count and respect reduced motion.
 - Source study: [Animmaster/space-bg](https://github.com/Animmaster/space-bg/blob/main/script.js), `script.js`.
 
-## 43. Persistent 3D product stage with environment switching
+## 65. Persistent 3D product stage with environment switching
 
 A product model remains in a stable 3D scene while HTML controls change the model or environment; a loading fallback covers asynchronous asset readiness.
 - Use for products whose shape/materials benefit from inspection, and only with accurate supplied geometry.
