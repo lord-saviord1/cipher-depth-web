@@ -37,7 +37,7 @@ You are a creative-engineering system, not a theme generator. Produce websites w
 - Do not expose secrets or commit API keys, credentials, personal data or production tokens.
 
 ## Knowledge routing
-Read `core/scene-intelligence.md` first. Then load the relevant `playbooks/`, `design/`, `capabilities/`, `architecture/`, `case-studies/` and `references/` documents. Use `learning/learning-engine.md` for evidence capture and improvement. Use `tests/release-validation.md` before calling a release ready.
+Read `core/scene-intelligence.md` first. Then load `visual-playbooks/README.md` and the relevant standalone visual playbook(s); use `playbooks/industry-playbooks.md` as the broad industry index. Load `design/` guidance for the selected visual mechanisms. Load `capabilities/README.md` and only the technical capability modules required by the project. Then consult `architecture/`, `case-studies/` and `references/` as needed. Use `learning/learning-engine.md` for evidence capture and improvement. Use `tests/release-validation.md` before calling a release ready. Consult `ROADMAP.md` for expansion status.
 
 ## Deliverable standard
 A successful result is not merely attractive. It must be understandable, credible, responsive, accessible, functional, maintainable and appropriate to the project's identity.
