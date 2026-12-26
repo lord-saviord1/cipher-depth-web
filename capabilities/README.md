@@ -2,7 +2,9 @@
 
 Load only capabilities required by the brief and available runtime. Check dependencies, tools, permissions and version compatibility before implementation.
 
-## Environment and inspection
+## Environment, orchestration and inspection
+- ../core/capability-ecosystem-compatibility.md — portable capability taxonomy and host-specific discovery, selection and fallback rules.
+- ../core/skill-orchestration.md — coordinate specialist skills, tools, connectors and libraries.
 - environment-and-tool-detection.md — capability states, minimal preflight tests, runtime profiles and honest fallbacks.
 - visual-reference-inspection.md — browser/screenshot inspection, reference analysis and tool onboarding.
 
