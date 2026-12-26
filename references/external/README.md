@@ -35,3 +35,9 @@ A reference is useful only when its mechanism, evidence and limits are recorded.
 
 - [Source attribution and provenance](../source-attribution-and-provenance.md) — required source links, exact file paths, evidence levels, licence status and code-reuse status.
 - [Knowledge ingestion and curation](../../core/knowledge-ingestion-and-curation.md) — source intake, evidence grading and promotion into reusable capability.
+
+| [Google Chrome: Modern Web Guidance — Motion](https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/guides/ui-behaviors/motion.md) | Native scroll timelines, View Transitions, compositor-friendly motion and focus-outline caveats | Official engineering guidance reviewed; browser support and actual implementation still require checks |
+| [W3C WAI: WCAG 2.2 Animation from Interactions](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions) | User control for non-essential interaction-triggered motion | Primary accessibility guidance; Level AAA criterion |
+| [MDN: Scroll-driven animation timelines](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations/Timelines) | CSS scroll and view progress timelines | Primary platform documentation reviewed |
+| [web.dev: Understanding INP](https://web.dev/codelabs/understanding-inp) | Main-thread work and input responsiveness | Google web performance learning material reviewed |
+| [Food, beverage and FMCG case studies](opensource-motion-and-ui-research.md#7-food-beverage-and-fmcg-digital-case-studies) | NASCO, Zubrew, MILKLAB, Heck!, No.1 Living, Gehl, OREO and Mars examples | Secondary case studies; use qualitative patterns, not unverified outcome claims |
