@@ -24,7 +24,7 @@ Start with SKILL.md and follow the single canonical process in core/workflow.md.
 - references/external/ — evidence-backed external reference analyses.
 - references/source-attribution-and-provenance.md — required traceability standard for sources, file paths, licences and code reuse.
 - learning/ — controlled continuous-learning process.
-- tests/ — process, environment, engineering, blind-test and release validation.
+- tests/ — process, environment, engineering, fresh-account blind-test and release validation.
 
 ## Structural and motion intelligence
 Cipher Depth Web does not assume every site is a single-page landing page. It can plan multi-page brand sites, persistent application shells, editorial archives, catalogues, service/location networks, campaign microsites and hybrid architectures. Navigation persistence, desktop/mobile menu behaviour, route relationships, page-family composition and transitions are decided separately. See architecture/website-information-architecture-and-navigation.md and design/page-transition-systems.md.
@@ -39,7 +39,7 @@ Use focused commits and pull requests. Add a source/evidence note to every new r
 The distributable package uses an explicit allowlist. See DISTRIBUTION.md. Maintainer profiles, named internal case studies and private project/security notes must not be included in the paid/portable package. Do not sell or publish a paid release until the licence and fresh-account blind tests are complete.
 
 ## Current status
-The workflow, templates, cross-niche composition logic, autonomous build contract, capability preflight, starter implementations, measurable quality gates and selected reference analyses have been expanded. They still require execution tests and fresh-account blind testing. Authored examples are not automatically runtime-verified.
+The workflow, templates, cross-niche composition logic, autonomous build contract, capability preflight, starter implementations, motion recipes, FMCG case studies, technical standards and measurable quality gates have been expanded. They still require execution tests and fresh-account blind testing. Authored examples are not automatically runtime-verified.
 
 ## Research and iterative visual review
 
