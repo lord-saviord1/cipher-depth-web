@@ -46,3 +46,15 @@ Use the smallest useful set. Do not invoke a specialist skill just because its n
 ## Specialist output integration
 
 A specialist recommendation must fit the approved brief and art direction. If it conflicts with them, explain the conflict and choose a coherent alternative. Do not let an auxiliary skill silently redefine the brand, scope or architecture.
+
+
+## Account portability and skill catalogues
+
+Different accounts may expose different skill directories, MCP servers, plugins, model tools and execution environments. Never assume a specialist exists because it appeared in another user's catalogue or prior session.
+
+- Discover the current host's installed and available skills using its actual skill/tool discovery mechanism.
+- Read the relevant skill instructions before depending on them.
+- Use external catalogues, including Claude Directory, to understand the breadth of possible skill families—not as a required dependency and not as a source to copy.
+- When a specialist is absent, use Cipher Depth Web's own documented procedure or a simpler native implementation.
+- Keep provider-specific instructions isolated; the portable core must work without Claude Directory, a specific marketplace or a maintainer account.
+- See `core/capability-ecosystem-compatibility.md` for the complete capability taxonomy and portability tests.
