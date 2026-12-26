@@ -2,35 +2,37 @@
 
 **A portable creative-engineering system for websites with clarity, character and depth.**
 
-Cipher Depth Web is a modular skill for researching, planning, designing, building, auditing and improving websites across different industries. It does not impose one visual style. It chooses a direction from the product, audience, content, trust needs and technical constraints.
+Cipher Depth Web is a modular skill for interviewing, researching, planning, designing, building, auditing and improving websites across different industries. It does not impose one visual style or restrict a project's design techniques to its own industry. It chooses a direction from the product, audience, content, trust needs and technical constraints, then composes relevant techniques across domains.
 
-## Start here
-1. Read `SKILL.md`.
-2. Follow the single mandatory process in `core/workflow.md`.
-3. Complete `templates/project-brief.md` and `templates/art-direction.md` before writing website code.
-4. Select relevant industry and visual playbooks.
-5. Load only the design and engineering capabilities needed.
-6. Apply measurable gates in `architecture/performance-budgets.md` and `tests/release-validation.md`.
+## Intended workflow
+1. Give the agent a brand, rough idea, URL, assets, repository or brief.
+2. It inspects what you supplied and asks focused questions only where important information is missing.
+3. It researches relevant industry and visual playbooks, including useful techniques from other niches.
+4. It completes the project brief and art direction.
+5. It builds the actual website using available tools and permissions.
+6. It validates the result, fixes issues within scope and reports evidence and limitations.
+
+Start with SKILL.md and follow the single canonical process in core/workflow.md.
 
 ## Repository map
-- `core/` — canonical workflow, discovery and experience classification.
-- `templates/` — required project brief and art-direction artefacts.
-- `playbooks/` and `visual-playbooks/` — industry-specific user journeys, content, trust and visual decisions.
-- `design/` — visual systems, composition, typography, motion and interaction.
-- `capabilities/` — practical CSS, Canvas, WebGL, 3D, responsive and interaction engineering.
-- `architecture/` — stack selection, accessibility, measurable performance and quality.
-- `references/external/` — evidence-backed external reference analyses.
-- `learning/` — controlled continuous-learning process.
-- `tests/` — process, engineering, blind-test and release validation.
+- core/ — autonomous build contract, cross-niche composition, canonical workflow, discovery and experience classification.
+- templates/ — required project brief and art-direction artefacts.
+- playbooks/ and visual-playbooks/ — industry-specific user journeys, content, trust and visual decisions.
+- design/ — visual systems, composition, typography, motion and interaction.
+- capabilities/ — environment detection, browser inspection, practical CSS, Canvas, WebGL, 3D, responsive and interaction engineering.
+- architecture/ — stack selection, accessibility, measurable performance and quality.
+- references/external/ — evidence-backed external reference analyses.
+- learning/ — controlled continuous-learning process.
+- tests/ — process, environment, engineering, blind-test and release validation.
 
-## Portability
-The skill must work without prior conversation history. Project-specific and maintainer-specific context is not required. Check available tools and permissions before relying on them. If a capability is unavailable, explain the limitation and choose a supported fallback.
+## Portability and capability honesty
+The skill must work without prior conversation history. Project-specific and maintainer-specific context is not required. A skill supplies instructions and knowledge; tools and integrations supply actual access and actions. The agent must check the current host's tools and permissions before relying on them. If a capability is unavailable, it must explain the limitation and choose a supported fallback. A documented procedure is not proof that the current runtime can execute it.
 
 ## Contribution model
-Use focused commits and pull requests. Add a source/evidence note to every new reusable reference. Label knowledge as `proven`, `experimental`, `project-specific`, `failed`, `unverified` or `deprecated`. Include project context and validation method. Do not promote one project's solution into a universal rule without independent evidence.
+Use focused commits and pull requests. Add a source/evidence note to every new reusable reference. Label knowledge as proven, experimental, project-specific, failed, unverified or deprecated. Include project context and validation method. Do not promote one project's solution into a universal rule without independent evidence.
 
 ## Distribution
-The distributable package uses an explicit allowlist. See `DISTRIBUTION.md`. Maintainer profiles, named internal case studies and private project/security notes must not be included in the paid/portable package. Do not sell or publish a paid release until the licence and fresh-account blind tests are complete.
+The distributable package uses an explicit allowlist. See DISTRIBUTION.md. Maintainer profiles, named internal case studies and private project/security notes must not be included in the paid/portable package. Do not sell or publish a paid release until the licence and fresh-account blind tests are complete.
 
 ## Current status
-The workflow, templates, starter implementations, measurable quality gates and selected reference analyses have been expanded. They still require execution tests and fresh-account blind testing. Authored examples are not automatically runtime-verified.
+The workflow, templates, cross-niche composition logic, autonomous build contract, capability preflight, starter implementations, measurable quality gates and selected reference analyses have been expanded. They still require execution tests and fresh-account blind testing. Authored examples are not automatically runtime-verified.
