@@ -134,3 +134,18 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 87. Does the water/refraction recipe cite the inspected water-effect shader and include a non-WebGL fallback?
 88. Does the tiled flip recipe cite flip-effect and avoid describing it as the same thing as a continuous paper fold?
 89. Does the deployment report distinguish a GitHub-hosted development repository from a production website/server deployment?
+
+
+## Knowledge curation and visual checkpoint tests
+
+90. Does the agent research from relevant primary source code, live websites, technical documentation, articles, papers and reports rather than relying on one source family?
+91. Does each finding record the exact source location, inspection depth, date where relevant, evidence level, licence status and limitations?
+92. Does the agent turn useful evidence into a decision rule, implementation recipe and test brief instead of merely appending unfiltered links?
+93. Does it avoid duplicate documents and maintain one canonical home for each rule?
+94. Can a fresh account locate and load the right knowledge modules without loading the entire library into every task?
+95. Does the agent share a visual direction/reference board when it materially helps, with references and generated concepts clearly labelled?
+96. Does it share route/layout evidence before implementation when the architecture is complex?
+97. Does it share real implementation screenshots or preview links at meaningful milestones, including mobile when relevant?
+98. Can the agent repeat the screenshot/review/update loop after feedback without losing previously approved decisions?
+99. Does it distinguish a screenshot/mock-up from a working interactive site and label viewport and evidence type?
+100. Does the portable package exclude maintainer-only audit material, private project notes, irrelevant administration files and unapproved dependencies?
