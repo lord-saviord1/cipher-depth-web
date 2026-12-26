@@ -47,6 +47,16 @@ The root README says the root MIT licence covers contributor-owned code/document
 
 Transfer this provenance model to Cipher Depth Web: record the technique, source path, code/asset provenance, exact licence, attribution and whether the implementation is independent.
 
+
+
+### Additional source inspection: claude-directory sticky-content-switch
+
+Inspected the complete template index.html. The pattern combines a fixed top navigation, a sticky left text stage, a right-hand sequence of visual panels, an active progress rail driven by IntersectionObserver, and a mobile layout that removes the sticky split and presents content sequentially. This is a strong example of a page whose composition changes by viewport rather than merely shrinking. It can be adapted for product stories, services, case studies or editorial chapters. Rebuild accessibly and do not use sample artwork as brand assets.
+
+Also inspected animations-loaders/apex-scroll-hero. It maps native scroll progress to a sticky scene and HUD using requestAnimationFrame, with a reduced-motion branch. Its continuously scheduled frame loop should be optimised to stop when idle/offscreen, and decorative HUD should not be mistaken for real telemetry.
+
+The root LICENSE was inspected and is MIT with an explicit scope notice: it covers contributor-authorised material while third-party resources retain their own licences. A root MIT licence is not blanket permission for all included materials. A project-level THIRD_PARTY_NOTICES file was not present at one selected path; verify exact notices and provenance before reuse.
+
 ## 4. Research rules
 1. Distinguish repository metadata, source inspection, live visual inspection and execution testing.
 2. Record exact paths and observed mechanisms.
