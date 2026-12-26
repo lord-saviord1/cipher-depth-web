@@ -76,21 +76,24 @@ jobs:
               assert not any("node_modules/" in n or "__pycache__/" in n for n in files), "Build/cache files leaked into package"
 
               broken = []
-              link_re = re.compile(r"\\]\\(([^)\\s]+)")
               for name in sorted(files):
                   if not name.lower().endswith((".md", ".mdx")):
                       continue
                   content = z.read(name).decode("utf-8", errors="replace")
                   in_fence = False
                   for line in content.splitlines():
-                      if line.lstrip().startswith("```") or line.lstrip().startswith("~~~"):
+                      stripped = line.lstrip()
+                      if stripped.startswith("```") or stripped.startswith("~~~"):
                           in_fence = not in_fence
                           continue
                       if in_fence:
                           continue
-                      line = re.sub(r"`[^`]*`", "", line)
-                      for raw in link_re.findall(line):
-                          target = raw.strip().strip("<>").rstrip(",.;")
+                      line = "".join(part for index, part in enumerate(line.split("`")) if index % 2 == 0)
+                      for segment in line.split("](")[1:]:
+                          raw = segment.split(")", 1)[0].strip()
+                          if not raw:
+                              continue
+                          target = raw.split()[0].strip("<>").rstrip(",.;")
                           parsed = urlparse(target)
                           if parsed.scheme or target.startswith("//") or target.startswith("#"):
                               continue
