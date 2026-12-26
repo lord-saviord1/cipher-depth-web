@@ -186,3 +186,44 @@ A user action opens an invitation or envelope, then scroll reveals a sequence of
 - Use the interaction as a narrative device, not as a barrier to essential information.
 - Provide a clear open/continue control, direct content access and reduced-motion state.
 - Source study: [Animmaster/Valentin-GIFT](https://github.com/Animmaster/Valentin-GIFT), `index.html`.
+
+
+## 26. Pointer-trail image reveal
+
+A GPU field stores the recent pointer path and uses it to reveal or blend between two image textures.
+- Use for a hero portrait, campaign image handoff or an intentional image comparison.
+- Keep simulation resolution low and separate from output resolution.
+- Support touch without cancelling normal page scroll; use a tap-to-reveal fallback.
+- Pause when idle/offscreen, feature-detect floating-point render targets and provide a static crossfade.
+- Source study: [Animmaster/LandoNorris-Effect](https://github.com/Animmaster/LandoNorris-Effect), `script.js` and `shaders.js`.
+
+## 27. Pinned service-heading choreography
+
+A small set of large headings move in opposing directions and scale into a compact composition as scroll progresses.
+- Use for a short services/offerings section where the visitor benefits from seeing categories as a group.
+- Keep the headings semantically ordered and fully readable in a static layout.
+- Limit pin duration; use a normal stacked layout on mobile and for reduced motion.
+- Source study: [Animmaster/Scroll-Animation-WonJyou](https://github.com/Animmaster/Scroll-Animation-WonJyou), `script.js`.
+
+## 28. Multi-stage clip-path image chapter
+
+A persistent preview image is revealed and replaced as the visitor moves through a sequence of related content sections.
+- Use when each section has a corresponding visual and the story benefits from a stable visual stage.
+- Keep all content in document order and allow direct anchor access.
+- Build predictable triggers and clean them up; do not create new nested triggers on every enter event.
+- Source study: [Animmaster/Gabriel-Contassot-Scroll-Animation](https://github.com/Animmaster/Gabriel-Contassot-Scroll-Animation), `script.js`.
+
+## 29. Scroll-linked Lottie mascot
+
+A vector mascot animation follows a defined path across a page, with separate shadow or depth treatment.
+- Use only when a mascot belongs to the brand and adds guidance or narrative value.
+- Pause offscreen and for reduced motion; provide a static illustration and never let the mascot obscure controls or copy.
+- Source study: [Animmaster/LeoParpeix-Scroll-Animation-](https://github.com/Animmaster/LeoParpeix-Scroll-Animation-), `script.js`.
+
+## 30. Native-first horizontal gallery
+
+A gallery can present spatially scaled cards along a horizontal track.
+- Prefer native horizontal overflow and scroll snapping, with buttons and keyboard support.
+- Avoid mapping all vertical wheel movement to horizontal motion; preserve normal page scrolling.
+- If animated scaling is used, pause when idle and provide a static list/grid.
+- Source study: [Animmaster/Smooth-scroll-Slider](https://github.com/Animmaster/Smooth-scroll-Slider), `script.js`.
