@@ -3,13 +3,13 @@
 **Owner:** [Animmaster](https://github.com/Animmaster)  
 **Purpose:** Track coverage of the friend's public repository collection used as a source of motion, interaction, site-architecture and creative-engineering ideas.
 
-## Count discrepancy — do not treat search results as the full account
+## Count discrepancy — search results are not the full account
 
 - A GitHub profile snapshot available during this research showed **90** in the repository tab. That snapshot was cached/stale, so it is not a verified live total.
 - The GitHub repository search connector returned **86** results for `user:Animmaster`. Adding `fork:true` returned the same 86.
 - Therefore **86 is the number surfaced by that search query, not a verified complete account inventory**. The profile snapshot itself showed a larger count, and the current live total may be higher still.
 - The repository search endpoint is not a reliable substitute for the account's full paginated repository listing. The four-item difference between the cached profile count and search result is unresolved.
-- The inventory below tracks the 86 surfaced results: 78 with at least one selected source/HTML file inspected, seven tree-only, and one withheld from content inspection for age-suitability. This is a coverage snapshot, not a claim that all source code in those 78 repositories has been audited.
+- This snapshot accounts for all 86 search results: 78 have at least one selected source/HTML file inspected, 7 are tree-only, and one is withheld from content inspection for age-suitability. This is a coverage snapshot, not a claim that all source code in those 78 repositories has been audited.
 
 ## Coverage definitions
 
@@ -20,8 +20,9 @@
 
 ## Selected source/HTML inspected (78 surfaced repositories)
 
-- `3D-CARS`
 - `3D-CARDS`
+- `3D-Cars`
+- `3d-scroll-effect`
 - `AidEasy`
 - `AnimeV`
 - `ARK`
@@ -30,19 +31,23 @@
 - `bounce-hover`
 - `Circular-Gallery`
 - `Cornelia`
-- `CRISMATH_GIFT`
 - `Creative-Clutter`
+- `CRISMATH_GIFT`
+- `curve-gallary`
 - `CustomWheels`
+- `cyber-menu`
 - `Dexter-Morgan-Portfolio`
 - `Dive-in-effect`
 - `docs`
-- `Dragon-Scroll-Effect`
 - `Dynamic-font-weight`
-- `FURROW-rebuild`
+- `Flatter`
 - `FlexUI`
+- `flip-effect`
+- `floating-videos`
 - `Furniking`
-- `GAMELAND`
+- `FURROW-rebuild`
 - `Gabriel-Contassot-Scroll-Animation`
+- `GAMELAND`
 - `GRADIENT`
 - `Grid-Motion`
 - `gsap-flip-effect`
@@ -54,11 +59,11 @@
 - `Insane-PRELOADER`
 - `Ironhill-section-rebuild`
 - `ITcompany`
-- `LandoNorris-Effect`
 - `LandingPage-Reveal`
+- `LandoNorris-Effect`
 - `LeoParpeix-Scroll-Animation-`
-- `Mat-Voyce-Scroll-Animation`
 - `mask-image-hover`
+- `Mat-Voyce-Scroll-Animation`
 - `online_shop`
 - `Parallax-website`
 - `Particle-logo-simulation`
@@ -67,30 +72,32 @@
 - `Scroll-Animation-WonJyou`
 - `Scroll-Effect`
 - `scroll-section-animation`
+- `shader-gallary`
+- `shop.co`
 - `Show-case-effect`
 - `site-DigAgancy`
 - `site-gloria`
 - `site-Hounter`
 - `site-Meestup`
-- `site-Themebaue`
 - `site-podcast`
+- `site-Themebaue`
 - `site-unixstudio`
 - `Smooth-scroll-Slider`
 - `Smooth-slider`
+- `space-bg`
 - `SPLICE`
 - `StreamVibe`
+- `SVG-Page-transition`
 - `text-animation`
 - `trxlv`
 - `Valentin-GIFT`
 - `water-effect`
+- `Webgl-sexsy-Slider`
 - `Webgl-Shader-for-BG`
 - `Webgl-Shaders`
-- `Webgl-sexsy-Slider`
 - `Wildsoul`
 - `words-preloader`
 - `YourBank`
-- `3d-scroll-effect`
-- `3D-Cars`
 
 ### Limited-inspection notes
 
@@ -102,12 +109,12 @@
 
 ## Tree/metadata only (7 surfaced repositories)
 
+- `Circular-Effect`
+- `Draggable-menu`
 - `Dragon-Scroll-Effect`
 - `Obys-clone`
-- `Show-case`
 - `Samurai`
-- `Draggable-menu`
-- `Circular-Effect`
+- `Show-case`
 - `SOS`
 
 ## Research principles and permissions
