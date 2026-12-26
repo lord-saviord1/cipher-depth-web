@@ -501,3 +501,49 @@ A product model remains in a stable 3D scene while HTML controls change the mode
 - Use for products whose shape/materials benefit from inspection, and only with accurate supplied geometry.
 - Keep selectors accessible outside the canvas, provide poster/static imagery and test low-powered devices.
 - Source study: [Animmaster/CustomWheels](https://github.com/Animmaster/CustomWheels/blob/main/src/App.js), [Three.jsx](https://github.com/Animmaster/CustomWheels/blob/main/src/containers/Three.jsx) and [Stage.jsx](https://github.com/Animmaster/CustomWheels/blob/main/src/components/Stage.jsx).
+
+## 66. Browser-native view transition
+
+Use the browser View Transition API to animate between DOM states or document navigations when the target browser and router support the required mode.
+- Prefer this for clean, maintainable transitions before introducing a custom GPU scene.
+- Preserve real anchors, URLs, history, focus placement and reduced-motion behaviour.
+- Feature-detect the exact API path and retain an instant or simple CSS fallback.
+- Source: [MDN View Transition API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API).
+
+## 67. Shared-element gallery-to-detail morph
+
+A selected image keeps its identity while moving from a gallery slot into a larger detail-page slot. DOM bounds and a visual plane are coordinated across the navigation handoff.
+- Use when the selected image is the clear continuity anchor between routes.
+- Keep actual multi-page routes and deep links; coordinate router lifecycle, DOM measurement, image readiness and scroll restoration.
+- Use a simpler native view transition if it achieves the same result.
+- Source study: [Codrops multi-page WebGL gallery](https://tympanus.net/codrops/2026/02/02/building-a-scroll-revealed-webgl-gallery-with-gsap-three-js-astro-and-barba-js/).
+
+## 68. Persistent-scene keep/remove/add transition
+
+A persistent renderer tracks visual slots in the DOM. At navigation, shared planes morph to new bounds, departing planes fade away and new planes appear in their destination positions.
+- Use only for a site designed around a continuous visual world, not as a default routing layer.
+- Track GPU memory, texture loading, device capability, route failure, context loss and reduced motion.
+- Keep semantic page content in the DOM and provide a non-GPU route transition.
+- Source study: [Codrops persistent WebGPU page transitions](https://tympanus.net/codrops/2026/06/30/building-persistent-page-transitions-with-webgpu-and-vanilla-javascript/).
+
+## 69. Material-led section seam
+
+Treat the boundary between two page sections as a material that changes form: ink, crumbling tiles, frayed fabric, marbling, mist, roots, sediment or another material justified by the story.
+- Use to express a narrative or brand idea at a meaningful section boundary.
+- Keep content hierarchy clear; avoid making every section boundary an elaborate effect.
+- The source repository lists an MIT licence; verify individual files, assets and dependencies before reuse.
+- Source: [Codrops SeamTransitions](https://github.com/codrops/SeamTransitions).
+
+## 70. Progress-field shader reveal
+
+Use one normalised progress value to drive a fragment-shader field that blends, masks or distorts outgoing and incoming textures.
+- Separate the visual field from its timeline controller so the same shader can support different triggers.
+- Keep the HTML equivalent and a non-WebGL fallback.
+- Source: [Codrops WebGL Shader Techniques for Dynamic Image Transitions](https://tympanus.net/codrops/2025/01/22/webgl-shader-techniques-for-dynamic-image-transitions/).
+
+## 71. Timeline-controlled shader material
+
+A GSAP or equivalent timeline owns transition progress and animates shader uniforms for ripples, reveals, blur and related material changes.
+- Use one source of truth for progress; avoid independent timers fighting route state.
+- Keep pointer/click/touch input scoped to the intended component.
+- Source: [Codrops GSAP Shader Ripples and Reveals](https://tympanus.net/codrops/2025/10/08/how-to-animate-webgl-shaders-with-gsap-ripples-reveals-and-dynamic-blur-effects/).
