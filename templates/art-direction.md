@@ -31,6 +31,17 @@ One sentence describing the visual idea and why it belongs to this project.
 2. Device + purpose + implementation:
 Do not add more effects merely because the library contains them.
 
+## Cross-niche composition
+Borrow techniques by purpose, not by the industry they came from. Leave this section empty when cross-niche borrowing adds no value.
+
+| Project need/outcome | Selected technique | Source niche/playbook/reference | Adaptation to this brand | Evidence/confidence | Cost/fallback |
+|---|---|---|---|---|---|
+| | | | | | |
+
+- How the selected techniques form one coherent system:
+- Conflicting techniques considered and rejected:
+- Why the composition is not simply a collage of references:
+
 ## Reference translation
 For each reference:
 - Observed evidence:
