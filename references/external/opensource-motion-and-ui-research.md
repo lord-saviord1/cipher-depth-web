@@ -70,6 +70,10 @@ The root LICENSE was inspected and is MIT with an explicit scope notice: it cove
 
 All selected Animmaster repositories still have no declared repository licence surfaced in metadata. Treat them as inspiration only until the owner provides terms or a compatible licence is verified.
 
+
+
+**Catalogue size note:** GitHub repository metadata describes claude-directory as containing 450+ experiments, while the README inspected on 2026-12-26 lists 145 projects across nine categories. Treat these counts as inconsistent/volatile metadata, not as a verified inventory total. The source tree is large and this review sampled selected projects rather than auditing every item.
+
 ## 4. Research rules
 1. Distinguish repository metadata, source inspection, live visual inspection and execution testing.
 2. Record exact paths and observed mechanisms.
