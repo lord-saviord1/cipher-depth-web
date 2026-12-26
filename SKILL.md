@@ -73,7 +73,7 @@ Read core/workflow.md first; it is the single source of truth. Then use:
 
 Before relying on tools, load capabilities/environment-and-tool-detection.md and establish actual availability, permissions and limitations. For reference inspection, load capabilities/visual-reference-inspection.md. Share visual checkpoints at meaningful stages using core/visual-review-checkpoints.md; repeat after substantive feedback. Choose the site's information architecture and navigation deliberately; do not assume a single-page landing page. Read architecture/website-information-architecture-and-navigation.md before creating the sitemap and design/page-transition-systems.md before specifying motion. Load relevant industry playbooks, but do not restrict technique selection to the project's industry. Load design mechanisms and technical modules only as needed.
 
-Complete the templates in templates/ before code. Consult architecture/performance-budgets.md and tests/release-validation.md for quality gates. Use tests/environment-capability-tests.md for fresh-host testing.
+Complete the templates in templates/ before code. Consult architecture/performance-budgets.md and tests/release-validation.md for quality gates. Use tests/environment-capability-tests.md for fresh-host testing and tests/fresh-account-blind-test.md for the independent clean-room account test.
 
 Maintainer-only profile material, private project notes and internal security findings are not part of the distributable skill. Do not load or package them. The public skill must operate without maintainer memory or private case studies.
 
