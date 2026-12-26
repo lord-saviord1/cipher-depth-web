@@ -265,3 +265,56 @@ This section adds non-repository-source material. Findings are based on the link
 3. Consider persistent rendering only when multiple pages genuinely share a continuous visual world and the performance budget supports it.
 4. Treat section boundaries as material-led storytelling opportunities, but do not force a visual seam on every page.
 5. Keep route semantics, focus, browser history, accessibility and fallback behaviour independent of the visual technique.
+
+## 5. Further Animmaster source inspections (26 December 2026)
+
+These are additional source-level findings. They are not browser-executed or accessibility/performance-validated implementations.
+
+| Repository | Exact inspected files | Observed mechanism | Production adaptation |
+|---|---|---|---|
+| [bounce-hover](https://github.com/Animmaster/bounce-hover) | [script.js](https://github.com/Animmaster/bounce-hover/blob/main/script.js) | Spotlight list items redistribute row height by proximity; floating preview cards follow the active item with elastic offsets and randomized rotation; labels switch with opacity/scale/blur | Add keyboard focus and touch selection; deterministic offsets; avoid hover-only discovery and layout thrash |
+| [Dive-in-effect](https://github.com/Animmaster/Dive-in-effect) | [script.js](https://github.com/Animmaster/Dive-in-effect/blob/main/script.js) | Pinned scroll stage sequences image scale and polygon clip-path reveals; character-level copy flicker; final copy reveal | Shorten pin duration, make sequence content-first, provide non-pinned and reduced-motion layouts |
+| [Dynamic-font-weight](https://github.com/Animmaster/Dynamic-font-weight) | [script.js](https://github.com/Animmaster/Dynamic-font-weight/blob/main/script.js) | Per-character variable-font axes respond to distance from a smoothed pointer position | Verify font axis support; static/touch/keyboard fallback; stop perpetual RAF when hidden/offscreen |
+| [3D-Cars](https://github.com/Animmaster/3D-Cars) | [src/index.js](https://github.com/Animmaster/3D-Cars/blob/main/src/index.js), [src/models.js](https://github.com/Animmaster/3D-Cars/blob/main/src/models.js), [src/effects.js](https://github.com/Animmaster/3D-Cars/blob/main/src/effects.js) | R3F scene swaps GLB models through HTML select controls; per-model transform metadata; environment lightforms, contact shadows and Bloom | Normalize model metadata, lazy-load, dispose resources, profile environment/post-processing, expose accessible controls and photography fallback |
+| [Particle-logo-simulation](https://github.com/Animmaster/Particle-logo-simulation) | [js/app.min.js](https://github.com/Animmaster/Particle-logo-simulation/blob/main/js/app.min.js) | Raster alpha sampling creates logo particles; pointer force displaces them; damped velocity and spring-like return restore the original shape; WebGL point buffers render particles | Bundle is minified; CPU physics is O(n) per update. Bound particle count, suspend offscreen, cap DPR and retain static logo |
+| [3D-CARDS](https://github.com/Animmaster/3D-CARDS) | [script.js](https://github.com/Animmaster/3D-CARDS/blob/main/script.js) | Six-face cuboid card flips on hover, then adds pointer-derived tilt as a separate state | Provide focus/click/touch access and a flat-card fallback; don't hide essential content behind hover |
+| [hero-animation](https://github.com/Animmaster/hero-animation) | [script.js](https://github.com/Animmaster/hero-animation/blob/main/script.js) | Loader/logo/hero/headline/nav choreographed in stages | The counter uses random increments and fixed delays, not real progress. Replace with readiness-gated loading or skip the loader entirely |
+
+The current sample extends the selective source-inspection set. It still does not establish a complete audit of all files in all surfaced repositories, and no source-code reuse permission is claimed.
+
+## 6. Technical guidance, accessibility standards and performance references
+
+| Source | Practical contribution | Evidence and use |
+|---|---|---|
+| [Google Chrome: Modern Web Guidance — Motion](https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/guides/ui-behaviors/motion.md) | Recommends CSS scroll-driven animations for non-essential scroll effects, View Transitions for complex layout changes, and compositor-friendly `opacity`/`transform`; warns that clip/mask can clip focus outlines | Official browser-engineering guidance; check current support and preserve visible focus |
+| [MDN: Scroll-driven animation timelines](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations/Timelines) | Explains scroll-progress and view-progress timelines, named timelines and CSS-driven progress without a JavaScript scroll listener | Primary platform documentation; feature-detect and provide a normal-flow fallback |
+| [W3C WAI: WCAG 2.2 — Animation from Interactions (2.3.3)](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions) | Non-essential motion triggered by interaction can be disabled; explains why parallax and page-flip effects need user control | Normative success criterion is Level AAA; still use reduced-motion support as a strong design baseline |
+| [W3C WAI: Technique C39](https://www.w3.org/WAI/WCAG22/Techniques/css/C39) and [SCR40](https://www.w3.org/WAI/WCAG22/Techniques/client-side-script/SCR40) | CSS and JavaScript approaches for honouring `prefers-reduced-motion` | Sufficient techniques, not the only possible implementations |
+| [web.dev: Understanding INP](https://web.dev/codelabs/understanding-inp) | Shows how long main-thread tasks delay input handling and the next paint | Use when profiling menus, canvas pointer fields, scroll handlers and complex transitions; measure real interactions |
+| [MDN: View Transition API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API) | Native same-document and cross-document transitions | Prefer a native route-state transition when it satisfies the design; retain focus/history semantics |
+
+### Transfer rules from the technical guidance
+
+1. Prefer native CSS scroll timelines for simple progress-linked reveals; use JavaScript only when the orchestration or runtime state genuinely needs it.
+2. Animate `transform` and `opacity` where possible; profile filters, large blur, clip paths, canvas and shader effects on target devices rather than assuming GPU acceleration makes them cheap.
+3. Keep focus indicators outside clipped/masked layers or draw them on an unclipped parent.
+4. Treat reduced motion as a real alternate experience: preserve information and navigation, not merely reduce duration to zero while leaving hidden content hidden.
+5. Profile input latency for pointer-following and particle effects. Stop loops when hidden, offscreen or inactive.
+6. A standard's success criterion level must be stated accurately; a Level AAA criterion is not the same as a blanket AA conformance requirement.
+
+## 7. Food, beverage and FMCG digital case studies
+
+These case studies are useful for information architecture, product storytelling, audience segmentation, content systems and commerce patterns. They are secondary sources (agency/vendor or portfolio write-ups), not independent proof of claimed business outcomes and not raw implementation sources.
+
+| Case study | Observed strategic pattern | Transferable design decision |
+|---|---|---|
+| [NASCO Group — food manufacturing website](https://parker-design.co.uk/case-study/food-manufacturing-website/) | West African FMCG manufacturer needs corporate authority, heritage, quality and community narrative | Separate corporate trust story from consumer product discovery; reflect local/regional scale without generic global-SaaS styling |
+| [Zubrew — cold brew brand](https://zumaxdigital.com/case-studies/zubrew/) | Product identity built through expressive typography, motion, collection presentation and a clear consumer journey | A food/beverage brand can use a more immersive art direction while keeping product and conversion paths obvious |
+| [MILKLAB — global plant-based beverage platform](https://www.dotthei.studio/project/milklab) | Multi-market brand ecosystem across hospitality, retail, supermarkets, campaigns and international content | Model audience routes and market-specific content; design a scalable content system, not only a hero page |
+| [Heck! — FMCG Shopify redesign](https://northernartillery.com/work/heck) | Brand storytelling combined with product discovery, rich product pages and commerce | Make brand voice and variant exploration coexist with fast purchase paths |
+| [No.1 Living — drinks launch](https://hatchedlondon.com/work/no-1-living-fmcg-website-design/) | Brand philosophy and education precede product reveal; film and photography carry the story | Lead with education when the category or proposition needs explanation, then connect the story to products |
+| [Gehl Food & Beverage](https://www.nwsdigital.com/Stories/Client-Stories/Gehl-Food--Beverage) | Corporate B2B and consumer product audiences were split into separate sites | Separate domains or journeys when audiences have different tasks, language and brand expectations |
+| [OREO personalised digital flagship](https://www.vendry.io/case-study/oreo-launches-personalized-digital-flagship-with-magento-powered-ecommerce-and-record-sales-236505) | Brand storytelling and commerce combined with product personalisation and gifting | Add customisation only where it creates real product value; show a live preview and a clear purchase path |
+| [Mars brand experience platform (Cognizant case study PDF)](https://www.cognizant.com/en_us/case-studies/documents/experiences-platform-revolutionizes-mars-brand-promotion.pdf) | Shared platform supports many brand campaign sites, governance, accessibility and rapid deployment | Use reusable content and technical foundations while allowing each brand to retain its own identity |
+
+Do not turn these cases into a single FMCG template. Choose between corporate manufacturer, consumer brand, product catalogue, DTC commerce, education-led launch, recipe/content platform, campaign hub and multi-market ecosystem according to the actual brief. Vendor-reported conversion or growth metrics are not independently validated here and must not be repeated as guaranteed outcomes.
