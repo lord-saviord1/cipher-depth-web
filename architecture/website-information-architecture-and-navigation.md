@@ -71,3 +71,35 @@ Score candidate structures 1–5 for visitor-task fit, content clarity, growth, 
 - https://github.com/pulkitxm/claude-directory
 
 These are source-inspected references, not blanket endorsements or permission to copy code/assets. See references/external/opensource-motion-and-ui-research.md.
+
+## 9. Experimental structural patterns
+
+Use these when the content and audience support exploration. They are structural choices, not merely animation effects.
+
+- **Gateway / intro route:** a short branded entry experience that leads into the main site. Use only when the entry itself adds meaning; provide a clear enter/skip path, direct route access and a remembered/accessible way to bypass repeat intros.
+- **Choose-your-path homepage:** visitors select a role, interest, product family or journey, and the site adapts the next route or content set. Keep the choices understandable and provide a way back/change path.
+- **Split-screen dual narrative:** two audiences, products, stories or opposing ideas have parallel visual tracks that can be explored independently or compared.
+- **Chapter / story map:** a sequence of chapters with a persistent progress/navigation rail and distinct page or section compositions. Each chapter should remain linkable where possible.
+- **Interactive atlas / map:** content is organised spatially (locations, collections, projects, knowledge or product families). Always provide an equivalent list/search route; do not make a canvas the only way to navigate.
+- **Persistent text + changing visual stage:** one side holds a sticky description while the other side scrolls through visual panels, updating the active item and progress marker. On mobile, convert to a sequential stack or controlled carousel.
+- **Layered product explorer:** product variants, ingredients, components, use cases or technical layers are explored through linked subviews rather than a single long product page.
+- **Index as the primary interface:** a typographic, searchable, filterable or spatial index is the homepage; detail pages open from it. Useful for portfolios, archives and catalogues.
+- **Multi-scene campaign world:** a hub connects several distinct visual environments or campaign chapters. Shared navigation and brand tokens make the experience coherent without forcing every page into one layout.
+- **Content-as-interface:** the navigation is embedded in the material itself—editorial contents, product labels, diagrams, timelines, dossiers or annotated imagery. Retain conventional accessible links and headings as the underlying structure.
+
+For every experimental structure, define orientation, wayfinding, route semantics, keyboard/touch alternatives, deep links and a conventional fallback. Ingenuity must not turn into a puzzle that hides essential information or conversion actions.
+
+## 10. Route map example
+
+A hybrid consumer brand could use:
+- / — expressive brand introduction and primary routes
+- /products — catalogue/index
+- /products/[slug] — product detail and variants
+- /ingredients — ingredient archive
+- /journal — editorial index
+- /journal/[slug] — article detail
+- /about — brand story and provenance
+- /stockists — location/service finder
+- /contact — contact and support
+
+A product platform might instead use a persistent shell with /overview, /workspace, /reports, /integrations, /help and /settings. These are illustrative patterns, not prescribed routes.
