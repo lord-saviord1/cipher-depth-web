@@ -34,7 +34,7 @@ Useful systems thinking:
 - Typography, grid, liquid, 3D, panels and particles are modular scenes.
 - Remotion, SVG filters, Three.js/R3F and audio synthesis are composed deliberately.
 
-Transfer the central motion grammar and chapter handoffs to selected website moments. Do not run a continuous showreel as a substitute for navigation/content. No explicit repository licence surfaced in metadata during inspection; do not copy code/assets without permission or licence verification.
+Transfer the central motion grammar and chapter handoffs to selected website moments. Do not run a continuous showreel as a substitute for navigation/content. No explicit repository licence surfaced in repository metadata, and the default-branch tree contained no root LICENSE/LICENCE/COPYING file at inspection time. Treat the code and bundled media as inspiration only; independently author the implementation and verify rights before any source or asset reuse.
 
 ## 3. pulkitxm/claude-directory
 Repository: https://github.com/pulkitxm/claude-directory
@@ -118,6 +118,6 @@ Study the project's visual chapters, timing grammar, deterministic procedural ge
 
 ### Claude Directory — ecosystem breadth
 
-Use its category structure as a map of capabilities commonly available in Claude environments: design systems, components, animation, loaders, shaders, page templates, accessibility, content, testing and integrations. Build a capability taxonomy and orchestration/fallback rules so Cipher Depth Web can work in accounts with different skill/tool availability. Do not copy its projects, prompts, assets or code. Respect its licence and each project's third-party notices.
+Use its category structure as a map of capabilities commonly available in Claude environments: design systems, components, animation, loaders, shaders, page templates, accessibility, content, testing and integrations. Build a capability taxonomy and orchestration/fallback rules so Cipher Depth Web can work in accounts with different skill/tool availability. Do not copy its projects, prompts, assets or code. The inspected root MIT licence covers only contributor-authorised material; third-party resources retain their own terms and notices.
 
 Inspect representative examples for transitions/loaders, shaders, multi-page patterns, editorial and product storytelling, including exact third-party notices. Promote techniques only after source review and practical browser tests.
