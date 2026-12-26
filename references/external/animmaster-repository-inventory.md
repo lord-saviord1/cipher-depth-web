@@ -137,3 +137,24 @@ For every technique promoted into Cipher Depth Web:
 3. Continue classifying site builds by domain and page architecture, especially FMCG/food, commerce, travel, entertainment, architecture, events, community and creator tools.
 4. Add source links and exact file paths to every technique record. Do not publish private comments, personal conversations or assumptions about agreements.
 5. Record code-reuse status separately from idea attribution and licence status.
+
+### Further source-level inspections (26 December 2026)
+
+The following repositories were revisited beyond the earlier selected sample. Each row identifies the exact source file(s) inspected; this is still selective inspection, not a complete repository audit.
+
+| Repository | Exact files | Observed mechanism | Notes |
+|---|---|---|---|
+| `bounce-hover` | `script.js` | Spotlight list rows redistribute height around the active row; floating preview cards follow with elastic offsets and random rotations | Requires keyboard/touch equivalents; avoid hover-only content |
+| `Dive-in-effect` | `script.js` | Pinned multi-stage image sequence using polygon clip-path interpolation, scaling and character flicker | Long pin sequence should be shortened and given a sequential fallback |
+| `Dynamic-font-weight` | `script.js` | Per-character variable-font axes respond to distance from a smoothed pointer | Requires verified font axes; perpetual RAF needs visibility/reduced-motion controls |
+| `3D-Cars` | `src/index.js`, `src/models.js`, `src/effects.js` | React Three Fiber GLB model selector with per-model transforms, environment lighting, contact shadows and Bloom | Asset scales vary dramatically; model lifecycle, lazy loading and mobile cost need production work |
+| `Particle-logo-simulation` | `js/app.min.js` | Alpha-sampled raster logo particles respond to pointer force and spring back; WebGL point rendering | Minified bundle; CPU per-particle update loop; exact source is difficult to maintain |
+| `3D-CARDS` | `script.js` | Six-face CSS cuboid flips, then accepts pointer-derived tilt | Hover-only trigger needs accessible alternatives |
+| `hero-animation` | `script.js` | Loader, logo, hero, headline and navigation reveal in timed sequence | Random counter and fixed delays do not represent real readiness; do not reproduce fake progress |
+
+### Inspection status update
+
+- The selected source-inspection set now includes these seven additional repositories.
+- The account-wide repository count remains unresolved. The earlier 86 search results and cached profile count of 90 are not a verified live complete inventory.
+- No browser execution, full file-by-file audit, accessibility audit or performance measurement is claimed for these seven studies.
+- Source links are for attribution and learning. No code-reuse permission is claimed.
