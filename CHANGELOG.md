@@ -1,9 +1,23 @@
 # Changelog
 
 ## 0.1.0 — 2026-12-26
-- Reconstructed portable core skill and project discovery workflow.
-- Added 15 industry playbook lenses.
+- Reconstructed portable core skill and initial industry playbooks.
 - Added visual systems, motion, 3D, architecture and QA guidance.
-- Added internal project engineering lessons and Backdoor AI live-page reference.
-- Added controlled continuous-learning engine and blind-test plan.
-- Initial foundation; blind tests not yet executed.
+- Added initial internal project lessons and external reference notes.
+- Added controlled learning process and blind-test plan.
+- Initial foundation; blind tests not executed.
+
+## 0.2.0 — Visual intelligence and technical expansion
+- Added standalone visual playbooks for depth/layering, FMCG, food/beverage, fintech, commerce, editorial, SaaS, hospitality and education/community.
+- Added CSS spatial composition, motion, Canvas, WebGL, Three.js/R3F, 3D asset pipeline, interaction and performance modules.
+- Added visual-reference inspection guidance and practical 3D recipes.
+
+## 0.2.1 — Workflow enforcement and quality gates
+- Added one canonical end-to-end workflow.
+- Required completed project brief and art direction before website code.
+- Made goal, audience, primary action, visual identity and depth/3D level mandatory discovery dimensions unless already answered or explicitly waived.
+- Added copyable CSS depth, Canvas 2D and WebGL2 starters with pause controls, reduced-motion handling, fallbacks and mobile limits.
+- Added measurable contrast, touch-target, viewport and performance baselines.
+- Added evidence-backed Active Theory, WeWork, &Walsh and MSCHF reference breakdowns; Wild Plus is marked pending visual inspection.
+- Added explicit distributable allowlist and maintainer-material exclusions.
+- Blind tests and runtime execution of the new starters remain pending.
