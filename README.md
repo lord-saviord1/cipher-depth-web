@@ -25,6 +25,9 @@ Start with SKILL.md and follow the single canonical process in core/workflow.md.
 - learning/ — controlled continuous-learning process.
 - tests/ — process, environment, engineering, blind-test and release validation.
 
+## Structural and motion intelligence
+Cipher Depth Web does not assume every site is a single-page landing page. It can plan multi-page brand sites, persistent application shells, editorial archives, catalogues, service/location networks, campaign microsites and hybrid architectures. Navigation persistence, desktop/mobile menu behaviour, route relationships, page-family composition and transitions are decided separately. See architecture/website-information-architecture-and-navigation.md and design/page-transition-systems.md.
+
 ## Portability and capability honesty
 The skill must work without prior conversation history. Project-specific and maintainer-specific context is not required. A skill supplies instructions and knowledge; tools and integrations supply actual access and actions. The agent must check the current host's tools and permissions before relying on them. If a capability is unavailable, it must explain the limitation and choose a supported fallback. A documented procedure is not proof that the current runtime can execute it.
 
