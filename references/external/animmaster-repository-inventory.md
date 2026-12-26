@@ -1,7 +1,7 @@
 # Animmaster Repository Research Inventory
 
 **Owner:** [Animmaster](https://github.com/Animmaster)  
-**Purpose:** Track coverage of the friend's public repository collection used as a source of motion, interaction, site-architecture and creative-engineering research.
+**Purpose:** Track coverage of the public repository collection being studied for motion, interaction, site architecture and creative-engineering techniques.
 
 ## Count discrepancy — search results are not the full account
 
@@ -116,7 +116,7 @@
 - `Circular-Effect`
 - `SOS`
 
-None of the 85 age-appropriate search results remain tree-only. Their inspection depth remains selective and is documented in the research notes.
+The source-review coverage is selective. A repository having one inspected source file does not mean every file has been reviewed or the project has been run.
 
 ## Research principles and provenance
 
