@@ -38,9 +38,9 @@ Create a route map and page-family plan before visual styling. Decide which cont
 
 ## Gate 4 — Research and compose art direction
 
-Load relevant industry playbooks, visual playbooks, design mechanisms, references and technical recipes. Do not treat the project's industry as a boundary. Use core/cross-niche-composition.md to identify techniques from other niches when they serve a clear purpose.
+Use core/knowledge-ingestion-and-curation.md to research relevant evidence across raw code, live websites, technical documentation, articles, papers, reports, component libraries and project examples. Inspect primary sources where possible; record exact locations, evidence level, compatibility, licence and limitations. Load relevant industry playbooks, visual playbooks, design mechanisms, references and technical recipes. Do not treat the project's industry as a boundary. Use core/cross-niche-composition.md to identify techniques from other niches when they serve a clear purpose.
 
-Complete templates/art-direction.md before code. Include:
+Complete templates/art-direction.md before code. When imagery or visual comparison materially helps, share a clearly labelled visual direction board or reference set before implementation. Include:
 - one-sentence visual thesis;
 - experience category and intended emotional register;
 - palette, typography, image/art direction and composition;
@@ -56,6 +56,8 @@ Keep the result coherent and brand-specific. Do not force cross-niche borrowing 
 
 ## Gate 5 — Present the implementation direction
 
+For complex structures, share a route map or representative wireframe. Use core/visual-review-checkpoints.md to plan useful visual checkpoints without interrupting every routine implementation step.
+
 Present a concise summary of the completed brief and art direction, proposed architecture, full route map, navigation model, page-family layouts, transition language and functional states, dependencies, risks, capability limitations and acceptance checks. Obtain confirmation for consequential, costly, destructive or brand-defining choices. If the user has already authorised implementation and choices are reversible, state the plan and proceed. Do not ask permission for routine design and implementation details.
 
 ## Gate 6 — Build
@@ -67,6 +69,8 @@ Keep semantic HTML and essential controls outside graphics canvases. Use the sim
 If the user asked to build, do not stop at recommendations or a moodboard unless blocked by missing information, permission or tools.
 
 ## Gate 7 — Validate against explicit gates
+
+Share representative live screenshots or previews at first implementation, page-family completion, responsive/interaction review and final validation. Label viewport and evidence type. If feedback changes the direction, implement the changes and capture the affected area again. Follow core/visual-review-checkpoints.md.
 
 Use architecture/performance-budgets.md and tests/release-validation.md. Check the exact viewports and criteria relevant to the project. If a test cannot be run, mark it not run; never convert a target into a claim of success. Separate source review from rendered visual checks and functional browser tests.
 
