@@ -128,3 +128,37 @@ Inspect representative examples for transitions/loaders, shaders, multi-page pat
 - **water-effect** — inspected README and script.js. The shader pair evolves a pressure/velocity field from pointer input, uses its gradient to distort the underlying image and adds a specular highlight from a directional light vector. Source: https://github.com/Animmaster/water-effect/blob/main/script.js. This is the source basis for the water/refraction recipe; it is not evidence of code reuse or permission.
 - **flip-effect** — inspected index.html, script.js and styles.css. A six-by-six grid of front/back image tiles rotates around an axis, with individual hover animation and a staggered all-tile flip. Source: https://github.com/Animmaster/flip-effect/blob/main/script.js. This is a tiled flip study, not the same as the maintainer-described folding-paper transition.
 - **words-preloader** — inspected index.html and script.js. Animated SVG textPath elements orbit around multiple circular paths while the loader sequence runs. Source: https://github.com/Animmaster/words-preloader/blob/main/script.js. This is a reference for path-based kinetic type, not the ASCII transition described in the motion cookbook.
+
+
+## 4. Additional Animmaster source inspections — December 26, 2026
+
+The following repositories were added after inspecting their default-branch trees and primary JavaScript source. These are source-level findings, not claims that every demo was run in a browser.
+
+| Repository and source | What the implementation does | Pattern to learn | Production notes |
+|---|---|---|---|
+| [Ironhill-section-rebuild](https://github.com/Animmaster/Ironhill-section-rebuild/blob/main/script.js) — `script.js` | Builds a full-screen Three.js shader plane. Scroll progress drives a noise/FBM dissolve edge; Lenis feeds ScrollTrigger, while SplitText words brighten progressively. | Scroll-progress shader dissolve paired with staged text activation. | Keep native scrolling available; cap render resolution, stop when offscreen and provide a CSS mask/fade fallback. |
+| [Show-case-effect](https://github.com/Animmaster/Show-case-effect/blob/main/script.js) — `script.js` | Pins a work section for a long scroll interval, moves a card strip horizontally, draws a scroll-offset canvas dot grid and positions DOM letters along Three.js curves. | A multi-layer pinned showcase where typography travels on spatial paths while cards move laterally. | Long pin duration can feel like scroll capture; offer clear progress, mobile sequential layout and reduced-motion path. Pause the animation loop when hidden. |
+| [Gabriel-Contassot-Scroll-Animation](https://github.com/Animmaster/Gabriel-Contassot-Scroll-Animation/blob/main/script.js) — `script.js` | Uses seven content sections to control a separate stack of image previews. The outgoing preview closes vertically with polygon clip-path while the next preview opens; image scale is scrubbed by scroll. | Paired outgoing/incoming image masks for chapter-to-chapter scene handoff. | Synchronise each preview with its section and preserve a non-animated image/content order for mobile and reduced motion. |
+| [Scroll-Animation-WonJyou](https://github.com/Animmaster/Scroll-Animation-WonJyou/blob/main/script.js) — `script.js` | Reveals text with a CSS clip variable, moves three large service headings in opposing directions, then pins and scales the heading composition. | Typography itself becomes the scene transition and section architecture. | Keep text selectable and accessible; avoid pinning essential service content behind a decorative header. |
+| [Circular-Gallery](https://github.com/Animmaster/Circular-Gallery/blob/main/script.js) — `script.js` | Places 25 cards around a ring, uses mouse proximity for card rotation/scale/offset, then rotates and scales the gallery to focus a selected card and reveal its title. | Radial collection-to-feature transition with a strong selected-item focus. | Add keyboard selection, explicit close/back control and a touch-friendly list/grid alternative. |
+| [Smooth-slider](https://github.com/Animmaster/Smooth-slider/blob/main/script.js) — `script.js` | Keeps previous/current/next slides in defined positions. Polygon masks open and close, image wrappers counter-rotate, and title characters stagger during each direction change. | Three-panel directional handoff with mask geometry and coordinated title motion. | Use a single state machine; expose previous/next buttons and a labelled index; avoid timing races during rapid input. |
+| [LandoNorris-Effect](https://github.com/Animmaster/LandoNorris-Effect/blob/main/script.js) — `script.js`; [shaders.js](https://github.com/Animmaster/LandoNorris-Effect/blob/main/shaders.js) | A pair of render targets stores a decaying pointer trail. A display shader uses the trail as a threshold to reveal one image through another; pointer and touch movement feed the simulation. | Fluid trail as a reveal mask between two visual states, rather than only a background distortion. | Feature-detect float render targets, cap simulation size, handle context loss, avoid preventing page scroll globally and supply a static image fallback. |
+| [Blur-Slider](https://github.com/Animmaster/Blur-Slider/blob/main/script.js) — `script.js` | Configures a looping four-slide Swiper with mouse-wheel input and a 1.5-second transition speed. | Wheel-driven carousel as a simple navigation treatment. | This is a library-configured slider, not a custom page-transition system. Keep visible controls and avoid hijacking ordinary page scroll. |
+
+### What this batch adds to the transition vocabulary
+
+- **Noise dissolve:** a shader-generated organic edge can erase/reveal a scene in response to scroll or a controlled route timeline.
+- **Spatial typography handoff:** letters can travel along curves while the image/card composition changes around them.
+- **Paired mask handoff:** one visual panel closes as the next opens, giving a clear outgoing/incoming relationship.
+- **Typography-as-transition:** large words can move, clip and scale to become the bridge between sections.
+- **Radial focus transition:** a spatial collection can collapse attention onto one selected item, then return to the collection.
+- **Three-position slider handoff:** previous/current/next panels can coordinate mask, rotation, title and counter as one state change.
+- **Fluid reveal mask:** a pointer trail can act as a temporary reveal field between two images or scenes.
+
+### Research limits and source distinction
+
+- The current searchable owner query returns 86 repositories, while a previously observed profile snapshot showed 90. The discrepancy remains unresolved; do not call this a complete account-wide inventory.
+- These findings extend source inspection, but the account-wide file audit is still in progress. A repository tree is not the same as inspecting every source file.
+- The paper-folding handoff remains a separately documented user-described design direction. This batch did not establish an exact Animmaster source for that specific fold.
+- The ASCII glyph-field route transition remains a Cipher Depth Web recipe based on the desired behaviour; do not attribute it to a specific Animmaster repository unless its original source is identified.
+- No code-reuse permission or blanket licence is inferred from public repository access. Keep source study, independent recreation and licensed code reuse distinct.
