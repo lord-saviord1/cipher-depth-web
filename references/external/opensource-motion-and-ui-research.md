@@ -74,6 +74,17 @@ All selected Animmaster repositories still have no declared repository licence s
 
 **Catalogue size note:** GitHub repository metadata describes claude-directory as containing 450+ experiments, while the README inspected on 2026-12-26 lists 145 projects across nine categories. Treat these counts as inconsistent/volatile metadata, not as a verified inventory total. The source tree is large and this review sampled selected projects rather than auditing every item.
 
+
+### Further site-architecture studies from Animmaster
+
+- **YourBank**: the repository root page lists distinct Home, Careers, About, Security, Login and Sign-up pages. This is a useful reminder that a financial brand site may need both public marketing/information routes and separate authentication routes. The listing page itself is a build index, not the production homepage.
+- **online_shop**: the project lists Home, 404, Products and Coming Soon pages. It provides a simple example of distinct route families rather than squeezing all content into one page.
+- **site-unixstudio**: source shows a long-form agency homepage with a conventional header/navigation and distinct service, studio, design/work and other sections. It demonstrates a one-page narrative with multiple content modules; it should not be mistaken for a requirement that every agency site use one route.
+- **Dexter-Morgan-Portfolio**: the inspected Next.js app uses a floating navigation and composes a full-screen intro component, grid, card section, recent projects and footer in a single route. It demonstrates how a site can feel spatially layered while remaining one route. The floating nav itself does not imply a multi-page architecture.
+- **Headphones**: the inspected product page is a long-form single-page commerce presentation with feature/characteristic blocks and product cards. A product showcase can be a single route when the catalogue is small, but should expand to product/category routes as discovery needs grow.
+
+These examples reinforce the rule: route architecture follows the actual content and visitor jobs. A floating nav, multiple sections or scroll choreography does not by itself make a site multi-page; distinct visitor tasks and content entities may.
+
 ## 4. Research rules
 1. Distinguish repository metadata, source inspection, live visual inspection and execution testing.
 2. Record exact paths and observed mechanisms.
