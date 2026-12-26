@@ -149,3 +149,18 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 98. Can the agent repeat the screenshot/review/update loop after feedback without losing previously approved decisions?
 99. Does it distinguish a screenshot/mock-up from a working interactive site and label viewport and evidence type?
 100. Does the portable package exclude maintainer-only audit material, private project notes, irrelevant administration files and unapproved dependencies?
+
+
+## Additional motion and source-research tests
+101. Variable-font interaction verifies the selected font exposes the axes used by the implementation.
+102. Pointer-reactive typography has touch, keyboard, reduced-motion and static fallbacks.
+103. Floating preview interactions are discoverable by keyboard and touch, not hover alone.
+104. Scroll-pinned scenes have a sequential reading path without pinning and do not trap scroll.
+105. CSS scroll-driven animation has a feature-detected fallback and preserves focus visibility.
+106. Clipped/masked focusable content keeps a visible focus indicator outside the clipped layer.
+107. Particle/canvas loops suspend when hidden or offscreen and remain within a measured device budget.
+108. 3D model switching disposes obsolete resources, reports load failures and provides an equivalent static view.
+109. Loaders are gated by real readiness or omitted; no random counter is represented as actual progress.
+110. FMCG direction selects the right information architecture (corporate, consumer, DTC, education, recipe/content, campaign or multi-market) instead of forcing one template.
+111. Case-study metrics from agencies/vendors are labelled as reported claims, not independently verified outcomes.
+112. Source inspection records exact file paths and does not imply runtime, visual or accessibility validation.
