@@ -22,7 +22,7 @@ Ask one concise, high-value interview question for the most important unanswered
 
 ## Gate 1 — Inspect evidence
 
-For an existing project, inspect the repository, framework, routes, package manifest, components, assets, current behaviour and deployment context before proposing changes. For references, inspect rendered pages/screenshots where possible. Distinguish directly observed, source-code verified, inferred, and not inspected or not tested.
+For an existing project, inspect the repository, framework, routes, package manifest, components, assets, current behaviour and deployment context before proposing changes. When the user provides prior projects or names relevant work they own, use core/project-pattern-learning.md to inspect the actual implementation and extract reusable mechanisms. Treat user-owned work as a high-value reference, not a mandatory template. For references, inspect rendered pages/screenshots where possible. Distinguish directly observed, source-code verified, inferred, and not inspected or not tested.
 
 Do not describe text extraction as visual inspection. Follow capabilities/visual-reference-inspection.md. If browser access is unavailable, use the smallest useful fallback, such as user-provided desktop/mobile screenshots, and state what remains unverifiable.
 
