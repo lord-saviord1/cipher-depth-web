@@ -25,4 +25,4 @@ Use core/cross-niche-composition.md for the full selection, scoring and coherenc
 - hospitality-and-places.md — restaurants, accommodation, destination and place experiences.
 - education-and-community.md — learning pathways, knowledge libraries and participation.
 
-These are expanded foundations, not exhaustive industry coverage. Add a dedicated playbook when a niche requires distinct vocabulary, workflows, compliance or visual conventions.
+Visual playbooks guide visual language and industry context; they do not dictate page count, route hierarchy or navigation. Choose those independently using architecture/website-information-architecture-and-navigation.md. These are expanded foundations, not exhaustive industry coverage. Add a dedicated playbook when a niche requires distinct vocabulary, workflows, compliance or visual conventions.
