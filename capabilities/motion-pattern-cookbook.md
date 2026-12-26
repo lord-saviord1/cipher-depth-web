@@ -300,7 +300,7 @@ A surface is divided into tiles that flip around a shared axis, either individua
 - Source: https://github.com/Animmaster/flip-effect, index.html, script.js and styles.css. The inspected demo creates a 6×6 tile field with front/back image faces and staggered rotation. A paper fold is a different, more continuous material transition; do not conflate the two.
 
 
-## 17. Noise-dissolve scene reveal
+## 39. Noise-dissolve scene reveal
 
 A full-viewport shader plane uses a noise field to create an irregular edge that progressively uncovers or erases the next visual state.
 - Use for a deliberate campaign or portfolio chapter handoff, not every route.
@@ -309,7 +309,7 @@ A full-viewport shader plane uses a noise field to create an irregular edge that
 - Cap pixel ratio, pause offscreen and handle WebGL failure.
 - Source study: [Animmaster/Ironhill-section-rebuild](https://github.com/Animmaster/Ironhill-section-rebuild/blob/main/script.js), `script.js`.
 
-## 18. Spatial typography and horizontal showcase
+## 40. Spatial typography and horizontal showcase
 
 A pinned chapter moves a card strip horizontally while repeated letters travel along 3D curves and a canvas grid shifts with progress.
 - Use when the work itself benefits from a staged, immersive showcase.
@@ -317,7 +317,7 @@ A pinned chapter moves a card strip horizontally while repeated letters travel a
 - Avoid long forced pin durations and stop render loops when the scene is not visible.
 - Source study: [Animmaster/Show-case-effect](https://github.com/Animmaster/Show-case-effect/blob/main/script.js), `script.js`.
 
-## 19. Paired outgoing/incoming image masks
+## 41. Paired outgoing/incoming image masks
 
 A fixed preview stack closes the previous image with a clip-path while the next image opens in sync with the content section.
 - Use for editorial chapters, case studies or image-led product stories with a clear one-to-one section mapping.
@@ -325,7 +325,7 @@ A fixed preview stack closes the previous image with a clip-path while the next 
 - Test direct links, keyboard reading order and reduced motion.
 - Source study: [Animmaster/Gabriel-Contassot-Scroll-Animation](https://github.com/Animmaster/Gabriel-Contassot-Scroll-Animation/blob/main/script.js), `script.js`.
 
-## 20. Typography-led section handoff
+## 42. Typography-led section handoff
 
 Large headings reveal through a clip boundary, travel in opposing directions and scale as the next section takes over.
 - Use when the brand's language or typography is the main visual identity.
@@ -333,21 +333,21 @@ Large headings reveal through a clip boundary, travel in opposing directions and
 - Avoid pinning the only copy or hiding the content needed to understand a service.
 - Source study: [Animmaster/Scroll-Animation-WonJyou](https://github.com/Animmaster/Scroll-Animation-WonJyou/blob/main/script.js), `script.js`.
 
-## 21. Radial collection-to-feature focus
+## 43. Radial collection-to-feature focus
 
 A circular collection of cards rotates/scales to bring a selected item into focus, then reveals its title or detail state.
 - Keep every item reachable as a semantic button/link and provide a direct route to its detail.
 - Include keyboard operation, explicit close/back action and a mobile list/grid alternative.
 - Source study: [Animmaster/Circular-Gallery](https://github.com/Animmaster/Circular-Gallery/blob/main/script.js), `script.js`.
 
-## 22. Three-panel clip-mask slider
+## 44. Three-panel clip-mask slider
 
 Previous, current and next panels occupy stable positions; a directional change opens the incoming mask, closes the outgoing mask, counter-rotates image wrappers and moves title characters.
 - Coordinate slide identity, title, counter and preview through one state machine.
 - Provide visible previous/next controls, keyboard support and a labelled slide position.
 - Source study: [Animmaster/Smooth-slider](https://github.com/Animmaster/Smooth-slider/blob/main/script.js), `script.js`.
 
-## 23. Fluid-trail image reveal
+## 45. Fluid-trail image reveal
 
 A low-resolution simulation stores a decaying pointer trail in alternating render targets. A display shader uses that field as a mask between two images.
 - This is a reveal transition, not merely a liquid-looking background.
@@ -355,14 +355,14 @@ A low-resolution simulation stores a decaying pointer trail in alternating rende
 - Do not globally cancel touch scrolling; keep the interaction scoped to its canvas and offer a static/tap alternative.
 - Source study: [Animmaster/LandoNorris-Effect](https://github.com/Animmaster/LandoNorris-Effect/blob/main/script.js) and [its shader pair](https://github.com/Animmaster/LandoNorris-Effect/blob/main/shaders.js).
 
-## 24. Wheel-driven carousel (not a route transition)
+## 46. Wheel-driven carousel (not a route transition)
 
 A looping slider can accept wheel input and animate between slides, but this is a carousel interaction rather than a page-transition system.
 - Keep explicit controls and do not hijack normal document scrolling.
 - Source study: [Animmaster/Blur-Slider](https://github.com/Animmaster/Blur-Slider/blob/main/script.js), `script.js`.
 
 
-## 25. Loader-to-hero scene handoff
+## 47. Loader-to-hero scene handoff
 
 A short intro sequence transitions through counter/logo layers, then clears the overlay as the hero image, headline and navigation enter in a coordinated order.
 - Use only when an intro meaningfully establishes the brand or campaign.
@@ -370,14 +370,14 @@ A short intro sequence transitions through counter/logo layers, then clears the 
 - Keep a skip path, reduced-motion path and immediate access to meaningful page content.
 - Source study: [Animmaster/hero-animation](https://github.com/Animmaster/hero-animation/blob/main/script.js), `script.js`.
 
-## 26. Nested mask expansion
+## 48. Nested mask expansion
 
 A pinned hero grows from a small image stage to a full image while multiple mask layers expand and intro text moves in opposing directions.
 - Use for a deliberate campaign opening or editorial chapter, not routine navigation.
 - Keep a static composition available and avoid long pinning on small screens.
 - Source study: [Animmaster/Scroll-Effect](https://github.com/Animmaster/Scroll-Effect/blob/main/script.js), `script.js`.
 
-## 27. Depth-weighted horizontal gallery
+## 49. Depth-weighted horizontal gallery
 
 A horizontal strip eases toward a target position while cards grow or shrink according to their distance from the viewport centre.
 - Use for a bounded gallery or product archive where spatial focus helps selection.
@@ -385,7 +385,7 @@ A horizontal strip eases toward a target position while cards grow or shrink acc
 - Do not hijack the whole page's wheel input.
 - Source study: [Animmaster/Smooth-scroll-Slider](https://github.com/Animmaster/Smooth-scroll-Slider/blob/main/script.js), `script.js`.
 
-## 28. Direction-aware marquee navigation
+## 50. Direction-aware marquee navigation
 
 A repeated text-and-image strip enters a navigation row from the side where the pointer entered, then loops horizontally while active.
 - Use for creative project indexes or expressive secondary navigation.
@@ -393,7 +393,7 @@ A repeated text-and-image strip enters a navigation row from the side where the 
 - Pause or reduce the loop when inactive or when reduced motion is requested.
 - Source study: [Animmaster/hidden-marquee](https://github.com/Animmaster/hidden-marquee/blob/main/script.js), `script.js`.
 
-## 29. Interactive wave-field atmosphere
+## 51. Interactive wave-field atmosphere
 
 A canvas wave grid uses procedural noise for the base motion and a damped pointer influence to disturb nearby points.
 - Use as a restrained background or transition interlude when the brand benefits from fluid motion.
@@ -401,7 +401,7 @@ A canvas wave grid uses procedural noise for the base motion and a damped pointe
 - Limit point density and frame work; provide a static fallback.
 - Source study: [Animmaster/Webgl-Shaders/shader-1](https://github.com/Animmaster/Webgl-Shaders/blob/main/shader-1/script.js), `script.js`.
 
-## 30. Gradient blinds and spotlight shader
+## 52. Gradient blinds and spotlight shader
 
 A fragment shader combines gradient stops, repeated blind-like bands, a spotlight, optional distortion, mirroring and noise.
 - Use as a visual layer or as the material for a designed wipe when a progress parameter is added.
@@ -409,14 +409,14 @@ A fragment shader combines gradient stops, repeated blind-like bands, a spotligh
 - Feature-detect WebGL and supply a CSS gradient/mask fallback.
 - Source study: [Animmaster/Webgl-Shaders/shader-2](https://github.com/Animmaster/Webgl-Shaders/blob/main/shader-2/script.js), `script.js`.
 
-## 31. Clip-path image preview handoff
+## 53. Clip-path image preview handoff
 
 A project/client selection reveals its corresponding image through a polygon mask while the prior preview fades away.
 - Use when preview imagery genuinely helps visitors choose an item.
 - Update the same preview for keyboard focus; keep project names and links visible without hover.
 - Source study: [Animmaster/gsap-hover-effect](https://github.com/Animmaster/gsap-hover-effect/blob/main/script.js), `script.js`.
 
-## 32. Elastic list-to-preview choreography
+## 54. Elastic list-to-preview choreography
 
 An active list item expands while surrounding rows rebalance and a group of preview cards follows the selected row with elastic movement.
 - Use for compact portfolios or collections where the preview clarifies the active item.
@@ -424,42 +424,42 @@ An active list item expands while surrounding rows rebalance and a group of prev
 - Source study: [Animmaster/bounce-hover](https://github.com/Animmaster/bounce-hover/blob/main/script.js), `script.js`.
 
 
-## 33. Nested mask expansion with split typography
+## 55. Nested mask expansion with split typography
 
 An image stage scales from a small central composition while nested masks expand and introductory text moves in opposing directions.
 - Use for a campaign opening or chapter entrance when the movement explains the story.
 - Keep the content readable without animation and provide a short mobile/reduced-motion path.
 - Source study: [Animmaster/Scroll-Effect](https://github.com/Animmaster/Scroll-Effect/blob/main/script.js), `script.js`.
 
-## 34. Direction-aware image marquee navigation
+## 56. Direction-aware image marquee navigation
 
 A repeated text-and-image strip enters a navigation row from the edge where the pointer entered and loops while the item is active.
 - Use for creative indexes, secondary navigation or campaign menus.
 - Keep the real link visible and usable without hover; add focus and touch behaviour.
 - Source study: [Animmaster/hidden-marquee](https://github.com/Animmaster/hidden-marquee/blob/main/script.js), `script.js`.
 
-## 35. Proximity-driven variable typography
+## 57. Proximity-driven variable typography
 
 Individual glyphs respond to pointer distance by changing variable-font width, weight, slant and optional opacity.
 - Use for a typographic identity moment, not long body copy.
 - Require a variable font with the axes used; preserve selectable text and readable static fallback.
 - Source study: [Animmaster/Dynamic-font-weight](https://github.com/Animmaster/Dynamic-font-weight/blob/main/script.js), `script.js`.
 
-## 36. Physical 3D card flip
+## 58. Physical 3D card flip
 
 A six-face card cube rotates to reveal its reverse, then responds to pointer position with a secondary tilt.
 - Use for product cards, collectible-style information panels or a playful portfolio index.
 - Make the flip an explicit button/tap/keyboard action as well as a hover enhancement.
 - Source study: [Animmaster/3D-CARDS](https://github.com/Animmaster/3D-CARDS/blob/main/script.js), `script.js`.
 
-## 37. Fluid-field shader atmosphere
+## 59. Fluid-field shader atmosphere
 
 A pointer-driven simulation persists motion in alternating render targets and uses the field to distort a coloured shader layer.
 - Use as a hero atmosphere or transition material; it becomes a transition only when tied to a deliberate outgoing/incoming scene state.
 - Lower simulation resolution, pause offscreen, feature-detect float targets and handle WebGL failure.
 - Source study: [Animmaster/Webgl-Shader-for-BG](https://github.com/Animmaster/Webgl-Shader-for-BG/blob/main/script.js) and `shaders.js`.
 
-## 38. Full-page section switch system
+## 60. Full-page section switch system
 
 A sequence of full-screen sections can use snap-style navigation, bullet controls and configurable switch effects.
 - Use only when the content is genuinely chapter-based and each screen is a meaningful unit.
