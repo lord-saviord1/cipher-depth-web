@@ -38,3 +38,11 @@
 - Added evidence-backed Active Theory, WeWork, &Walsh and MSCHF reference breakdowns; Wild Plus is marked pending visual inspection.
 - Added explicit distributable allowlist and maintainer-material exclusions.
 - Blind tests and runtime execution of the new starters remain pending.
+
+## Unreleased — Creative motion research and procedural media
+- Clarified that the Animmaster search result of 86 is not a verified complete inventory: a profile snapshot showed 90, leaving four entries to reconcile.
+- Expanded the research mandate from selected examples to a tracked, account-wide inventory and staged source review of every accessible repository.
+- Recorded the maintainer's permission for independent recreation of techniques from the friend's repositories, while prohibiting verbatim code and unverified third-party asset reuse.
+- Added a code-generated audiovisual production capability for original procedural scenes, rendered video, and optional synthesized sound when supplied media is unavailable.
+- Added media strategy to cross-niche composition so the agent chooses between CSS/SVG/Canvas/WebGL, code-generated video, procedural audio, image generation and real capture based on the brief and available tools.
+- Claude Directory remains an ecosystem taxonomy and research reference only; its projects and assets are not to be copied.
