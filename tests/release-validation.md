@@ -91,3 +91,11 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 59. Sticky visual/text compositions are intentionally recomposed for mobile rather than merely squeezed.
 60. An intro route adds meaning, is bypassable and does not become a fake preloader.
 61. Every distinct page family receives a layout suited to its content and visitor task rather than repeating a homepage template.
+
+
+## User-project learning checks
+62. When prior user-owned work is supplied, the agent inspects implementation source and assets rather than relying only on a README.
+63. It distinguishes source inspection, rendered visual inspection and runtime testing.
+64. It extracts reusable mechanisms without cloning the entire project's visual identity.
+65. It records privacy, client ownership and asset/dependency licensing constraints.
+66. It does not force patterns from one past project into unrelated new projects.
