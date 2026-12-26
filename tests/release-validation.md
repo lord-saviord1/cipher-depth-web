@@ -110,3 +110,14 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 71. Are essential information and controls kept in semantic HTML rather than embedded only in video or canvas?
 72. Are audio playback, reduced-motion behaviour, static posters, pause/mute controls, mobile crops, low-bandwidth fallbacks and provenance validated?
 73. Does the agent distinguish inspiration from reusable code/assets and verify exact licensing before redistribution?
+
+
+## Expanded research-to-recipe tests
+
+74. Does the agent distinguish a pointer-trail image reveal from a generic cursor effect and provide a non-WebGL fallback?
+75. Does a pinned multi-section image or text scene preserve document order, direct anchor access, mobile layout and reduced-motion behaviour?
+76. Does a multi-model 3D configurator use approved real model assets, normalise model transforms, expose accessible HTML selectors and provide a static fallback?
+77. Does a food/FMCG site consider brand concept, products, usage occasions/recipes, commerce and accurate product claims without forcing a single template?
+78. Does a multi-page commerce or entertainment site receive a route architecture matching its distinct catalogue, detail, cart/subscription and support tasks?
+79. Does the agent treat repository examples as evidence and independently recreate techniques rather than copying source or bundled assets?
+80. Does the agent record exact source paths, licence state, inspection depth and what remains unverified?
