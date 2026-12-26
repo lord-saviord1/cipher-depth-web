@@ -422,3 +422,46 @@ An active list item expands while surrounding rows rebalance and a group of prev
 - Use for compact portfolios or collections where the preview clarifies the active item.
 - Keep the list as the primary navigation and make the same state available to keyboard and touch users.
 - Source study: [Animmaster/bounce-hover](https://github.com/Animmaster/bounce-hover/blob/main/script.js), `script.js`.
+
+
+## 33. Nested mask expansion with split typography
+
+An image stage scales from a small central composition while nested masks expand and introductory text moves in opposing directions.
+- Use for a campaign opening or chapter entrance when the movement explains the story.
+- Keep the content readable without animation and provide a short mobile/reduced-motion path.
+- Source study: [Animmaster/Scroll-Effect](https://github.com/Animmaster/Scroll-Effect/blob/main/script.js), `script.js`.
+
+## 34. Direction-aware image marquee navigation
+
+A repeated text-and-image strip enters a navigation row from the edge where the pointer entered and loops while the item is active.
+- Use for creative indexes, secondary navigation or campaign menus.
+- Keep the real link visible and usable without hover; add focus and touch behaviour.
+- Source study: [Animmaster/hidden-marquee](https://github.com/Animmaster/hidden-marquee/blob/main/script.js), `script.js`.
+
+## 35. Proximity-driven variable typography
+
+Individual glyphs respond to pointer distance by changing variable-font width, weight, slant and optional opacity.
+- Use for a typographic identity moment, not long body copy.
+- Require a variable font with the axes used; preserve selectable text and readable static fallback.
+- Source study: [Animmaster/Dynamic-font-weight](https://github.com/Animmaster/Dynamic-font-weight/blob/main/script.js), `script.js`.
+
+## 36. Physical 3D card flip
+
+A six-face card cube rotates to reveal its reverse, then responds to pointer position with a secondary tilt.
+- Use for product cards, collectible-style information panels or a playful portfolio index.
+- Make the flip an explicit button/tap/keyboard action as well as a hover enhancement.
+- Source study: [Animmaster/3D-CARDS](https://github.com/Animmaster/3D-CARDS/blob/main/script.js), `script.js`.
+
+## 37. Fluid-field shader atmosphere
+
+A pointer-driven simulation persists motion in alternating render targets and uses the field to distort a coloured shader layer.
+- Use as a hero atmosphere or transition material; it becomes a transition only when tied to a deliberate outgoing/incoming scene state.
+- Lower simulation resolution, pause offscreen, feature-detect float targets and handle WebGL failure.
+- Source study: [Animmaster/Webgl-Shader-for-BG](https://github.com/Animmaster/Webgl-Shader-for-BG/blob/main/script.js) and `shaders.js`.
+
+## 38. Full-page section switch system
+
+A sequence of full-screen sections can use snap-style navigation, bullet controls and configurable switch effects.
+- Use only when the content is genuinely chapter-based and each screen is a meaningful unit.
+- Keep browser history, keyboard navigation, focus order, reduced motion and a normal-scroll alternative in scope.
+- Source study: [Animmaster/docs/fullpage.html](https://github.com/Animmaster/docs/blob/main/fullpage.html), component documentation.
