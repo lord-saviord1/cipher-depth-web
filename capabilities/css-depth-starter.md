@@ -38,7 +38,7 @@ A low-cost layered scene for a product, object or editorial hero. This is CSS pe
 }
 .depth-scene__content { position: relative; z-index: 3; max-width: 38rem; }
 .depth-scene__glow {
-  position: absolute; z-index: -1; right: 5%; top: 10%;
+  position: absolute; z-index: 0; right: 5%; top: 10%;
   width: min(55vw, 38rem); aspect-ratio: 1; border-radius: 50%;
   background: radial-gradient(circle, var(--scene-accent), transparent 68%);
   filter: blur(22px); opacity: .32;
