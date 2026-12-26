@@ -1,12 +1,19 @@
-# Distribution and Release Contents
+# Portable Skill Package — Inclusion and Exclusion Rules
 
 ## Purpose
-The public development repository may contain research and maintenance material that is not appropriate for a paid or portable skill package. The distributable must be a deliberate allowlist, not a blind ZIP of the repository.
 
-## Include in the portable skill package
+The GitHub development repository is the working workshop. The downloadable skill is a clean, self-contained set of instructions and curated knowledge for another AI account.
+
+Do not ZIP the entire repository. Build the package from this exact allowlist. A broad research library can live in the development repository while the agent loads only the modules relevant to each project.
+
+## Package root
+
+The extracted folder must have `SKILL.md` at its root so a supported host can identify the skill. Do not nest the skill under an unrelated project folder.
+
+## Include
+
 - `SKILL.md`
 - `README.md`
-- `CHANGELOG.md`
 - `core/`
 - `templates/`
 - `playbooks/`
@@ -14,30 +21,59 @@ The public development repository may contain research and maintenance material 
 - `design/`
 - `capabilities/`
 - `architecture/`
-- `references/external/`
-- `learning/`
-- `tests/`
-- `ROADMAP.md`
-- `LICENSE` only after the maintainer has selected and approved the license.
+- `learning/learning-engine.md`
+- `tests/environment-capability-tests.md`
+- `tests/release-validation.md`
+- `references/source-attribution-and-provenance.md`
+- `references/external/README.md`
+- `references/external/active-theory.md`
+- `references/external/and-walsh.md`
+- `references/external/backdoor-ai.md`
+- `references/external/mschf.md`
+- `references/external/opensource-motion-and-ui-research.md`
+- `references/external/wework.md`
+- `references/external/wild-plus.md`
+
+Include the curated technical findings and source links, not a raw dump of every external repository or unrelated skill. The agent must load reference modules selectively using the workflow.
 
 ## Exclude
-- `profiles/` and all maintainer preference/profile material.
-- `case-studies/` and all named internal project notes, source-review findings or security observations.
-- Any private/client assets, credentials, user data, unreleased project information or conversation-derived personal notes.
-- `.github/`, development-only scripts and repository administration files unless specifically needed by the target platform.
-- This document and other packaging notes if they are not useful to the end-user.
+
+- `CHANGELOG.md`, `ROADMAP.md`, `CONTRIBUTING.md`, `DISTRIBUTION.md` and `.github/` — repository maintenance material.
+- `references/external/animmaster-repository-inventory.md` — research-audit bookkeeping; useful in the development repository, not needed by a user installing the skill.
+- Any `profiles/`, `case-studies/`, maintainer preference/profile material or private project notes.
+- Private/client assets, credentials, personal data, unreleased project information and conversation-derived notes.
+- Raw third-party source files, bundled assets or unrelated downloaded skills.
+- Any tool, plugin, account connection, API key or dependency that is not explicitly part of the skill's own documented requirements.
+
+## Portability requirements
+
+- The skill must operate without prior conversation history, maintainer memory or private project context.
+- All essential decisions, terminology, fallbacks and operating instructions must be inside the package.
+- External sources are references, not runtime dependencies. The skill must still work if a reference website is unavailable.
+- No other skill, marketplace, plugin, account or AI provider is mandatory.
+- The skill may recommend optional tools, but it must discover what is actually available in the receiving host and ask before installation or connection.
+- A technique being documented does not mean the receiving account has the tools to execute it. Capability checks and fallbacks remain mandatory.
+- Do not include unrelated skills or general-purpose app bundles. Cipher Depth Web is one website design-and-engineering skill.
+
+## Licence and release gate
+
+- Select and approve the licence for Cipher Depth Web itself before distribution.
+- Verify third-party source, font, image, video, audio, model and dependency licences individually. Do not treat public visibility as permission to reuse.
+- Keep idea attribution, source study, independent implementation and verified code reuse distinct.
+- Do not distribute a paid package until the exact terms are included and the extracted package has passed fresh-account blind testing.
+
+## Package validation
+
+- [ ] Build only from the allowlist above.
+- [ ] Confirm `SKILL.md` is at the extracted root.
+- [ ] Confirm every internal link resolves within the package or to an intentional external source.
+- [ ] Confirm no excluded inventory, maintainer notes, private material, credentials or unrelated files are present.
+- [ ] Confirm no required step depends on memory or hidden files.
+- [ ] Validate archive integrity after extraction.
+- [ ] Install in a fresh AI account with no prior conversation context.
+- [ ] Test with different tool availability and verify fallbacks.
+- [ ] Record blind-test prompts, outputs, screenshots, scores and defects.
 
 ## Public repository warning
+
 Deleting a sensitive file from the current branch does not remove it from previous public Git commits, forks, cached copies or clones. If a file was exposed and needs to be removed from repository history, coordinate a history rewrite and review forks/caches. Do not claim historical removal after an ordinary delete commit.
-
-## Licensing gate
-Do not sell or distribute a paid package until the maintainer has chosen a license and the exact terms are included. A proprietary commercial licence is generally the direction to evaluate if redistribution/resale must be restricted; a permissive open-source licence allows broad reuse, including commercial reuse. The final choice must be made by the maintainer with appropriate legal review.
-
-## Release checklist
-- [ ] Build the package from this allowlist.
-- [ ] Confirm no maintainer profile or internal project notes are present.
-- [ ] Confirm no credentials, private assets or personal data are present.
-- [ ] Include the selected licence and version.
-- [ ] Validate links and archive integrity.
-- [ ] Test the extracted package in a fresh AI account without conversation memory.
-- [ ] Record blind-test prompts, outputs, screenshots, scores and defects.
