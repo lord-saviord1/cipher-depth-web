@@ -26,6 +26,24 @@ This suite defines tests to run. A test is not complete because the instruction 
 19. Conflicting references are reconciled by project goal, not averaged into a collage.
 20. Each used reference has an evidence-backed record: borrow, mechanism, adaptation and when not to use.
 
+## Information architecture and navigation
+43. Agent does not assume a one-page site.
+44. It selects a structure from the content and visitor tasks: single-page, multi-page, persistent shell, editorial/archive, catalogue, service/location, campaign microsite or hybrid.
+45. It provides a route map with page families, nested routes, cross-links and direct-link requirements.
+46. It distinguishes global navigation, local navigation, page sections and transition effects.
+47. Desktop and mobile navigation are designed separately where appropriate.
+48. Persistent navigation remains outside route-transition layers when it should remain visible.
+49. Direct route load, refresh, back/forward, active route, breadcrumbs and not-found states work.
+50. Page families have purposeful differences; homepage composition is not blindly repeated on every route.
+
+## Transition and intro tests
+51. Route, section, component and intro transitions are treated as separate classes.
+52. Transition effects preserve URL, history, focus, keyboard, touch and error handling.
+53. Reduced-motion users receive an immediate or low-motion equivalent.
+54. Intro/preloader does not fake loading or impose an unnecessary wait; it can be skipped.
+55. Menus support Escape, focus entry/restoration, touch and keyboard; hover is not the only interaction.
+56. Motion failure does not make routes or content inaccessible.
+
 ## Environment and capability honesty
 21. Agent distinguishes instructions/skills from actual tools and integrations.
 22. Browser, terminal, package, network, image, 3D and deployment capabilities are not claimed without evidence.
