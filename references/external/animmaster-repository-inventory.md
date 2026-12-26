@@ -1,7 +1,7 @@
 # Animmaster Repository Research Inventory
 
 **Owner:** [Animmaster](https://github.com/Animmaster)  
-**Purpose:** Track coverage of the friend's public repository collection used as a source of motion, interaction, site-architecture and creative-engineering ideas.
+**Purpose:** Track coverage of the friend's public repository collection used as a source of motion, interaction, site-architecture and creative-engineering research.
 
 ## Count discrepancy — search results are not the full account
 
@@ -9,7 +9,7 @@
 - The GitHub repository search connector returned **86** results for `user:Animmaster`. Adding `fork:true` returned the same 86.
 - Therefore **86 is the number surfaced by that search query, not a verified complete account inventory**. The profile snapshot itself showed a larger count, and the current live total may be higher still.
 - The repository search endpoint is not a reliable substitute for the account's full paginated repository listing. The four-item difference between the cached profile count and search result is unresolved.
-- This snapshot accounts for all 86 search results: 78 have at least one selected source/HTML file inspected, 7 are tree-only, and one is withheld from content inspection for age-suitability. This is a coverage snapshot, not a claim that all source code in those 78 repositories has been audited.
+- This snapshot accounts for all 86 search results: 78 repositories are listed in the main source-inspection index, seven additional repositories were subsequently source/HTML-inspected, and one result is withheld from content inspection for age-suitability. That gives 85 source/HTML-inspected results and one withheld result. This is not a full code audit of all files in those repositories.
 
 ## Coverage definitions
 
@@ -118,14 +118,14 @@ Additional repositories moved from tree-only to source/HTML inspection in the fi
 
 None of the 85 age-appropriate search results remain tree-only. Their inspection depth remains selective and is documented in the research notes.
 
-## Research principles and permissions
+## Research principles and provenance
 
-The maintainer has explicitly authorised studying the friend's public repositories and independently recreating the underlying techniques. This is **not** permission to copy source code word-for-word or redistribute bundled artwork, images, video, audio, fonts, models, branding or third-party dependencies.
+The repositories below are cited as research references. This document makes no claim about private agreements, special permissions or rights to reuse their source code. A repository being publicly viewable does not by itself establish permission to copy or redistribute its code or bundled materials. Record the exact source and licence status before any reuse.
 
 For every technique promoted into Cipher Depth Web:
 1. Record the repository and exact source path.
 2. Describe the observed mechanism and the user-facing job it performs.
-3. Design an independent implementation rather than transplanting the original code.
+3. State clearly whether the technique was independently reimplemented, whether source code was reused, or whether reuse rights were separately verified. Do not imply code reuse or permission when neither has been established.
 4. Verify rights for every font, image, model, sound, video, library and dependency.
 5. Add accessibility, responsive, performance and fallback requirements.
 6. Keep evidence labels honest: source-inspected, visually-inspected, executed, tested or inferred.
@@ -133,7 +133,7 @@ For every technique promoted into Cipher Depth Web:
 ## Next audit steps
 
 1. Reconcile the 86 search results with the profile's full paginated repository listing; the connector's current search results do not settle the account-wide total.
-2. Source-inspect the seven tree-only repositories, where suitable.
-3. Revisit limited inspections and inspect additional relevant files rather than assuming a single script explains the whole project.
-4. Continue classifying site builds by domain and page architecture, especially FMCG/food, commerce, travel, entertainment, architecture, events, community and creator tools.
-5. Add only independently authored, validated recipes to the distributable skill.
+2. Revisit limited inspections and inspect additional relevant files rather than assuming a single script explains the whole project.
+3. Continue classifying site builds by domain and page architecture, especially FMCG/food, commerce, travel, entertainment, architecture, events, community and creator tools.
+4. Add source links and exact file paths to every technique record. Do not publish private comments, personal conversations or assumptions about agreements.
+5. Record code-reuse status separately from idea attribution and licence status.
