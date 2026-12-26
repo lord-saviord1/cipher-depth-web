@@ -60,6 +60,7 @@ Read core/workflow.md first; it is the single source of truth. Then use:
 - core/cross-niche-composition.md to combine techniques across industries and disciplines.
 - core/project-pattern-learning.md to inspect user-owned prior work and extract adaptable mechanisms without cloning it.
 - core/skill-orchestration.md to select specialist skills and tools without unnecessary dependency stacking.
+- core/capability-ecosystem-compatibility.md to adapt across different AI accounts, installed-skill catalogues, tools and permissions without assuming one fixed environment.
 - core/task-scope-and-prioritisation.md to keep work proportional and on brief.
 - architecture/website-information-architecture-and-navigation.md to choose single-page, multi-page, hybrid, editorial, catalogue, app-shell and other structures.
 - design/page-transition-systems.md and capabilities/motion-pattern-cookbook.md for route, section, component, intro and preloader motion.
