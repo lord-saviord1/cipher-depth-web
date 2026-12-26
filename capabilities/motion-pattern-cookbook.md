@@ -58,3 +58,82 @@ Global navigation remains stable while route content uses restrained transitions
 - Keep global navigation outside the route transition container. Give the route region a stable layout and accessible heading. Keep sibling transitions consistent while allowing a special campaign/detail page a unique entrance. Maintain accurate active route and breadcrumbs.
 
 A recipe is accepted only after implementation in the target stack and tests for reduced motion, keyboard, touch, history, responsive layout and failure fallback. Source inspection alone is not production validation.
+
+## 11. Pointer-following project preview
+
+A single image stage follows the pointer while the active project changes the visible thumbnail. Use for an editorial work index where visual preview helps selection.
+- Keep one preview layer rather than creating a new image node for every pointer event.
+- Use pointer events and quick interpolation; hide the stage when leaving the index.
+- Give each project link a focus state that updates the same preview; on touch, use tap or a persistent adjacent preview.
+- Keep project names and descriptions visible without hover.
+- Source study: [Animmaster/portfolio-hover-effect](https://github.com/Animmaster/portfolio-hover-effect), `script.js`.
+
+## 12. Radial collection-to-detail transition
+
+A ring of selectable image cards rotates and scales to focus the selected item, then reveals its title/detail state.
+- Keep the collection as semantic links or buttons with stable IDs.
+- Provide a clear close/back control and restore the selected item when returning.
+- Use a mobile list or compact carousel when a full radial scene is cramped.
+- Avoid blocking direct links and browser history.
+- Source study: [Animmaster/Circular-Gallery](https://github.com/Animmaster/Circular-Gallery), `script.js`.
+
+## 13. Clip-mask directional slider
+
+Previous, active and next panels move between defined positions; image wrappers counter-rotate while a polygon mask expands or contracts and title characters stagger.
+- Keep navigation available as real previous/next controls and a labelled slide index.
+- Use one timeline/state machine so counters, title and image cannot drift out of sync.
+- Avoid timer-only completion and guard against rapid repeated input.
+- Source study: [Animmaster/Smooth-slider](https://github.com/Animmaster/Smooth-slider), `script.js`.
+
+## 14. Canvas image-flock reveal
+
+A tiled image field drifts slowly while a local spotlight reveals or enlarges images near the pointer.
+- Use a bounded image set, progressive loading and a capped canvas pixel ratio.
+- Add a tap-to-reveal interaction or static grid for touch and keyboard.
+- Pause when hidden/offscreen; avoid permanent work when no user is interacting.
+- Source study: [Animmaster/Image-Flock](https://github.com/Animmaster/Image-Flock), `script.js`.
+
+## 15. Fluid pointer field
+
+A ping-pong render-target simulation stores pointer-driven velocity/pressure; a display shader maps the field into a liquid, colour or distortion treatment.
+- Treat float render-target support as optional; feature-detect it.
+- Cap simulation resolution separately from display resolution.
+- Use previous/current pointer positions for a velocity vector, with bounded brush size and decay.
+- Stop or reduce work when idle/offscreen and handle WebGL context loss.
+- Keep text, controls and navigation outside the shader.
+- Provide a static CSS/SVG background fallback.
+- Source studies: [Animmaster/water-effect](https://github.com/Animmaster/water-effect), `script.js`; [Animmaster/Webgl-Shader-for-BG](https://github.com/Animmaster/Webgl-Shader-for-BG), `script.js` and `shaders.js`.
+
+## 16. Scroll-led image-to-grid reveal
+
+A lead image changes from full-viewport composition into a layered grid as native scroll progress advances.
+- Use native scroll-linked progress where supported and provide a static final layout otherwise.
+- Keep the page scroll natural; do not hijack the wheel.
+- Check reduced motion and recompute dimensions on viewport changes.
+- Source study: [Animmaster/Grid-Motion](https://github.com/Animmaster/Grid-Motion), `script.js`.
+
+## 17. Pinned multi-image chapter
+
+A long-form section pins a stage while image layers scale and reveal through clip-path masks across scroll progress.
+- Break long scenes into shorter sections and ensure anchor navigation can reach content directly.
+- Provide a normal stacked mobile layout and a reduced-motion mode.
+- Avoid requiring smooth-scroll libraries for the visual idea.
+- Source study: [Animmaster/Dive-in-effect](https://github.com/Animmaster/Dive-in-effect), `script.js`.
+
+## 18. Environment-switching product configurator
+
+A real 3D model remains in a stable stage while user-selectable environment presets change the lighting and backdrop.
+- Use actual client-supplied/approved product geometry, not generic substitute geometry presented as the product.
+- Keep model and environment selectors as accessible HTML controls.
+- Validate model scale, material response, loading, LOD and device performance.
+- Provide a static product image fallback.
+- Source study: [Animmaster/CustomWheels](https://github.com/Animmaster/CustomWheels), `src/App.js`, `src/containers/Three.jsx`, `src/containers/Model.jsx`, `src/components/Stage.jsx`.
+
+## 19. Video-chapter campaign hero
+
+A campaign hero uses a sequence of muted video states with a user action to advance, while audio remains a separate opt-in control.
+- Keep essential copy and actions in HTML.
+- Use poster images, preload only the first necessary asset and load later clips on demand.
+- Sound must be user-initiated; provide captions/transcripts where needed.
+- Add reduced-motion and no-video fallbacks.
+- Source study: [Animmaster/GAMELAND](https://github.com/Animmaster/GAMELAND), `index.html`, `js/dev/index.js`, `README.md`.
