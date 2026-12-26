@@ -29,6 +29,10 @@ Follow core/workflow.md as the one authoritative workflow. Interview the user on
 
 Do not start implementation while either artefact is incomplete. Ask only the next most useful missing question, not a long questionnaire. Obtain alignment before consequential, expensive, destructive or brand-defining decisions.
 
+## Reference attribution and provenance
+
+When using an external reference, identify it in the project brief or research notes with its source URL, repository/project name, exact file path or page where known, and the specific technique observed. Distinguish idea/reference attribution from code reuse. Record licence status and any separately verified permission. Never imply a private agreement, code reuse or asset permission that has not been established. Do not publish private comments or conversations as research evidence. For user-described visual references whose original source is unknown, label the source as unverified rather than inventing a citation.
+
 ## Non-negotiable principles
 
 1. Understand before styling. Establish purpose, audience, action, content, trust, constraints and success criteria.
