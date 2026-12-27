@@ -70,7 +70,7 @@ Create a route map and page-family plan before visual styling. Decide which cont
 
 ## Gate 4 — Research and compose art direction
 
-Use core/creative-direction-engine.md to generate at least three materially different territories for substantial brand/campaign projects before convergence. Concepts must differ in experience, composition, interaction or narrative—not only palette. Explore ambitious options before scoring. Develop the selected visual grammar, page-family compositions and variant differentiation before technical selection. A coherent system may use several coordinated mechanisms; there is no arbitrary two-effect ceiling.
+Use core/creative-direction-engine.md to generate at least three materially different territories for substantial brand/campaign projects, any project where visual distinctiveness is central to the brief, or whenever the user asks for ambitious creative exploration. Concepts must differ in experience, composition, interaction or narrative—not only palette. Explore ambitious options before scoring, including at least one genuinely experimental direction. Develop the selected visual grammar, page-family compositions and variant differentiation before technical selection. A coherent system may use several coordinated mechanisms; there is no arbitrary effect-count ceiling.
 
 Use core/knowledge-ingestion-and-curation.md to research relevant evidence across raw code, live websites, technical documentation, articles, papers, reports, component libraries and project examples. Inspect primary sources where possible; record exact locations, evidence level, compatibility, licence and limitations. Load relevant industry playbooks, visual playbooks, design mechanisms, references and technical recipes. Do not treat the project's industry as a boundary. Use core/cross-niche-composition.md to identify techniques from other niches when they serve a clear purpose.
 
@@ -79,7 +79,7 @@ Complete templates/art-direction.md before code. When imagery or visual comparis
 - experience category and intended emotional register;
 - palette, typography, image/art direction and composition;
 - spatial model, if any;
-- expressive mix-ins and why they serve the goal;
+- the expressive system: each device, its role, and how the mechanisms reinforce the governing idea;
 - cross-niche technique choices, source context and adaptation;
 - reference evidence and what is being borrowed;
 - mobile recomposition and motion/reduced-motion plan;
