@@ -70,6 +70,8 @@ Create a route map and page-family plan before visual styling. Decide which cont
 
 ## Gate 4 — Research and compose art direction
 
+Use core/creative-direction-engine.md to generate at least three materially different territories for substantial brand/campaign projects before convergence. Concepts must differ in experience, composition, interaction or narrative—not only palette. Explore ambitious options before scoring. Develop the selected visual grammar, page-family compositions and variant differentiation before technical selection. A coherent system may use several coordinated mechanisms; there is no arbitrary two-effect ceiling.
+
 Use core/knowledge-ingestion-and-curation.md to research relevant evidence across raw code, live websites, technical documentation, articles, papers, reports, component libraries and project examples. Inspect primary sources where possible; record exact locations, evidence level, compatibility, licence and limitations. Load relevant industry playbooks, visual playbooks, design mechanisms, references and technical recipes. Do not treat the project's industry as a boundary. Use core/cross-niche-composition.md to identify techniques from other niches when they serve a clear purpose.
 
 Complete templates/art-direction.md before code. When imagery or visual comparison materially helps, share a clearly labelled visual direction board or reference set before implementation. Include:
