@@ -100,10 +100,10 @@ jobs:
             references/source-attribution-and-provenance.md \
             templates/art-direction.md \
             templates/project-brief.md \
-            tests/creative-direction-stress-test.md \\
-            tests/creative-direction-stress-test.md
-          tests/environment-capability-tests.md \
+            tests/creative-direction-stress-test.md \
+            tests/environment-capability-tests.md \
             tests/fresh-account-blind-test.md \
+            tests/release-validation.md \
             tests/release-validation.md \
             visual-playbooks/README.md \
             visual-playbooks/depth-and-layering.md \
