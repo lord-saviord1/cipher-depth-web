@@ -223,3 +223,5 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 151. Does the main skill avoid a fixed number of expressive devices and explicitly permit a coherent multi-technique system when the concept requires it?
 152. Does the art-direction template ask for each device's purpose, visual-system role, implementation, dependencies, cost and fallback instead of imposing an arbitrary effect-count ceiling?
 153. Does task prioritisation treat creative quality as core when distinctiveness or visual experience is part of the brief, while still balancing accessibility, performance, reliability and scope?
+154. Does SKILL.md explicitly route agents to the creative-direction engine rather than relying on an indirect reference from another module?
+155. Does the workflow trigger divergent concept generation whenever visual distinctiveness is central or the user explicitly asks for ambitious exploration, not only for brand/campaign sites?
