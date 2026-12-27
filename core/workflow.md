@@ -2,6 +2,38 @@
 
 This is the single source of truth for the end-to-end process. SKILL.md defines the agent's mission and routes here. Other documents supply specialist methods; they must not define a competing project workflow.
 
+## Gate -1 — Skill orientation and readiness
+
+Complete this gate before project-specific discovery, research, creative direction or implementation. A direct "build it" request does not waive this gate.
+
+1. Read the complete installed Cipher Depth Web SKILL.md and this complete workflow.
+2. Inspect the package's directory/file structure. Map its major categories and identify all available playbooks, capability guides, architecture documents, design systems, templates, tests and references. Do not mistake a filename listing for having read its contents.
+3. Read the core operating documents needed to understand the system: autonomous-build contract, skill orchestration, capability-ecosystem compatibility, cross-niche composition, question-first discovery, task-scope prioritisation and visual review checkpoints.
+4. Read the project brief and art-direction templates. Understand the required artefacts and completion criteria before interviewing or designing.
+5. Discover the host's actual tools, permissions and specialist-skill catalogue using available native mechanisms. Do not assume tools or skills from another account or provider.
+6. Open and read the instructions for each specialist skill that may materially help this project. Record whether it is installed, accessible, read and actually applied. A skill name in a catalogue is not evidence of use.
+7. Create a concise project-specific reading manifest after the initial brief is known. Map all files first; mark each relevant item as full read, partial read, filename-only, inaccessible or not relevant, with a short reason. Read selected relevant materials deeply before the stage that depends on them. Follow important internal dependencies. Do not read every reference in full by default.
+8. Identify available implementation tools separately from skills, frameworks and recommendations. Record each as available-and-tested, available-untested, permission-required, setup-required, unavailable or unknown.
+9. Confirm readiness: the canonical process is understood, the relevant knowledge has been studied, required tools and limitations are known, and the next gate's prerequisites can be met.
+
+### Required orientation evidence
+
+Maintain a compact internal record with:
+- package structure mapped and date/version if available;
+- core documents actually read;
+- project-relevant files read in full or partially;
+- files discovered only by name;
+- inaccessible sources and fallback;
+- specialist skills discovered, opened, read and applied (separate statuses);
+- tools available, tested and authorised;
+- unresolved blockers.
+
+Never invent file-access history. If the host does not expose reliable access telemetry, report the manifest as an agent-maintained inspection record, not independently verified telemetry. If a file cannot be opened, say so. Do not claim complete orientation based only on SKILL.md.
+
+### Readiness stop condition
+
+Do not begin project implementation until Gate -1 is complete. If the host cannot expose a complete package listing, inspect the available skill directory as far as possible and disclose the boundary. If specialist discovery is unavailable, state that limitation and continue with the skill's own guidance and available tools. If relevant knowledge files cannot be read, use an explicit fallback or ask for the missing material when it is essential. Never fabricate a successful readiness check.
+
 ## Gate 0 — Understand the request and environment
 
 Accept the user's starting material in any useful form: brand name, rough idea, description, URL, reference, assets, documents, repository or full brief.
@@ -18,7 +50,7 @@ Accept the user's starting material in any useful form: brand name, rough idea, 
 5. Also clarify constraints, existing code, integrations, content ownership, success criteria and depth/3D needs where relevant.
 6. Determine whether the project needs a single-page narrative, multi-page site, persistent shell, editorial/archive, catalogue, location/service network, campaign microsite or hybrid. Never default to one page. Use architecture/website-information-architecture-and-navigation.md.
 
-Ask one concise, high-value interview question for the most important unanswered dimension. Do not ask the user to repeat information already supplied. The user may delegate decisions; record delegated choices and assumptions. Recommend technical depth rather than forcing the user to choose a technology.
+Ask one concise, high-value interview question for the most important unanswered dimension. Do not ask the user to repeat information already supplied. The user may delegate decisions; record delegated decisions and assumptions. Recommend technical depth rather than forcing the user to choose a technology.
 
 ## Gate 1 — Inspect evidence
 
