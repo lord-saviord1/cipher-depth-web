@@ -48,3 +48,29 @@ At each checkpoint:
 ## Avoid review fatigue
 
 Use checkpoints at meaningful decision boundaries, not every small code change. The agent should keep routine implementation moving and show the user the next useful evidence without requiring approval for every minor detail.
+
+## Concept checkpoint quality gate
+
+A direction board is not automatically a useful visual checkpoint. For substantial creative projects, the checkpoint must let the user compare actual compositions and understand how the proposed experience behaves.
+
+Before implementation, show:
+- at least three materially different creative territories when the project warrants concept exploration;
+- a composed homepage view for each territory, not just abstract mood imagery;
+- one representative interior/product/detail composition for the recommended direction;
+- a mobile composition that demonstrates intentional recomposition;
+- concise annotations for focal hierarchy, navigation, product/content placement and primary action;
+- a technical feasibility note distinguishing intended live interaction from static concept art.
+
+A concept board should be specific enough to evaluate layout, scale, typography, imagery/material, depth, atmosphere and brand character. Avoid generic moodboards made only of colours, font samples and unrelated inspiration images.
+
+### Render and inspection evidence
+
+Use precise evidence labels:
+- **Generated concept:** an AI-generated illustration or composition, not a rendered website.
+- **Static wireframe/mock-up:** a composed design representation with no functioning interaction.
+- **Rendered prototype:** a running implementation captured from the actual browser/runtime.
+- **Live preview:** a running, accessible build with the stated routes and interactions.
+
+For any generated artifact, state whether it was opened and visually inspected. If the host can render it, inspect the rendered result before presenting it as a reviewed checkpoint. If it cannot, say so and do not claim visual quality was verified. For a running implementation, capture the actual viewport and inspect hierarchy, typography, crop, spacing, overflow, legibility and visible defects before asking the user to approve it.
+
+Do not substitute an uninspected generated sketch for the visual checkpoint required by the project. Do not call a direction approved when the user has not approved it.
