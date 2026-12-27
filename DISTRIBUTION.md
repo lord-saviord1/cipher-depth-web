@@ -12,20 +12,49 @@ The extracted folder must have `SKILL.md` at its root so a supported host can id
 
 ## Include
 
-- `SKILL.md`
 - `README.md`
-- `core/`
-- `templates/`
-- `playbooks/`
-- `visual-playbooks/`
-- `design/`
-- `capabilities/`
-- `architecture/`
+- `SKILL.md`
+- `architecture/architecture-and-stack-selection.md`
+- `architecture/performance-budgets.md`
+- `architecture/responsive-accessibility-quality.md`
+- `architecture/website-information-architecture-and-navigation.md`
+- `capabilities/3d-asset-pipeline.md`
+- `capabilities/3d-examples-and-recipes.md`
+- `capabilities/3d-graphics-engineering.md`
+- `capabilities/README.md`
+- `capabilities/canvas-2d-graphics.md`
+- `capabilities/canvas-2d-starter.md`
+- `capabilities/code-generated-audiovisual-production.md`
+- `capabilities/css-depth-starter.md`
+- `capabilities/css-layout-and-spatial-composition.md`
+- `capabilities/environment-and-tool-detection.md`
+- `capabilities/frontend-performance-and-validation.md`
+- `capabilities/interaction-engineering.md`
+- `capabilities/motion-pattern-cookbook.md`
+- `capabilities/motion-systems.md`
+- `capabilities/threejs-and-react-three-fiber.md`
+- `capabilities/visual-reference-inspection.md`
+- `capabilities/webgl-and-shader-engineering.md`
+- `capabilities/webgl-starter.md`
+- `core/autonomous-build-contract.md`
+- `core/capability-ecosystem-compatibility.md`
+- `core/cross-niche-composition.md`
+- `core/knowledge-ingestion-and-curation.md`
+- `core/operating-principles.md`
+- `core/project-pattern-learning.md`
+- `core/question-first-discovery.md`
+- `core/scene-intelligence.md`
+- `core/skill-orchestration.md`
+- `core/task-scope-and-prioritisation.md`
+- `core/visual-review-checkpoints.md`
+- `core/workflow.md`
+- `design/motion-accessibility-audit.md`
+- `design/motion-and-interaction.md`
+- `design/page-transition-systems.md`
+- `design/reference-selection.md`
+- `design/visual-systems.md`
 - `learning/learning-engine.md`
-- `tests/environment-capability-tests.md`
-- `tests/release-validation.md`
-- `tests/fresh-account-blind-test.md`
-- `references/source-attribution-and-provenance.md`
+- `playbooks/industry-playbooks.md`
 - `references/external/README.md`
 - `references/external/active-theory.md`
 - `references/external/and-walsh.md`
@@ -34,8 +63,22 @@ The extracted folder must have `SKILL.md` at its root so a supported host can id
 - `references/external/opensource-motion-and-ui-research.md`
 - `references/external/wework.md`
 - `references/external/wild-plus.md`
-
-Include the curated technical findings and source links, not a raw dump of every external repository or unrelated skill. The agent must load reference modules selectively using the workflow.
+- `references/source-attribution-and-provenance.md`
+- `templates/art-direction.md`
+- `templates/project-brief.md`
+- `tests/environment-capability-tests.md`
+- `tests/fresh-account-blind-test.md`
+- `tests/release-validation.md`
+- `visual-playbooks/README.md`
+- `visual-playbooks/depth-and-layering.md`
+- `visual-playbooks/editorial-and-experimental.md`
+- `visual-playbooks/education-and-community.md`
+- `visual-playbooks/fintech-and-banking.md`
+- `visual-playbooks/fmcg-and-consumer-brand.md`
+- `visual-playbooks/food-and-beverage.md`
+- `visual-playbooks/hospitality-and-places.md`
+- `visual-playbooks/product-commerce-and-retail.md`
+- `visual-playbooks/saas-and-digital-products.md`
 
 ## Exclude
 
