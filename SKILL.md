@@ -50,7 +50,7 @@ When using an external reference, identify it in the project brief or research n
 - Do not default to dark mode, gradients, 3D, WebGL, starfields, bento, ghost typography, cursor trails or scroll hijacking.
 - Ask about the desired experience, not merely which technology the user wants. Recommend the lightest suitable implementation; explain meaningful trade-offs when needed.
 - Use real product assets when fidelity matters. Inspect geometry, UVs, normals, materials and textures before choosing a rendering strategy.
-- Every animated CSS, Canvas or WebGL scene must have an accessible pause/stop path when persistent nonessential movement is present, respect reduced motion, pause when hidden/offscreen where relevant, and provide a static fallback.
+- Every motion system must preserve a readable static state, respect reduced-motion preferences, and pause or reduce non-essential rendering when hidden/offscreen where relevant. Provide a keyboard/touch-operable pause, stop or hide control when WCAG 2.2.2 applies (automatic moving/blinking/scrolling content lasting more than five seconds alongside other content); separately assess WCAG 2.3.3 for disabling non-essential interaction-triggered motion when that Level AAA criterion is in scope. A reduced-motion preference does not replace a required pause control.
 - Prefer HTML/CSS/SVG for ordinary interface work. Use Canvas/WebGL/Three.js only when the brief justifies the added cost.
 - Do not invent testimonials, metrics, product claims, prices, policies, certifications or integrations.
 - Never claim a reference was visually inspected unless a screenshot or rendered browser output was actually viewed.
