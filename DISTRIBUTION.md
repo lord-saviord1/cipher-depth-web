@@ -67,6 +67,7 @@ The extracted folder must have `SKILL.md` at its root so a supported host can id
 - `references/source-attribution-and-provenance.md`
 - `templates/art-direction.md`
 - `templates/project-brief.md`
+- `tests/creative-direction-stress-test.md`
 - `tests/environment-capability-tests.md`
 - `tests/fresh-account-blind-test.md`
 - `tests/release-validation.md`
