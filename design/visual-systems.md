@@ -7,7 +7,7 @@ Define palette roles (base, surface, text, muted, accent, state), type roles, sp
 Depth can come from scale, overlap, occlusion, perspective, lighting, texture, atmospheric contrast, parallax and foreground framing. Establish foreground/middle/background deliberately. Use shadows only when they clarify elevation. Keep text and controls on stable, legible planes.
 
 ## Expressive devices
-Possible devices include variable type, editorial serif italics, outlined/inverse text, oversized numerals, cutout product clusters, split-orbit compositions, ambient gradients, ASCII motifs, illustration, masks, pinned storytelling, image trails and magnetic interactions. Select sparingly and in context.
+Possible devices include variable type, editorial serif italics, outlined/inverse text, oversized numerals, cutout product clusters, split-orbit compositions, ambient gradients, ASCII motifs, illustration, masks, pinned storytelling, image trails and magnetic interactions. Select deliberately and in context. Use only mechanisms that strengthen the governing idea, but do not impose an arbitrary count limit when a coordinated system needs several distinct techniques.
 
 ## Typography
 Use a small intentional family set. Establish display, heading, body, UI and data roles. Test real copy, long labels, numbers, localisation and narrow screens. Avoid tiny body copy and low-contrast thin weights.
