@@ -16,12 +16,25 @@ A skill may explain how to use a browser, but only an available browser tool pro
 ## Select by task need
 
 Classify each candidate specialist capability:
-
 - **Required:** without it, a core requirement cannot be delivered safely or correctly.
 - **Useful optional:** it improves quality materially but a simpler route exists.
 - **Unnecessary:** it does not support a stated goal or adds avoidable cost/complexity.
 
 Use the smallest useful set. Do not invoke a specialist skill just because its name appears in a catalogue.
+
+## Mandatory discovery and inspection
+
+At project start, use the current host's actual mechanism to discover the available specialist-skill catalogue and relevant tools. Do not rely on memory, another account's inventory or a generic assumed list.
+
+For every candidate specialist skill that may materially contribute:
+1. Confirm that it is actually installed or accessible in this account.
+2. Open its real instruction file using the host's supported mechanism.
+3. Read the relevant instructions before claiming it was used.
+4. Extract its scope, prerequisites, workflow, tool requirements, constraints and expected outputs.
+5. Mark it as discovered, opened, read, applied or unavailable. These are separate states.
+6. Invoke/apply it only when its contribution fits the approved brief and available environment.
+
+A skill listed in a catalogue is only discovered, not read. A skill read but not consulted during execution is not applied. Mentioning a skill is not evidence of use. If the host has no discoverable catalogue or access to skill files, state this plainly and proceed with native capabilities without pretending to orchestrate specialists.
 
 ## Orchestration procedure
 
@@ -33,6 +46,19 @@ Use the smallest useful set. Do not invoke a specialist skill just because its n
 6. Avoid duplicate or competing recommendations.
 7. Record important dependencies, why they are needed, and the fallback.
 8. Reassess if the project scope changes.
+
+## Project capability matrix
+
+For a substantial build, maintain a compact matrix:
+- project need;
+- relevant Cipher Depth Web files/recipes;
+- specialist skill (if any);
+- actual tool/runtime needed;
+- status and evidence;
+- implementation owner/role;
+- fallback and validation.
+
+This is a working decision record, not a demand to use every available capability. Do not pad the matrix with irrelevant skills.
 
 ## Dependency discipline
 
@@ -46,7 +72,6 @@ Use the smallest useful set. Do not invoke a specialist skill just because its n
 ## Specialist output integration
 
 A specialist recommendation must fit the approved brief and art direction. If it conflicts with them, explain the conflict and choose a coherent alternative. Do not let an auxiliary skill silently redefine the brand, scope or architecture.
-
 
 ## Account portability and skill catalogues
 
