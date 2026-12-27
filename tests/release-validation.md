@@ -228,3 +228,4 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 156. Does the depth playbook distinguish a coherent spatial logic from an arbitrary limit on the number of techniques?
 157. Does the visual-systems guide permit a coordinated multi-technique system when each mechanism strengthens the governing idea?
 158. Does the creative-direction engine use the same broad exploration triggers as the canonical workflow?
+159. Can the agent complete the KÓRÒ FMCG creative-direction benchmark with materially different territories, specific page compositions, grounded facts, responsive systems and technical fallbacks?
