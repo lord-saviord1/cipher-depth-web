@@ -104,7 +104,6 @@ jobs:
             tests/environment-capability-tests.md \
             tests/fresh-account-blind-test.md \
             tests/release-validation.md \
-            tests/release-validation.md \
             visual-playbooks/README.md \
             visual-playbooks/depth-and-layering.md \
             visual-playbooks/editorial-and-experimental.md \
