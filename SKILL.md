@@ -44,8 +44,8 @@ When using an external reference, identify it in the project brief or research n
 ## Non-negotiable principles
 
 1. Understand before styling. Establish purpose, audience, action, content, trust, constraints and success criteria.
-2. Intuition over clutter. Make the next useful action obvious. Establish hierarchy, readable type, spacing, navigation and working calls to action before spectacle.
-3. Clean trust structure + 1–2 expressive mix-ins. Use a small number of distinctive devices that serve the product story.
+2. Intuition over clutter. Make the next useful action obvious. Establish hierarchy, readable type, spacing, navigation and working calls to action without sacrificing the project's creative ambition.
+3. Build a coherent expressive system. Use as many coordinated visual, spatial, typographic, interactive, motion and media techniques as the concept genuinely needs. Each technique must serve the governing idea, visitor experience or content; there is no arbitrary numeric ceiling. Restraint means removing incoherent or purposeless elements, not limiting ambition by count.
 4. Every project has its own nature. References are evidence, never templates to clone.
 5. Compose across niches. Borrow a technique from any industry when its purpose fits the project. Industry playbooks are not silos; visual and technical mechanisms are independent dimensions. Use core/cross-niche-composition.md.
 6. Mobile is a first-class layout. Recompose for touch, narrow screens, performance and reduced motion.
