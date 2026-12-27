@@ -31,8 +31,10 @@ Where the design needs a motion-intensity control, make it discoverable, keyboar
 ## 3. Review user control and timing
 
 - Identify motion that starts automatically, repeats, or continues alongside other content.
-- Where the applicable requirement calls for it, provide a visible pause, stop or hide mechanism that works with keyboard and touch.
-- Do not treat a scroll-driven animation as automatically equivalent to a time-driven autoplay loop; inspect how the motion is initiated and controlled.
+- For WCAG 2.2.2, check whether moving, blinking or scrolling content starts automatically, lasts more than five seconds and appears alongside other content; when all conditions apply and no exception does, provide a pause, stop or hide mechanism. The control must work with keyboard and touch.
+- A reduced-motion preference does not replace a pause control when WCAG 2.2.2 applies: visitors who have not enabled that operating-system preference still need a way to stop qualifying motion.
+- WCAG 2.3.3 is a separate Level AAA criterion for disabling non-essential motion animation triggered by interaction. Evaluate it against the chosen conformance target; do not confuse it with the Level A pause/stop/hide requirement.
+- Do not treat a scroll-driven animation as automatically equivalent to a time-driven autoplay loop; inspect whether it starts automatically, how long it runs, whether it is presented alongside other content, and how the user controls it.
 - Avoid indefinite decorative loops when a static state communicates the same information.
 - Do not make users chase a moving control or wait for an animation to finish before they can navigate.
 
@@ -123,4 +125,4 @@ This review was informed by the public [css-scroll-driven/scroll-a11y-audit](htt
 
 The repository declares MIT licensing. This skill records the observed design of the checks and their limitations; it does not bundle or copy the project's source code. The source project's own README explicitly notes that JavaScript-driven motion, inaccessible external stylesheets and later runtime states can escape its audit. Keep that limitation visible whenever this research informs a decision.
 
-Related primary guidance: [WCAG 2.2.2 Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide), [WCAG 2.3.3 Animation from Interactions](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions), [WCAG 2.3.1 Three Flashes or Below Threshold](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold), and [MDN View Transition API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API).
+Related primary guidance: [WCAG 2.2.2 Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide), [WCAG 2.3.3 Animation from Interactions](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions), [WCAG 2.3.1 Three Flashes or Below Threshold](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold), [Google Chrome Modern Web Guidance — Motion](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/motion), and [MDN View Transition API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API).
