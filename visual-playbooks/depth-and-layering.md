@@ -10,7 +10,7 @@ This is a composition system, not a preset aesthetic. Use it when a page needs s
 - **Narrative depth:** sections reveal information in stages; the page feels like a sequence rather than a stack of generic blocks.
 - **Interactive depth:** pointer, scroll or user input changes a scene meaningfully.
 
-Choose one dominant depth language and at most one supporting language.
+Choose a dominant spatial/depth logic so the scene has a readable governing structure. A supporting depth language may help, but this is not a cap on the number of techniques: multiple materials, layers, lighting behaviours, masks, typography, motion systems and interaction mechanisms can coexist when they reinforce that same spatial logic. Avoid competing spatial metaphors, not purposeful technical richness.
 
 ## 2. Compose the scene
 Define:
@@ -42,7 +42,7 @@ Use overlap only when the spatial relationship is understandable. Avoid placing 
 - Make the mobile composition intentional: reposition, simplify or remove layers rather than shrinking a desktop scene.
 
 ## 5. Build sequence
-Start with semantic content and a flat layout. Add surfaces and overlap. Establish scale and contrast. Add lighting/texture. Only then consider motion or 3D. At every step compare whether the addition improves comprehension, identity or navigation.
+Build in controlled passes so the scene remains understandable: establish semantic content and the main composition, then develop the required surfaces, overlap, scale, contrast, lighting, texture, motion and spatial behaviour in the order that best serves the concept. This is a validation sequence, not a requirement to stop after a minimal flat layout. At every pass test whether each addition strengthens comprehension, identity, atmosphere or navigation.
 
 ## 6. Review questions
 Can a visitor identify the main subject in two seconds? Is the depth relationship legible? Does the scene reinforce the product? Does it work without animation? Is mobile still composed? Can the same result be achieved more cheaply with CSS?
