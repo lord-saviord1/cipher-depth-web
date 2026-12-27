@@ -1,9 +1,9 @@
 # Art Direction
 
-> Complete after the project brief and before writing website code.
+> Complete after the project brief and before writing website code. Use core/creative-direction-engine.md to generate and compare territories before selecting one.
 
 ## Visual thesis
-One sentence describing the visual idea and why it belongs to this project.
+One sentence describing the governing visual idea and why it belongs to this project.
 
 ## Experience character
 - Experience category:
@@ -36,6 +36,8 @@ One sentence describing the visual idea and why it belongs to this project.
 - Grid and spacing:
 - Image/photography/illustration direction:
 - Surface, texture, lighting and material language:
+- Visual primitives and recurring motifs:
+- Composition, scale and negative-space rules:
 
 ## Spatial composition
 - Scene metaphor:
@@ -43,12 +45,20 @@ One sentence describing the visual idea and why it belongs to this project.
 - Middle ground:
 - Background:
 - Layering/occlusion/perspective approach:
+- Camera/framing logic, if applicable:
 - If no spatial treatment is needed, explain why:
 
-## Expressive mix-ins
-1. Device + purpose + implementation:
-2. Device + purpose + implementation:
-Do not add more effects merely because the library contains them.
+## Expressive system
+List every coordinated device that materially contributes to the concept. There is no fixed count. For each, state its role, implementation candidate, dependencies, fallback and how it connects to the governing visual grammar.
+
+| Device or technique | Experience purpose | Visual-system role | Implementation candidate | Dependencies/assets | Cost and fallback |
+|---|---|---|---|---|---|
+| | | | | | |
+
+- Which devices are structural rather than decorative?
+- How do the devices reinforce one another?
+- What has deliberately been omitted, and why?
+- What would make the system feel incoherent or excessive?
 
 ## Cross-niche composition
 Borrow techniques by purpose, not by the industry they came from. Leave empty when cross-niche borrowing adds no value.
@@ -79,7 +89,8 @@ For each reference: observed evidence; borrowable principle; adaptation; what no
 - Desktop composition:
 - Tablet changes:
 - Mobile recomposition:
-- Effects removed or simplified on small/low-power devices:
+- How the governing concept changes form on small screens:
+- Effects removed or simplified on small/low-power devices, and why:
 
 ## 3D and technical treatment
 - Chosen depth level:
@@ -90,7 +101,7 @@ For each reference: observed evidence; borrowable principle; adaptation; what no
 - Static/non-WebGL fallback:
 
 ## Exclusions and quality checks
-- Deliberately excluded effects:
+- Deliberately excluded effects and the reason for each:
 - Legibility and contrast:
 - Content accuracy:
 - Acceptance checks:
