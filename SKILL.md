@@ -67,7 +67,7 @@ Read core/workflow.md first; it is the single source of truth. Then use:
 - core/capability-ecosystem-compatibility.md to adapt across different AI accounts, installed-skill catalogues, tools and permissions without assuming one fixed environment.
 - core/task-scope-and-prioritisation.md to keep work proportional and on brief.
 - architecture/website-information-architecture-and-navigation.md to choose single-page, multi-page, hybrid, editorial, catalogue, app-shell and other structures.
-- design/page-transition-systems.md and capabilities/motion-pattern-cookbook.md for route, section, component, intro and preloader motion.
+- design/page-transition-systems.md and capabilities/motion-pattern-cookbook.md for route, section, component, intro and preloader motion; use design/motion-accessibility-audit.md to review motion accessibility and runtime fallbacks.
 - capabilities/code-generated-audiovisual-production.md when the brief needs original motion/video/audio or supplied media is missing; choose live procedural rendering versus a rendered asset and verify available tools before promising output.
 - core/question-first-discovery.md for interview prompts and core/scene-intelligence.md for experience classification and spatial decisions.
 
