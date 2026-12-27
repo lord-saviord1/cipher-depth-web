@@ -225,3 +225,6 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 153. Does task prioritisation treat creative quality as core when distinctiveness or visual experience is part of the brief, while still balancing accessibility, performance, reliability and scope?
 154. Does SKILL.md explicitly route agents to the creative-direction engine rather than relying on an indirect reference from another module?
 155. Does the workflow trigger divergent concept generation whenever visual distinctiveness is central or the user explicitly asks for ambitious exploration, not only for brand/campaign sites?
+156. Does the depth playbook distinguish a coherent spatial logic from an arbitrary limit on the number of techniques?
+157. Does the visual-systems guide permit a coordinated multi-technique system when each mechanism strengthens the governing idea?
+158. Does the creative-direction engine use the same broad exploration triggers as the canonical workflow?
