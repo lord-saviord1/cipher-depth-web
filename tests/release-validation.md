@@ -174,3 +174,17 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 117. Hidden/offscreen motion is suspended or reduced; texture size, DPR, particle count and overdraw are budgeted.
 118. Reduced-motion mode preserves content and navigation rather than leaving animation-dependent content hidden.
 119. The team distinguishes standards-track drafts, normative standards, sufficient techniques and research findings accurately.
+
+## Motion accessibility review tests
+
+120. Does the review cover CSS, JavaScript, animation libraries, View Transitions and GPU/media motion rather than checking only CSS media queries?
+121. Does essential content remain readable when animations fail, are unsupported, or are disabled?
+122. Does reduced-motion behaviour remove or meaningfully replace non-essential movement instead of merely shortening durations?
+123. Are WCAG 2.2.2 and 2.3.3 assessed as distinct criteria with their actual scopes and conformance levels?
+124. Are automated movement/flashing thresholds described as heuristics rather than WCAG conformance proof?
+125. Are focus order, focus visibility, overlay hit-testing and route-change focus reviewed during transitions?
+126. Are browser history, direct routes, rapid navigation, cancellation and loading failures checked?
+127. Are touch and keyboard alternatives provided for pointer/hover interactions, without hijacking ordinary scrolling?
+128. Are Canvas/GPU scenes bounded, paused when hidden/offscreen where appropriate, and given useful fallbacks?
+129. Are automated audit limitations and manual verification conditions recorded, with no reliance on a numeric score alone?
+130. Does the evidence record identify which routes, viewports, preferences, devices and interaction states were actually tested?
