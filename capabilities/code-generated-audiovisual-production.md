@@ -8,7 +8,7 @@ This capability is optional. It must be selected because it solves a real commun
 
 ## Creative grammar
 
-Build an original visual system from a small number of coordinated ingredients:
+Build an original visual system from the coordinated ingredients the concept needs. The system may be restrained or richly layered; coherence, purpose and production quality matter more than ingredient count:
 
 - **Timing:** one timeline, shared durations, beat divisions, pauses, chapter boundaries and transition windows.
 - **Motion:** reusable easing, interpolation, spring response, stagger rules and motion intensity.
@@ -86,7 +86,7 @@ Possible original techniques include:
 - layered cut-paper or collage compositions;
 - audio-reactive motion, when sound is intentionally part of the experience.
 
-Use a small, coherent selection. Randomness must be bounded and seeded so renders are repeatable.
+Select and coordinate the techniques the sequence needs; avoid unrelated effects and redundant mechanisms. Randomness must be bounded and seeded so renders are repeatable.
 
 ## Audio rules
 
