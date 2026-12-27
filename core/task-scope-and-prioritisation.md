@@ -2,13 +2,13 @@
 
 ## Purpose
 
-Keep work focused on the user's actual outcome. Avoid letting unrelated audits, speculative security work, excessive animation or extra features hijack a website task.
+Keep work focused on the user's actual outcome. Avoid letting unrelated audits, speculative security work, excessive animation or extra features hijack a website task. Do not misclassify the requested creative experience as optional decoration: when distinctiveness, atmosphere, storytelling or visual impact is part of the brief, creative quality is core product work.
 
 ## Scope classification
 
 For every proposed task, classify it as:
 
-- **Core:** explicitly requested or essential to an acceptance criterion.
+- **Core:** explicitly requested or essential to an acceptance criterion. This includes the creative direction and visual quality when they are central to the user's goal.
 - **Supporting:** materially improves usability, accessibility, reliability, performance or maintainability of the requested work.
 - **Optional enhancement:** useful but not necessary for the current outcome.
 - **Out of scope:** unrelated, speculative or disproportionate.
@@ -17,16 +17,16 @@ Build Core work first, include high-value Supporting work, and ask before expand
 
 ## Prioritisation
 
-Rank work by:
-1. User impact and task completion.
-2. Correctness and functional reliability.
-3. Trust, privacy, safety and legal obligations relevant to this product.
+Prioritise in context rather than treating this list as a rigid universal ranking:
+1. User impact, task completion and the defining promise of the experience.
+2. Correctness, functional reliability and trust.
+3. Safety, privacy and legal obligations relevant to this product.
 4. Accessibility and responsive usability.
-5. Performance and maintainability.
-6. Visual refinement and expressive detail.
-7. Optional novelty.
+5. Creative direction, visual coherence and the quality of the intended experience.
+6. Performance and maintainability, balanced against the experience the brief actually requires.
+7. Optional novelty unrelated to the core promise.
 
-A visual issue that blocks the primary action may outrank a minor technical optimisation. A security issue involving authentication or sensitive data may outrank decorative work.
+These concerns interact. Accessibility, performance and reliability are design constraints from the beginning, not late-stage excuses to flatten the concept. A visual defect that destroys the intended experience can be a core failure; a decorative flourish that adds no user value remains optional. A security issue involving authentication or sensitive data may outrank a visual refinement.
 
 ## Proportional security
 
