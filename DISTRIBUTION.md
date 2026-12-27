@@ -38,6 +38,7 @@ The extracted folder must have `SKILL.md` at its root so a supported host can id
 - `capabilities/webgl-starter.md`
 - `core/autonomous-build-contract.md`
 - `core/capability-ecosystem-compatibility.md`
+- `core/creative-direction-engine.md`
 - `core/cross-niche-composition.md`
 - `core/knowledge-ingestion-and-curation.md`
 - `core/operating-principles.md`
