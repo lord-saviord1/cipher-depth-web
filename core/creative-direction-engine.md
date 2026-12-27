@@ -21,7 +21,7 @@ Look for productive tensions: cold product / warm social ritual; precision / spo
 
 ## 2. Generate territories, not palette variations
 
-Before committing, create at least three materially different creative territories for a substantial brand or campaign site. Each must differ in at least three of these dimensions:
+Before committing, create at least three materially different creative territories for a substantial brand or campaign site, any project where visual distinctiveness is central to the brief, or whenever the user explicitly requests ambitious creative exploration. Each must differ in at least three of these dimensions:
 - central metaphor or narrative;
 - composition and spatial model;
 - visual grammar (type, image, material, illustration, light);
