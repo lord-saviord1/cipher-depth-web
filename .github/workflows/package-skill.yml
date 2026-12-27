@@ -70,7 +70,8 @@ jobs:
             capabilities/webgl-starter.md \
             core/autonomous-build-contract.md \
             core/capability-ecosystem-compatibility.md \
-            core/cross-niche-composition.md \
+            core/creative-direction-engine.md \\\n            core/creative-direction-engine.md
+          core/cross-niche-composition.md \\
             core/knowledge-ingestion-and-curation.md \
             core/operating-principles.md \
             core/project-pattern-learning.md \
