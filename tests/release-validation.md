@@ -206,3 +206,14 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 140. Does it open and read relevant specialist instructions before claiming a skill was used, and distinguish discovered, read and applied states?
 141. Does it identify actual tools and permissions separately from skills, libraries and frameworks, including availability and testing status?
 142. Does it stop before implementation when mandatory orientation evidence or required project artefacts are missing, while reporting genuine host limitations honestly?
+
+## Creative direction and ambition tests
+
+143. Does the agent generate materially different creative territories rather than palette/font variations?
+144. Does each territory describe an actual visitor experience, hero composition, page-family behaviour and interaction—not just mood adjectives?
+145. Does the agent explore ambitious concepts before applying feasibility scores, instead of filtering creativity prematurely?
+146. Does it distinguish creative ambition from effect-count and allow coherent multi-technique systems without encouraging clutter?
+147. Does it define shared brand invariants and meaningful differences between product variants beyond colour swaps?
+148. Does technical selection follow a described visual behaviour and explain why the chosen renderer/library is appropriate over simpler alternatives?
+149. Does the visual checkpoint distinguish concept art, wireframes, rendered browser screenshots and live prototypes, and accurately report whether each was visually inspected?
+150. Does the selected direction include mobile recomposition, page-family composition, fallback states and clear visitor orientation?
