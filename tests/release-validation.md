@@ -188,3 +188,9 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 128. Are Canvas/GPU scenes bounded, paused when hidden/offscreen where appropriate, and given useful fallbacks?
 129. Are automated audit limitations and manual verification conditions recorded, with no reliance on a numeric score alone?
 130. Does the evidence record identify which routes, viewports, preferences, devices and interaction states were actually tested?
+
+## Motion accessibility scope and control tests
+
+131. Does the agent distinguish WCAG 2.2.2 Level A from WCAG 2.3.3 Level AAA and describe their separate scopes accurately?
+132. Does the agent check all WCAG 2.2.2 conditions (automatic start, more than five seconds, alongside other content) before deciding whether a pause/stop/hide control is required?
+133. Does the agent avoid treating `prefers-reduced-motion` as a replacement for a pause/stop/hide control when WCAG 2.2.2 applies?
