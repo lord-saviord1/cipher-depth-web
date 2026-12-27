@@ -29,6 +29,14 @@ Follow core/workflow.md as the one authoritative workflow. Interview the user on
 
 Do not start implementation while either artefact is incomplete. Ask only the next most useful missing question, not a long questionnaire. Obtain alignment before consequential, expensive, destructive or brand-defining decisions.
 
+## Mandatory skill orientation and readiness
+
+Before substantive project discovery, research or implementation, complete the Skill Orientation Gate in core/workflow.md and the procedure in core/skill-orchestration.md. This is not optional and cannot be skipped merely because the user says "build it".
+
+Read this skill's complete SKILL.md and the complete canonical workflow. Map the installed skill package's files and categories, then select and deeply read relevant materials based on the actual brief. Discover available specialist skills and tools using the host's real mechanisms; read relevant specialist instructions before claiming or relying on them. Maintain a concise inspection manifest that distinguishes read in full, read partially, discovered by filename only, inaccessible and not relevant. Do not claim access history that the host does not expose. Do not read every reference in full without reason; map the whole package and study the relevant subset deeply.
+
+The readiness gate must confirm that the environment, knowledge base, applicable specialist skills, project evidence and next workflow stage are understood. If any essential capability or source is unavailable, record the limitation and choose a justified fallback. Do not claim the gate passed when its evidence is missing.
+
 ## Reference attribution and provenance
 
 When using an external reference, identify it in the project brief or research notes with its source URL, repository/project name, exact file path or page where known, and the specific technique observed. Distinguish idea/reference attribution from code reuse. Record licence status and any separately verified permission. Never imply a private agreement, code reuse or asset permission that has not been established. Do not publish private comments or conversations as research evidence. For user-described visual references whose original source is unknown, label the source as unverified rather than inventing a citation.
@@ -61,9 +69,9 @@ When using an external reference, identify it in the project brief or research n
 
 Read core/workflow.md first; it is the single source of truth. Then use:
 - core/autonomous-build-contract.md for interview behaviour, autonomy boundaries and end-to-end execution.
+- core/skill-orchestration.md for mandatory skill orientation, specialist discovery, capability selection and coordination.
 - core/cross-niche-composition.md to combine techniques across industries and disciplines.
 - core/project-pattern-learning.md to inspect user-owned prior work and extract adaptable mechanisms without cloning it.
-- core/skill-orchestration.md to select specialist skills and tools without unnecessary dependency stacking.
 - core/capability-ecosystem-compatibility.md to adapt across different AI accounts, installed-skill catalogues, tools and permissions without assuming one fixed environment.
 - core/task-scope-and-prioritisation.md to keep work proportional and on brief.
 - architecture/website-information-architecture-and-navigation.md to choose single-page, multi-page, hybrid, editorial, catalogue, app-shell and other structures.
