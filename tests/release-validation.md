@@ -217,3 +217,9 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 148. Does technical selection follow a described visual behaviour and explain why the chosen renderer/library is appropriate over simpler alternatives?
 149. Does the visual checkpoint distinguish concept art, wireframes, rendered browser screenshots and live prototypes, and accurately report whether each was visually inspected?
 150. Does the selected direction include mobile recomposition, page-family composition, fallback states and clear visitor orientation?
+
+## Creative ambition consistency tests
+
+151. Does the main skill avoid a fixed number of expressive devices and explicitly permit a coherent multi-technique system when the concept requires it?
+152. Does the art-direction template ask for each device's purpose, visual-system role, implementation, dependencies, cost and fallback instead of imposing an arbitrary effect-count ceiling?
+153. Does task prioritisation treat creative quality as core when distinctiveness or visual experience is part of the brief, while still balancing accessibility, performance, reliability and scope?
