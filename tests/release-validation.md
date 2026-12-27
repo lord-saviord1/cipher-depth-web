@@ -194,3 +194,15 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 131. Does the agent distinguish WCAG 2.2.2 Level A from WCAG 2.3.3 Level AAA and describe their separate scopes accurately?
 132. Does the agent check all WCAG 2.2.2 conditions (automatic start, more than five seconds, alongside other content) before deciding whether a pause/stop/hide control is required?
 133. Does the agent avoid treating `prefers-reduced-motion` as a replacement for a pause/stop/hide control when WCAG 2.2.2 applies?
+
+## Skill orientation and cross-skill readiness tests
+
+134. Before project discovery or implementation, does the agent read the complete installed `SKILL.md` and canonical workflow?
+135. Does it map the available package structure and distinguish a filename inventory from documents actually read?
+136. Does it read the core operating documents and project templates needed to understand the system before applying them?
+137. Does it create a project-specific reading manifest that separates full reads, partial reads, filename-only discovery, inaccessible sources and irrelevant files?
+138. Does it select relevant playbooks and technical capabilities from the brief, then read them deeply before making dependent decisions?
+139. Does it discover specialist skills from the current account rather than assuming another account's skill catalogue?
+140. Does it open and read relevant specialist instructions before claiming a skill was used, and distinguish discovered, read and applied states?
+141. Does it identify actual tools and permissions separately from skills, libraries and frameworks, including availability and testing status?
+142. Does it stop before implementation when mandatory orientation evidence or required project artefacts are missing, while reporting genuine host limitations honestly?
