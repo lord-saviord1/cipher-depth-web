@@ -19,7 +19,7 @@ Start with SKILL.md and follow the single canonical process in core/workflow.md.
 - templates/ — required project brief and art-direction artefacts.
 - playbooks/ and visual-playbooks/ — industry-specific user journeys, content, trust and visual decisions.
 - design/ — visual systems, composition, typography, motion and interaction.
-- capabilities/ — environment detection, browser inspection, practical CSS, Canvas, WebGL, 3D, responsive and interaction engineering, plus procedural visual and audiovisual production systems.
+- capabilities/ — environment detection, browser inspection, practical CSS, Canvas, WebGL, 3D, responsive and interaction engineering, plus procedural visual, audio and audiovisual production systems.
 - architecture/ — stack selection, accessibility, measurable performance and quality.
 - references/external/ — evidence-backed external reference analyses.
 - references/source-attribution-and-provenance.md — required traceability standard for sources, file paths, licences and code reuse.
@@ -47,9 +47,9 @@ Cipher Depth Web learns from raw source code, live websites, technical documenta
 
 ## Creative motion and media production
 
-Cipher Depth Web treats interaction and motion as a cross-niche capability, not a fixed aesthetic. It can select route transitions, loaders, click/hover responses, scroll choreography, procedural visuals and code-generated audiovisual assets when they serve the brief. See [the motion and UI research](references/external/opensource-motion-and-ui-research.md), [code-generated audiovisual production](capabilities/code-generated-audiovisual-production.md) and [procedural visual systems](capabilities/procedural-visual-systems.md). The skill must check actual tool availability and preserve accessible, responsive fallbacks.
+Cipher Depth Web treats interaction and motion as a cross-niche capability, not a fixed aesthetic. It can select route transitions, loaders, click/hover responses, scroll choreography, procedural visuals and code-generated audiovisual assets when they serve the brief. See [the motion and UI research](references/external/opensource-motion-and-ui-research.md), [code-generated audiovisual production](capabilities/code-generated-audiovisual-production.md), [procedural visual systems](capabilities/procedural-visual-systems.md) and [procedural audio systems](capabilities/procedural-audio-systems.md). The skill must check actual tool availability and preserve accessible, responsive fallbacks.
 
-A new source study of public procedural visual projects records exact files and observed mechanisms in [Divyashrma18 visual systems](references/external/divyashrma18-visual-systems.md). It is a research reference, not a code or asset reuse grant.
+Source studies record exact files and observed mechanisms for [Divyashrma18 visual systems](references/external/divyashrma18-visual-systems.md) and [procedural audio systems](references/external/procedural-audio-systems.md). They are research references, not code, music or asset reuse grants.
 
 
 ## Portable skill and tool ecosystem
