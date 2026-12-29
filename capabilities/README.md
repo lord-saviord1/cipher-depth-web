@@ -24,6 +24,7 @@ Load only capabilities required by the brief and available runtime. Check depend
 ## Procedural media production
 - code-generated-audiovisual-production.md — choose between live procedural scenes and rendered code-generated video/audio; design original motion chapters, sound, media contracts and accessible fallbacks when supplied assets are limited.
 - procedural-visual-systems.md — select and engineer procedural environment shaders, parametric point geometry, deformable/translucent materials, image-derived Canvas art, frame-sequence storytelling, state-driven product transitions and camera/image processing.
+- procedural-audio-systems.md — build modular Web Audio graphs, layered synthesis, seeded compositions, OfflineAudioContext exports, audio-reactive features and synchronized audiovisual timelines.
 - procedural-visual-systems.md — select and engineer procedural environment shaders, parametric point geometry, deformable/translucent materials, image-derived Canvas art, frame-sequence storytelling, state-driven product transitions and camera/image processing.
 
 ## Product engineering and quality
