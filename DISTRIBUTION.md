@@ -25,6 +25,8 @@ The extracted folder must have `SKILL.md` at its root so a supported host can id
 - `capabilities/canvas-2d-graphics.md`
 - `capabilities/canvas-2d-starter.md`
 - `capabilities/code-generated-audiovisual-production.md`
+- `capabilities/procedural-audio-systems.md`
+- `capabilities/procedural-visual-systems.md`
 - `capabilities/css-depth-starter.md`
 - `capabilities/css-layout-and-spatial-composition.md`
 - `capabilities/environment-and-tool-detection.md`
@@ -62,6 +64,8 @@ The extracted folder must have `SKILL.md` at its root so a supported host can id
 - `references/external/backdoor-ai.md`
 - `references/external/mschf.md`
 - `references/external/opensource-motion-and-ui-research.md`
+- `references/external/procedural-audio-systems.md`
+- `references/external/divyashrma18-visual-systems.md`
 - `references/external/wework.md`
 - `references/external/wild-plus.md`
 - `references/source-attribution-and-provenance.md`
@@ -71,6 +75,7 @@ The extracted folder must have `SKILL.md` at its root so a supported host can id
 - `tests/environment-capability-tests.md`
 - `tests/fresh-account-blind-test.md`
 - `tests/release-validation.md`
+- `tests/procedural-media-validation.md`
 - `visual-playbooks/README.md`
 - `visual-playbooks/depth-and-layering.md`
 - `visual-playbooks/editorial-and-experimental.md`
