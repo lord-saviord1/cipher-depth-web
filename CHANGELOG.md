@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — Procedural visual systems research
+- Added a procedural visual systems capability covering view-dependent environment shaders, seeded parametric point geometry, deformable/translucent materials, precomputed contour reveals, progressive frame-sequence storytelling, state-driven product transitions and camera/image processing.
+- Added a source study for public divyashrma18 repositories with exact source paths, observed mechanisms, reusable lessons, cautions and evidence/licence boundaries.
+- Inspected source from aurora-lights, lily, my-sunflower, rainbow-jelly, chaiAnimation, masalaMarket, butterfly, flower-slider, plant-slider, photobooth, coca-cola, coffee, chai-website, light-house, skincare, divaPerfume and pizza-slider.
+- No third-party source code or assets were copied. Repository and asset licence status remains unverified in the source study.
+- Source inspection is not a rendered visual review, runtime test, performance benchmark or complete audit of every file.
+
+
 ## Unreleased — Site architecture, navigation and motion research
 - Added a project-pattern learning process for inspecting user-owned prior websites and extracting adaptable mechanisms from their actual code, route structure, navigation, intros, doodles, depth and interactions.
 - Added information architecture guidance for single-page, multi-page, persistent-shell, editorial, catalogue, service/location, campaign and hybrid websites.
