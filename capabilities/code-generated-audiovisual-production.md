@@ -4,7 +4,7 @@
 
 Create original motion and media when a project needs a distinctive visual story but the client has not supplied enough usable footage, photography, sound or 3D material. The goal is not to imitate one reference. It is to give the agent a practical production vocabulary: procedural scenes, authored motion chapters, code-composed video and optional original sound.
 
-This capability is optional. It must be selected because it solves a real communication or art-direction problem, not because the tools are impressive. For implementation-specific visual architectures, use [procedural visual systems](procedural-visual-systems.md); this document remains the cross-media production strategy and shared-timeline/audio guide.
+This capability is optional. It must be selected because it solves a real communication or art-direction problem, not because the tools are impressive. For implementation-specific visual architectures, use [procedural visual systems](procedural-visual-systems.md); for browser DSP, deterministic composition and offline audio export, use [procedural audio systems](procedural-audio-systems.md). This document remains the cross-media production strategy and shared-timeline guide.
 
 ## Creative grammar
 
