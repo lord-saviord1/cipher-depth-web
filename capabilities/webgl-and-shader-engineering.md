@@ -1,5 +1,7 @@
 # Capability Module: WebGL and Shader Engineering
 
+For higher-level procedural scene patterns—including ray-integrated environments, parametric point geometry and shader-driven material studies—see [procedural visual systems](procedural-visual-systems.md). This module remains the low-level WebGL engineering foundation.
+
 ## When raw WebGL is justified
 Use it for bespoke GPU rendering, custom shader fields, procedural scenes or effects that a higher-level library cannot deliver efficiently. Prefer CSS, SVG, Canvas or Three.js when they satisfy the requirement with lower maintenance cost.
 
