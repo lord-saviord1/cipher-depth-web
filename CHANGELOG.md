@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — Procedural visual and audio systems research
+- Added a procedural visual systems capability for view-dependent environment shaders, seeded parametric point geometry, deformable/translucent materials, precomputed contour reveals, progressive frame-sequence storytelling, state-driven product transitions and camera/image processing.
+- Added a procedural audio systems capability for modular Web Audio graphs, layered synthesis, deterministic composition, OfflineAudioContext export, audio-reactive features and synchronized audiovisual timelines.
+- Added source ledgers for public divyashrma18 visual projects and procedural audio/audiovisual repositories, recording exact paths where inspected, reusable mechanisms, cautions and evidence boundaries.
+- No third-party source code, music or assets were copied. Repository and asset licence status must be verified separately before reuse.
+- Source inspection is not a rendered visual review, listening test, runtime test, performance benchmark or complete audit of every file.
+
+
 ## Unreleased — Site architecture, navigation and motion research
 - Added a project-pattern learning process for inspecting user-owned prior websites and extracting adaptable mechanisms from their actual code, route structure, navigation, intros, doodles, depth and interactions.
 - Added information architecture guidance for single-page, multi-page, persistent-shell, editorial, catalogue, service/location, campaign and hybrid websites.
