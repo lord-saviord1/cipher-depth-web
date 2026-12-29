@@ -238,4 +238,4 @@ Prefer explicit typed data contracts between layers. Avoid mixing DOM selection,
 
 ## Source studies
 
-See [Divyashrma18 visual systems](../references/external/divyashrma18-visual-systems.md) for exact repository paths, source observations, evidence status and licence caveats. The source studies inform the mechanisms in this module; they are not code templates and their visual identities must not be copied.
+See [Divyashrma18 visual systems](../references/external/divyashrma18-visual-systems.md) for exact repository paths, source observations, evidence status and licence caveats. Apply [the procedural media validation matrix](../tests/procedural-media-validation.md) before promoting a new implementation to validated. The source studies inform the mechanisms in this module; they are not code templates and their visual identities must not be copied.
