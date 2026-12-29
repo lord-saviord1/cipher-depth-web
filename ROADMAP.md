@@ -1,6 +1,15 @@
 # Roadmap
 
 ## Current priorities
+1. Validate the new procedural visual systems module with small independent implementations: a shader environment, a parametric point object, a Canvas sequence player and a reduced-motion fallback.
+2. Validate procedural audio recipes: browser gesture/resume, precise scheduling, offline WAV export, deterministic regeneration and audiovisual synchronization.
+3. Add starter examples only after execution and performance checks on desktop and mobile-class hardware.
+4. Complete the material-led transition library: ASCII glyph fields, folding paper, water/refraction and light, plus additional image/material transitions.
+5. Maintain a traceable source ledger with repository URL, exact file path, evidence status, licence status and code-reuse status for every external reference.
+6. Expand the technique library into original, accessible, responsive implementation recipes.
+7. Validate representative recipes in real browser projects before marking them tested.
+8. Run blind tests in fresh AI accounts with different tool and skill availability.
+9. Reconcile the external repository inventory against its full live paginated listing.
 1. Complete the material-led transition library: ASCII glyph fields, folding paper, water/refraction and light, plus additional image/material transitions.
 2. Maintain a traceable source ledger with repository URL, exact file path, evidence status, licence status and code-reuse status for every external reference.
 3. Expand the technique library into original, accessible, responsive implementation recipes.
