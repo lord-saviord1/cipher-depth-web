@@ -1,5 +1,7 @@
 # Capability Module: Canvas 2D Graphics
 
+For advanced Canvas patterns such as precomputed contour reveals, image-sequence playback and capture/export workflows, see [procedural visual systems](procedural-visual-systems.md). This module remains the low-level Canvas lifecycle and performance foundation.
+
 ## Appropriate uses
 Particles, generative textures, ambient networks, custom charts when native SVG is unsuitable, image processing and lightweight visual atmospheres. Prefer HTML/SVG for interface elements and text.
 
