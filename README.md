@@ -24,7 +24,7 @@ Start with SKILL.md and follow the single canonical process in core/workflow.md.
 - references/external/ — evidence-backed external reference analyses.
 - references/source-attribution-and-provenance.md — required traceability standard for sources, file paths, licences and code reuse.
 - learning/ — controlled continuous-learning process.
-- tests/ — process, environment, engineering, fresh-account blind-test and release validation.
+- tests/ — process, environment, engineering, procedural-media validation, fresh-account blind-test and release validation.
 
 ## Structural and motion intelligence
 Cipher Depth Web does not assume every site is a single-page landing page. It can plan multi-page brand sites, persistent application shells, editorial archives, catalogues, service/location networks, campaign microsites and hybrid architectures. Navigation persistence, desktop/mobile menu behaviour, route relationships, page-family composition and transitions are decided separately. See architecture/website-information-architecture-and-navigation.md and design/page-transition-systems.md.
