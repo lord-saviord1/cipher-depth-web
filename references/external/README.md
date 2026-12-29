@@ -12,6 +12,8 @@ A reference is useful only when its mechanism, evidence and limits are recorded.
 | [Open-source motion and UI research](opensource-motion-and-ui-research.md) | Source-inspected transitions, loaders, menus, scroll scenes, shader experiments, FLIP layouts and complete-site patterns | Selected source files inspected; runtime/browser validation remains separate |
 | [Motion accessibility audit](../../design/motion-accessibility-audit.md) | Reduced-motion, readable resting states, focus, controls, runtime budgets and manual validation | Checklist informed by source-inspected MIT-licensed audit project; heuristic limits documented |
 | [Code-generated audiovisual production](../../capabilities/code-generated-audiovisual-production.md) | Original procedural scenes, code-composed video, optional synthesized sound and media fallbacks | Capability design documented; tool/runtime execution and rendered output tests pending |
+| [Divyashrma18 visual systems](divyashrma18-visual-systems.md) | Procedural environments, point-cloud geometry, deformable WebGPU materials, frame-sequence narratives, product transitions and camera processing | Selected public source files inspected; no browser/render/performance validation; licences not verified |
+| [Procedural audio and audiovisual systems](procedural-audio-systems.md) | Web Audio synthesis, deterministic composition, offline export, shared timelines and audio-reactive visual systems | Selected source files and project trees inspected; no independent listening/render tests; licences noted where verified |
 
 ## Technical articles and platform documentation
 
