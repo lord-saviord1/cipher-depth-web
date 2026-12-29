@@ -166,4 +166,4 @@ Keep the visual intelligible without sound. Audio-reactive behaviour must have a
 
 ## Source studies
 
-See [procedural audio and audiovisual systems](../references/external/procedural-audio-systems.md) for source paths and evidence boundaries. Study architecture and DSP concepts; independently author Cipher Depth Web implementations and verify library licences before reuse.
+See [procedural audio and audiovisual systems](../references/external/procedural-audio-systems.md) for source paths and evidence boundaries. Apply [the procedural media validation matrix](../tests/procedural-media-validation.md) before calling a browser synth or export workflow validated. Study architecture and DSP concepts; independently author Cipher Depth Web implementations and verify library licences before reuse.
