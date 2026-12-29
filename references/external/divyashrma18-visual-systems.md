@@ -102,8 +102,8 @@
 - Exact locations: [Hero.jsx](https://github.com/divyashrma18/butterfly/blob/main/vite-project/src/components/Hero.jsx), [Butterflies.jsx](https://github.com/divyashrma18/butterfly/blob/main/vite-project/src/components/Butterflies.jsx), plus three JSON animation assets under vite-project/src/assets/.
 - Observed mechanism:
   - React components use Framer Motion and useInView to reveal content as sections enter view.
-  - Three bundled Lottie JSON assets provide animated butterfly visuals.
-  - Section content uses staggered child transitions.
+  - Three bundled Lottie JSON assets are rendered with lottie-react.
+  - useScroll/useTransform map scroll position to butterfly x/y/rotation/scale, while section content uses staggered child transitions.
 - Reusable lesson: use Lottie for authored complex vector motion when a custom renderer is unnecessary; gate decorative motion by viewport visibility.
 - Caution: inspect the Lottie payload size and pause/offscreen behaviour; do not assume a viewport observer alone covers reduced motion.
 
