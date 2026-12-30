@@ -1,3 +1,12 @@
+## Unreleased — Skill adoption and creative decision systems
+- Added a project-signal router that maps common project needs to the relevant playbooks, capabilities and decisions.
+- Added an evidence-backed adoption record that distinguishes file discovery, reading and actual application, including deliberate omissions.
+- Added explicit compact/full modes to project brief and art-direction templates without removing the full planning structure.
+- Expanded food-and-beverage guidance for photography-free sensory art direction, material behaviour, lighting, scale, heat and event-linked sound, with authored weak/strong diagnostic contrasts.
+- Added a renderer-comparison procedure for hero procedural visuals, including matched screenshots, fidelity criteria, fallback and an honest NOT RUN state when rendering is unavailable.
+- Added an event-coupled audiovisual pattern so visible interactions and sound counterparts share one event identity and timing model.
+- Added release tests for skill adoption, compact artefacts, renderer comparison and event-coupled audiovisual behaviour.
+
 # Changelog
 
 ## Unreleased — Cross-model visual and browser validation
