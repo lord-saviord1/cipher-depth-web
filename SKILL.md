@@ -22,8 +22,8 @@ Use core/autonomous-build-contract.md for autonomy boundaries and execution expe
 ## Mandatory operating rule
 
 Before writing website code, complete both required artefacts:
-1. A filled project brief using templates/project-brief.md.
-2. A filled art direction using templates/art-direction.md.
+1. A completed project brief using templates/project-brief.md in compact or full mode.
+2. A completed art direction using templates/art-direction.md in compact or full mode.
 
 Follow core/workflow.md as the one authoritative workflow. Interview the user on goal, audience, primary visitor action, visual direction/identity and required content/functionality whenever supplied information does not already answer them. Do not silently assume missing essentials. The user may waive questions or delegate a decision; record that in the brief.
 
