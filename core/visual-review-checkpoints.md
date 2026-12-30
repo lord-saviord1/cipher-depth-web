@@ -74,3 +74,8 @@ Use precise evidence labels:
 For any generated artifact, state whether it was opened and visually inspected. If the host can render it, inspect the rendered result before presenting it as a reviewed checkpoint. If it cannot, say so and do not claim visual quality was verified. For a running implementation, capture the actual viewport and inspect hierarchy, typography, crop, spacing, overflow, legibility and visible defects before asking the user to approve it.
 
 Do not substitute an uninspected generated sketch for the visual checkpoint required by the project. Do not call a direction approved when the user has not approved it.
+
+
+## Model-neutral visual evaluation
+
+The choice of AI model is a workflow decision, not a visual-quality guarantee. A model may be more useful for research, brainstorming, code analysis or implementation in a particular environment; treat these assignments as provisional and based on observed results. When comparing models, use equivalent briefs, assets, skill packages and browser conditions. Judge the actual rendered website using the visual scorecard and evidence protocol in [cross-model and cross-browser validation](../tests/cross-model-browser-validation.md). Do not reward source-code complexity, effect count or confident explanations in place of composition, typography, imagery, responsive quality and functional polish. A user's repeated experience with a model may guide the initial choice, but the rendered result remains the acceptance criterion.
