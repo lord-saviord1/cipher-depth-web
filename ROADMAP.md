@@ -10,6 +10,7 @@
 7. Maintain a traceable source ledger with repository URL, exact file path, evidence status, licence status and code-reuse status for every external reference.
 8. Run blind tests in fresh AI accounts with different tool and skill availability.
 9. Reconcile the external repository inventory against its full live paginated listing.
+10. Create genuine weak/strong visual example pairs from controlled browser-rendered fixtures, with source, viewport, screenshot and inspection evidence; do not present text diagnostics or generated concepts as browser screenshots.
 
 ## Research coverage snapshot
 - GitHub search surfaced 86 repositories; a cached profile snapshot showed 90. The complete live account total remains unverified.
