@@ -123,3 +123,14 @@ For each project, record:
 - [ ] A deterministic seed or reproducible event fixture exists when repeatable testing is needed.
 - [ ] Perceived alignment has been listened to on a named output device; source timestamps alone are not treated as proof.
 - [ ] The test record distinguishes source inspection, execution, listening and measured latency.
+
+
+## Renderer comparison checks
+
+- [ ] The visual target is described before choosing a renderer.
+- [ ] A comparison was performed when the procedural hero is central and renderer choice could materially affect fidelity.
+- [ ] Candidate prototypes use matched viewport, framing, palette and motion state.
+- [ ] Actual screenshots are captured and inspected when browser rendering is available.
+- [ ] Visual fidelity, responsive control, fallback/accessibility, complexity and measured performance are considered separately.
+- [ ] The simplest candidate that meets the target is selected; complexity is not rewarded by itself.
+- [ ] If actual rendering was unavailable, visual comparison is marked NOT RUN and no visual winner is claimed.
