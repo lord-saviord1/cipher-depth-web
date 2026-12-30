@@ -17,7 +17,7 @@ Use core/cross-niche-composition.md for the full selection, scoring and coherenc
 
 ## Industry and experience playbooks
 - fmcg-and-consumer-brand.md — consumer packaged goods, variants, pack storytelling and stockists.
-- food-and-beverage.md — appetite, menus, ingredients, provenance and ordering.
+- food-and-beverage.md — appetite, menus, ingredients, provenance and ordering, including material-led and photography-free sensory art direction.
 - fintech-and-banking.md — trust-first visual hierarchy, data clarity and financial-product states.
 - product-commerce-and-retail.md — discovery, product detail, comparison and checkout.
 - editorial-and-experimental.md — cultural, campaign, expressive and experimental sites.

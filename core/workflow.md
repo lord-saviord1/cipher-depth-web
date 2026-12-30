@@ -12,7 +12,7 @@ Complete this gate before project-specific discovery, research, creative directi
 4. Read the project brief and art-direction templates. Understand the required artefacts and completion criteria before interviewing or designing.
 5. Discover the host's actual tools, permissions and specialist-skill catalogue using available native mechanisms. Do not assume tools or skills from another account or provider.
 6. Open and read the instructions for each specialist skill that may materially help this project. Record whether it is installed, accessible, read and actually applied. A skill name in a catalogue is not evidence of use.
-7. Create a concise project-specific reading manifest after the initial brief is known. Map all files first; mark each relevant item as full read, partial read, filename-only, inaccessible or not relevant, with a short reason. Read selected relevant materials deeply before the stage that depends on them. Follow important internal dependencies. Do not read every reference in full by default.
+7. Create a concise project-specific reading manifest after the initial brief is known. Map all files first; mark each relevant item as full read, partial read, filename-only, inaccessible or not relevant, with a short reason. Read selected relevant materials deeply before the stage that depends on them. Follow important internal dependencies. Do not read every reference in full by default. Use the project-signal router in core/skill-orchestration.md. If the user explicitly requests a full package read, honour it when possible and record any access/context limit rather than silently switching to selective reading.
 8. Identify available implementation tools separately from skills, frameworks and recommendations. Record each as available-and-tested, available-untested, permission-required, setup-required, unavailable or unknown.
 9. Confirm readiness: the canonical process is understood, the relevant knowledge has been studied, required tools and limitations are known, and the next gate's prerequisites can be met.
 
@@ -74,7 +74,7 @@ Use core/creative-direction-engine.md to generate at least three materially diff
 
 Use core/knowledge-ingestion-and-curation.md to research relevant evidence across raw code, live websites, technical documentation, articles, papers, reports, component libraries and project examples. Inspect primary sources where possible; record exact locations, evidence level, compatibility, licence and limitations. Load relevant industry playbooks, visual playbooks, design mechanisms, references and technical recipes. Do not treat the project's industry as a boundary. Use core/cross-niche-composition.md to identify techniques from other niches when they serve a clear purpose.
 
-Complete templates/art-direction.md before code. When imagery or visual comparison materially helps, share a clearly labelled visual direction board or reference set before implementation. Include:
+Complete templates/art-direction.md in compact or full mode before code. Use full mode for substantial, multi-page, high-stakes or visually ambitious work. Compact mode is acceptable for a bounded one-page or small change when it captures the governing idea, composition, responsive behaviour, technical choices, fallback and exclusions. Record the selected mode. When imagery or visual comparison materially helps, share a clearly labelled visual direction board or reference set before implementation. Include:
 - one-sentence visual thesis;
 - experience category and intended emotional register;
 - palette, typography, image/art direction and composition;
@@ -104,7 +104,7 @@ If the user asked to build, do not stop at recommendations or a moodboard unless
 
 ## Gate 7 — Validate against explicit gates
 
-Share representative live screenshots or previews at first implementation, page-family completion, responsive/interaction review and final validation. Label viewport and evidence type. If feedback changes the direction, implement the changes and capture the affected area again. Follow core/visual-review-checkpoints.md.
+Share representative live screenshots or previews at first meaningful implementation, after a material visual/interaction change, at page-family completion where relevant, during responsive/interaction review and at final validation. Do not defer all visual evidence until the end when the user or task needs iterative visual judgement. Label viewport and evidence type. If feedback changes the direction, implement the changes and capture the affected area again. Follow core/visual-review-checkpoints.md.
 
 Use architecture/performance-budgets.md and tests/release-validation.md. Check the exact viewports and criteria relevant to the project. If a test cannot be run, mark it not run; never convert a target into a claim of success. Separate source review from rendered visual checks and functional browser tests.
 
@@ -115,6 +115,10 @@ Deliver the website or exact repository changes, how to run/deploy, what works, 
 ## Gate 9 — Capture learning
 
 Record project-specific discoveries separately from general rules. Include source/evidence, conditions, confidence and failure modes. Promote a technique to a reusable rule only after it works in more than one relevant context or has strong external evidence.
+
+## Required pre-implementation evidence
+
+Before code, the project record must contain: (1) the completed brief, (2) the completed art direction, (3) the project-specific reading manifest, (4) a selected capability/specialist matrix with relevant files read, and (5) an adoption record stating what will be applied and what is deliberately omitted. For small work these records may be concise; they may not be silently skipped. At delivery, update the adoption record with actual code locations and validation evidence.
 
 ## Stop conditions
 

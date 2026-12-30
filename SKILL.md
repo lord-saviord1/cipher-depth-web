@@ -22,12 +22,12 @@ Use core/autonomous-build-contract.md for autonomy boundaries and execution expe
 ## Mandatory operating rule
 
 Before writing website code, complete both required artefacts:
-1. A filled project brief using templates/project-brief.md.
-2. A filled art direction using templates/art-direction.md.
+1. A completed project brief using templates/project-brief.md in compact or full mode.
+2. A completed art direction using templates/art-direction.md in compact or full mode.
 
 Follow core/workflow.md as the one authoritative workflow. Interview the user on goal, audience, primary visitor action, visual direction/identity and required content/functionality whenever supplied information does not already answer them. Do not silently assume missing essentials. The user may waive questions or delegate a decision; record that in the brief.
 
-Do not start implementation while either artefact is incomplete. Ask only the next most useful missing question, not a long questionnaire. Obtain alignment before consequential, expensive, destructive or brand-defining decisions.
+Maintain the project-specific reading manifest and adoption record required by core/workflow.md. Do not start implementation while either artefact is incomplete or the required pre-implementation evidence is missing. Ask only the next most useful missing question, not a long questionnaire. Obtain alignment before consequential, expensive, destructive or brand-defining decisions.
 
 ## Mandatory skill orientation and readiness
 
@@ -69,7 +69,7 @@ When using an external reference, identify it in the project brief or research n
 
 Read core/workflow.md first; it is the single source of truth. Then use:
 - core/autonomous-build-contract.md for interview behaviour, autonomy boundaries and end-to-end execution.
-- core/skill-orchestration.md for mandatory skill orientation, specialist discovery, capability selection and coordination.
+- core/skill-orchestration.md for mandatory skill orientation, specialist discovery, capability selection and coordination, including project-signal routing and evidence-backed adoption records.
 - core/creative-direction-engine.md to generate, compare and develop distinctive creative territories before technical selection.
 - core/cross-niche-composition.md to combine techniques across industries and disciplines.
 - core/project-pattern-learning.md to inspect user-owned prior work and extract adaptable mechanisms without cloning it.

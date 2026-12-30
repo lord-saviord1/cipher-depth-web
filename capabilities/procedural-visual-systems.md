@@ -239,3 +239,38 @@ Prefer explicit typed data contracts between layers. Avoid mixing DOM selection,
 ## Source studies
 
 See [Divyashrma18 visual systems](../references/external/divyashrma18-visual-systems.md) for exact repository paths, source observations, evidence status and licence caveats. Apply [the procedural media validation matrix](../tests/procedural-media-validation.md) before promoting a new implementation to validated. The source studies inform the mechanisms in this module; they are not code templates and their visual identities must not be copied.
+
+
+## Renderer comparison for hero visuals
+
+A hero surface or environment can define the entire visual identity. Do not select a renderer only because it is familiar or easy to write. Also do not escalate to WebGL merely to demonstrate technical range.
+
+### When to compare
+
+Prototype at least two plausible approaches when all are true:
+- the procedural visual is a primary focal point or repeated brand motif;
+- surface fidelity, lighting, deformation, transparency, depth or visual richness materially affects the concept; and
+- the alternatives are feasible in the available environment.
+
+For a simple flat illustration or bounded 2D motion, a reasoned CSS/SVG/Canvas choice is enough. For a critical hero surface, a useful comparison might be Canvas 2D versus a small fragment shader, or CSS/SVG versus Canvas where layering and texture matter.
+
+### Comparison procedure
+
+1. Write a visual target in observable terms: silhouette, material response, highlight shape, motion character, depth, texture scale and required interaction.
+2. Build a small representative prototype in each candidate renderer. Match viewport, framing, palette, lighting intent and motion state so the comparison is fair.
+3. Capture actual rendered screenshots at the same desktop and mobile dimensions. Label prototypes and viewports. If browser rendering is unavailable, compare source/technical feasibility only and mark visual comparison **NOT RUN**.
+4. Score each candidate from 0–4 for visual fidelity to target, responsive control, interaction needs, accessibility/fallback, implementation complexity and measured performance. Do not let code novelty substitute for the rendered result.
+5. Select the simplest renderer that meets the visual target. If the more complex renderer wins only marginally, prefer the simpler option.
+6. Record the chosen renderer, rejected alternative, evidence, trade-off and fallback in the art direction/adoption record.
+
+### Surface-specific checks
+
+For liquid, glass, enamel, metal, steam or other material-led surfaces, assess whether the renderer can produce the needed:
+- silhouette and edge definition;
+- coherent key/fill reflections and contact shadows;
+- roughness or highlight spread;
+- translucency/refraction only when visually necessary;
+- motion that follows the material rather than arbitrary noise;
+- stable mobile crop and legibility over/around the surface.
+
+A shader is justified when its view-dependent lighting, distortion, layered fields or per-pixel material response materially improves the target. It is not justified merely because the surface is called liquid. Keep the Canvas/CSS/SVG or static still fallback useful and test shader compilation/context-loss failure where applicable.

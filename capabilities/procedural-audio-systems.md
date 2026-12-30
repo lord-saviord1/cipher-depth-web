@@ -167,3 +167,45 @@ Keep the visual intelligible without sound. Audio-reactive behaviour must have a
 ## Source studies
 
 See [procedural audio and audiovisual systems](../references/external/procedural-audio-systems.md) for source paths and evidence boundaries. Apply [the procedural media validation matrix](../tests/procedural-media-validation.md) before calling a browser synth or export workflow validated. Study architecture and DSP concepts; independently author Cipher Depth Web implementations and verify library licences before reuse.
+
+
+## Event-coupled audiovisual interaction
+
+When a visible interaction has a sound counterpart, model it as one authored event rather than two loosely related random systems.
+
+### Event contract
+
+Give each event a stable name or ID and define:
+- trigger and state preconditions;
+- visual response (position, scale, intensity, duration and easing);
+- audio response (voice/sample, envelope, gain range, duration and variation);
+- shared event time or timeline position;
+- deterministic seed/variation where reproducibility matters;
+- cooldown/polyphony limit;
+- behaviour when sound is muted, unavailable or not yet enabled.
+
+Example event record (illustrative schema, not a required library):
+
+~~~js
+const event = {
+  id: "bubble-pop",
+  at: audioContext.currentTime,
+  seed: 1847,
+  visual: { x: 0.62, y: 0.41, radius: 0.018, duration: 260 },
+  audio: { voice: "soft-pop", gain: 0.12, duration: 90 }
+};
+~~~
+
+The visual and audio layers consume the same event identity and timing. Do not independently randomise visible bubbles and sound pops and then imply they correspond.
+
+### Browser interaction pattern
+
+- Trigger both responses from the same user/system event handler or shared event queue.
+- If audio has not been enabled by a user gesture, show the visual response without sound; do not delay or suppress the interaction.
+- If sound is muted, keep the visual event unchanged.
+- Use AudioContext scheduling for the sound onset; use a shared monotonic/timeline timestamp for visual scheduling and account for the audio clock offset where tight sync matters.
+- Bound event density and avoid stacking transients into harsh or clipped output.
+- Make deterministic seeds available for reproducible visual review and tests.
+- Test perceived alignment by listening to the rendered interaction, not merely by checking timestamps in source.
+
+This pattern is appropriate for a bubble burst, stir, pour, tap, chime, product click or other meaningful event. It is not a reason to add sound to every animation.
