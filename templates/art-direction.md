@@ -2,6 +2,19 @@
 
 > Complete after the project brief and before writing website code. Choose and record **compact** or **full** mode. Compact mode is for bounded one-page work or small changes; it must still state the visual thesis, experience character, hero/page composition, visual grammar, responsive recomposition, technical approach/fallback and deliberate exclusions. Full mode completes all applicable sections below and is required for substantial, multi-page, high-stakes or ambitious creative work. Use core/creative-direction-engine.md to generate and compare materially different territories whenever the workflow says concept exploration is warranted.
 
+### Compact mode worksheet
+- Mode: compact / full
+- Visual thesis and why it belongs to this brand:
+- Hero and first-screen composition:
+- Main visual grammar (type, colour, material, light, depth and imagery):
+- Primary interaction and its feedback:
+- Desktop-to-mobile recomposition:
+- Renderer/dependency choice and why it is sufficient:
+- Static/reduced-motion/mobile fallback:
+- Deliberately omitted effects and why:
+
+Use the full sections below for deeper work or when any of these decisions needs more detail.
+
 ## Visual thesis
 One sentence describing the governing visual idea and why it belongs to this project.
 
