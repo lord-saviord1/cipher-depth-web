@@ -76,6 +76,7 @@ The extracted folder must have `SKILL.md` at its root so a supported host can id
 - `tests/fresh-account-blind-test.md`
 - `tests/release-validation.md`
 - `tests/procedural-media-validation.md`
+- `tests/cross-model-browser-validation.md`
 - `visual-playbooks/README.md`
 - `visual-playbooks/depth-and-layering.md`
 - `visual-playbooks/editorial-and-experimental.md`
