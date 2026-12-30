@@ -1,6 +1,6 @@
 # Art Direction
 
-> Complete after the project brief and before writing website code. Use core/creative-direction-engine.md to generate and compare territories before selecting one.
+> Complete after the project brief and before writing website code. Choose and record **compact** or **full** mode. Compact mode is for bounded one-page work or small changes; it must still state the visual thesis, experience character, hero/page composition, visual grammar, responsive recomposition, technical approach/fallback and deliberate exclusions. Full mode completes all applicable sections below and is required for substantial, multi-page, high-stakes or ambitious creative work. Use core/creative-direction-engine.md to generate and compare materially different territories whenever the workflow says concept exploration is warranted.
 
 ## Visual thesis
 One sentence describing the governing visual idea and why it belongs to this project.
