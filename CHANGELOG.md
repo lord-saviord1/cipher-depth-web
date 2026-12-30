@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Cross-model visual and browser validation
+- Added a repeatable protocol for comparing fresh AI accounts using equivalent briefs, skill packages, browser conditions and actual rendered evidence.
+- Separated research, implementation, visual quality and runtime evidence so model reputation and code complexity cannot substitute for a strong rendered result.
+- Added desktop/mobile browser checks and specific procedural visual, audio and audiovisual acceptance gates.
+- Synchronized the portable packaging workflow with the procedural visual/audio modules, source ledgers and validation tests.
+
+
 ## Unreleased — Procedural visual and audio systems research
 - Added a procedural visual systems capability for view-dependent environment shaders, seeded parametric point geometry, deformable/translucent materials, precomputed contour reveals, progressive frame-sequence storytelling, state-driven product transitions and camera/image processing.
 - Added a procedural audio systems capability for modular Web Audio graphs, layered synthesis, deterministic composition, OfflineAudioContext export, audio-reactive features and synchronized audiovisual timelines.
