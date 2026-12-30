@@ -69,7 +69,7 @@ When using an external reference, identify it in the project brief or research n
 
 Read core/workflow.md first; it is the single source of truth. Then use:
 - core/autonomous-build-contract.md for interview behaviour, autonomy boundaries and end-to-end execution.
-- core/skill-orchestration.md for mandatory skill orientation, specialist discovery, capability selection and coordination.
+- core/skill-orchestration.md for mandatory skill orientation, specialist discovery, capability selection and coordination, including project-signal routing and evidence-backed adoption records.
 - core/creative-direction-engine.md to generate, compare and develop distinctive creative territories before technical selection.
 - core/cross-niche-composition.md to combine techniques across industries and disciplines.
 - core/project-pattern-learning.md to inspect user-owned prior work and extract adaptable mechanisms without cloning it.
