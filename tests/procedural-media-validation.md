@@ -111,3 +111,15 @@ For each project, record:
 - Screenshot, recording or audio evidence location.
 - Defects found and fixes made.
 - Final evidence state: source inspected, built, rendered, executed, measured or validated.
+
+
+## Event-coupled audiovisual checks
+
+- [ ] A visible event and its sound counterpart share one event ID or authored cue.
+- [ ] Visual and audio responses use the same event trigger and a documented timing relationship.
+- [ ] Independent random systems are not presented as synchronized counterparts.
+- [ ] The visual event still occurs when audio is muted, unavailable or not user-enabled.
+- [ ] Event density, cooldown and audio polyphony are bounded.
+- [ ] A deterministic seed or reproducible event fixture exists when repeatable testing is needed.
+- [ ] Perceived alignment has been listened to on a named output device; source timestamps alone are not treated as proof.
+- [ ] The test record distinguishes source inspection, execution, listening and measured latency.
