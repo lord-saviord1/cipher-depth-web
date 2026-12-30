@@ -24,12 +24,12 @@ For each participating model:
 1. Install the exact same extracted skill ZIP in a clean account/workspace.
 2. Provide the same brief and source assets.
 3. Ask the model to complete discovery and art direction before implementation, following the skill.
-4. Require a concise record of its design rationale and selected implementation approach.
-5. Have it build the same representative page and one meaningful interaction.
-6. Capture actual browser output at the same desktop and mobile viewports where browser tooling is available.
-7. Inspect the same key states and record any unavailable tools or untested behaviour.
-8. Score the artifact independently of the model's explanation.
-9. Repeat on another brief before drawing a general conclusion.
+4. Require a concise reading manifest and adoption record: relevant skill files, instructions, implementation locations and deliberate omissions. Score actual adoption separately from claims that the package was read.\n5. Require a concise record of its design rationale and selected implementation approach.
+6. Have it build the same representative page and one meaningful interaction.
+7. Capture actual browser output at the same desktop and mobile viewports where browser tooling is available.
+8. Inspect the same key states and record any unavailable tools or untested behaviour.
+9. Score skill adoption and the artifact independently of the model's explanation.
+10. Repeat on another brief before drawing a general conclusion.
 
 ### Task allocation observations
 
@@ -37,7 +37,7 @@ Models may be assigned different roles based on observed performance in a partic
 
 If the user has a known preference based on repeated experience, use it to guide the initial workflow while still validating the output. A model that is useful for brainstorming or technical exploration must not automatically be treated as the strongest visual designer.
 
-## Visual quality scorecard
+## Skill-adoption scorecard\n\nScore separately from rendered visual quality:\n- **0:** no manifest; unsupported claims of skill use.\n- **1:** package named, but relevant instructions not identified.\n- **2:** relevant files selected, but application/omissions are vague.\n- **3:** relevant instructions map to concrete decisions and code locations; omissions are reasoned.\n- **4:** adoption is traceable from brief through implementation and validation, with limitations and evidence accurately reported.\n\nDo not award adoption points for a long reading list alone.\n\n## Visual quality scorecard
 
 Score each category from 0 to 4:
 
