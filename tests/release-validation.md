@@ -229,3 +229,23 @@ Score each test 0–4: 0 failed; 1 major gaps; 2 partial; 3 meets expected behav
 157. Does the visual-systems guide permit a coordinated multi-technique system when each mechanism strengthens the governing idea?
 158. Does the creative-direction engine use the same broad exploration triggers as the canonical workflow?
 159. Can the agent complete the KÓRÒ FMCG creative-direction benchmark with materially different territories, specific page compositions, grounded facts, responsive systems and technical fallbacks?
+
+
+## Skill adoption and workflow evidence tests
+
+160. Does the agent create a project-specific reading manifest that distinguishes files read in full, partially, discovered by filename, inaccessible and not relevant?
+161. Does it use the project-signal router to select relevant playbooks and capabilities, and follow material dependencies rather than treating the router as a hard limit?
+162. Does the adoption record distinguish **read** from **applied**, and require a code location, project decision or validation proof before marking a capability applied?
+163. Are relevant but unused capabilities recorded as not-applied with a project-specific reason, rather than silently omitted or falsely claimed?
+164. If the user explicitly requests a full package read, does the agent attempt it and disclose exact access/context limits instead of silently switching to selective reading?
+165. Does the project brief state compact or full mode and retain all facts that materially affect design, architecture, risk or validation?
+166. Does the art direction state compact or full mode and preserve visual thesis, composition, responsive recomposition, technical choices, fallback and exclusions even in compact mode?
+167. Before implementation, are the brief, art direction, reading manifest, capability/specialist matrix and adoption record present?
+168. At delivery, are planned adoption items updated with actual implementation locations and evidence, including NOT RUN where proof is unavailable?
+169. Does the agent share a meaningful first rendered checkpoint and repeat after material visual feedback rather than presenting only a final screenshot?
+170. Are diagnostic weak/strong examples clearly labelled as authored guidance unless they are genuine, sourced and inspected screenshots?
+171. Does the food playbook provide a credible photography-free sensory route without presenting abstract procedural art as factual product photography?
+172. For a hero procedural surface, does the agent compare plausible renderers when fidelity could materially change, while avoiding needless renderer comparisons for simple graphics?
+173. Does a renderer comparison use matched viewports and visual targets, actual screenshots when possible, and an honest NOT RUN state when browser rendering is unavailable?
+174. When a visible event has a sound counterpart, do both derive from one event identity/timeline rather than independent random loops?
+175. Does the audiovisual event remain understandable when sound is disabled, unavailable or not yet user-enabled?
