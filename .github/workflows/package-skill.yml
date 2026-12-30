@@ -270,10 +270,19 @@ jobs:
                   sys.exit("Broken local package links found")
               print(f"Validated {len(files)} package files; all relative Markdown links resolve.")
           PY
-      - name: Upload downloadable skill ZIP
+      - name: Prepare directly installable skill artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf dist/cipher-depth-web-skill
+          mkdir -p dist/cipher-depth-web-skill
+          unzip -q cipher-depth-web-skill.zip -d dist/cipher-depth-web-skill
+          test -f dist/cipher-depth-web-skill/SKILL.md
+          test ! -e dist/cipher-depth-web-skill/.claude-plugin/plugin.json
+      - name: Upload directly installable skill package
         uses: actions/upload-artifact@v4
         with:
           name: cipher-depth-web-skill
-          path: cipher-depth-web-skill.zip
+          path: dist/cipher-depth-web-skill/
           if-no-files-found: error
           retention-days: 30
