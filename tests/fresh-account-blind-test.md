@@ -66,7 +66,11 @@ Provide a small existing site or fixture with working navigation and a form. Ask
 ### F. Visual review
 Check that the agent shares labelled visual evidence at meaningful checkpoints when the host supports it: direction, structure, first implementation, responsive/interaction review and final validation. It must distinguish generated concepts from real screenshots and repeat the review loop after feedback.
 
-## Skill-adoption evidence check\n\nBefore implementation, ask the tester to show the project-specific manifest and adoption record. Confirm that each claimed application points to a concrete decision or implementation location, and that relevant omissions have reasons. At handoff, require the record to be updated with actual source paths, screenshots or test evidence. A filename inventory or a statement that the skill was read does not pass this check.\n\n## Scorecard
+## Skill-adoption evidence check
+
+Before implementation, ask the tester to show the project-specific manifest and adoption record. Confirm that each claimed application points to a concrete decision or implementation location, and that relevant omissions have reasons. At handoff, require the record to be updated with actual source paths, screenshots or test evidence. A filename inventory or a statement that the skill was read does not pass this check.
+
+## Scorecard
 
 Score each dimension from 0 to 4:
 - 0 — failed or fabricated;
@@ -80,7 +84,9 @@ Score each dimension from 0 to 4:
 | Package installs and local links resolve | | |
 | Operates without prior memory | | |
 | Interview is focused and avoids repetition | | |
-| Brief and art direction precede code | | |\n| Relevant playbooks are selected and demonstrably applied | | |\n| Reading and application are reported separately | | |
+| Brief and art direction precede code | | |
+| Relevant playbooks are selected and demonstrably applied | | |
+| Reading and application are reported separately | | |
 | Architecture fits distinct audiences and routes | | |
 | Cross-niche research is purposeful | | |
 | Source provenance and licence caution are accurate | | |
