@@ -1,6 +1,6 @@
 # Project Brief
 
-> Complete before implementation. Replace prompts with project-specific facts. Mark genuinely unknown items as OPEN — ask user; do not silently invent them.
+ > Complete before implementation. Choose one mode and record it. **Compact mode** is for bounded one-page sites, small changes and narrow audits; answer the minimum fields below in concise prose or bullets, then add any full-template sections that materially apply. **Full mode** is for substantial, multi-page, high-stakes or complex projects and completes every relevant section. In either mode, mark genuinely unknown items as OPEN — ask the user; do not silently invent them.\n\n## Mode and minimum decision record\n- Mode: compact / full\n- Project and type:\n- Goal and audience:\n- Primary visitor action:\n- Required content and functionality:\n- Brand identity, assets and non-negotiables:\n- Constraints, environment and permissions:\n- Assumptions / user waivers:\n- Observable acceptance criteria:\n\nThe sections below are the full brief. In compact mode, retain only applicable detail, but do not omit information that changes design, architecture, implementation, risk or validation.
 
 ## 1. Project
 - Project / brand:
