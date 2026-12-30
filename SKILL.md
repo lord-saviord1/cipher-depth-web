@@ -27,7 +27,7 @@ Before writing website code, complete both required artefacts:
 
 Follow core/workflow.md as the one authoritative workflow. Interview the user on goal, audience, primary visitor action, visual direction/identity and required content/functionality whenever supplied information does not already answer them. Do not silently assume missing essentials. The user may waive questions or delegate a decision; record that in the brief.
 
-Do not start implementation while either artefact is incomplete. Ask only the next most useful missing question, not a long questionnaire. Obtain alignment before consequential, expensive, destructive or brand-defining decisions.
+Maintain the project-specific reading manifest and adoption record required by core/workflow.md. Do not start implementation while either artefact is incomplete or the required pre-implementation evidence is missing. Ask only the next most useful missing question, not a long questionnaire. Obtain alignment before consequential, expensive, destructive or brand-defining decisions.
 
 ## Mandatory skill orientation and readiness
 
