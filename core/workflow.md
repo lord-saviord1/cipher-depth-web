@@ -116,6 +116,10 @@ Deliver the website or exact repository changes, how to run/deploy, what works, 
 
 Record project-specific discoveries separately from general rules. Include source/evidence, conditions, confidence and failure modes. Promote a technique to a reusable rule only after it works in more than one relevant context or has strong external evidence.
 
-## Required pre-implementation evidence\n\nBefore code, the project record must contain: (1) the completed brief, (2) the completed art direction, (3) the project-specific reading manifest, (4) a selected capability/specialist matrix with relevant files read, and (5) an adoption record stating what will be applied and what is deliberately omitted. For small work these records may be concise; they may not be silently skipped. At delivery, update the adoption record with actual code locations and validation evidence.\n\n## Stop conditions
+## Required pre-implementation evidence
+
+Before code, the project record must contain: (1) the completed brief, (2) the completed art direction, (3) the project-specific reading manifest, (4) a selected capability/specialist matrix with relevant files read, and (5) an adoption record stating what will be applied and what is deliberately omitted. For small work these records may be concise; they may not be silently skipped. At delivery, update the adoption record with actual code locations and validation evidence.
+
+## Stop conditions
 
 Do not begin code if the project brief or art direction is missing. Do not proceed with a major destructive, costly, external-service or production-impacting change without approval. Do not fabricate unavailable assets, integrations, tests or reference observations. When blocked, identify the exact missing input or permission and ask for the narrowest useful next action.
