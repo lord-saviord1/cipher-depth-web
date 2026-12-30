@@ -104,7 +104,7 @@ If the user asked to build, do not stop at recommendations or a moodboard unless
 
 ## Gate 7 — Validate against explicit gates
 
-Share representative live screenshots or previews at first implementation, page-family completion, responsive/interaction review and final validation. Label viewport and evidence type. If feedback changes the direction, implement the changes and capture the affected area again. Follow core/visual-review-checkpoints.md.
+Share representative live screenshots or previews at first meaningful implementation, after a material visual/interaction change, at page-family completion where relevant, during responsive/interaction review and at final validation. Do not defer all visual evidence until the end when the user or task needs iterative visual judgement. Label viewport and evidence type. If feedback changes the direction, implement the changes and capture the affected area again. Follow core/visual-review-checkpoints.md.
 
 Use architecture/performance-budgets.md and tests/release-validation.md. Check the exact viewports and criteria relevant to the project. If a test cannot be run, mark it not run; never convert a target into a claim of success. Separate source review from rendered visual checks and functional browser tests.
 
