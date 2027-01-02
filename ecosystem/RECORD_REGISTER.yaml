@@ -1,0 +1,90 @@
+schema_version: "0.1"
+last_reconciled: "2027-01-02"
+
+# This register distinguishes knowledge discussed in conversation from files
+# physically present in this repository. "conversation-drafted" is not a
+# canonical package status and must not be mistaken for an imported file.
+records:
+  - id: project.tag
+    title: TAG project case study
+    package: creative-knowledge-base
+    state: conversation-drafted
+    evidence: [source-observed]
+    note: Source research exists in conversation context; canonical file import pending.
+
+  - id: project.razzl
+    title: Razzl project case study
+    package: creative-knowledge-base
+    state: conversation-drafted
+    evidence: [source-observed]
+    note: Source research exists in conversation context; canonical file import pending.
+
+  - id: project.jochebeds-touch
+    title: Jochebed's Touch project case study
+    package: creative-knowledge-base
+    state: conversation-drafted
+    evidence: [source-observed]
+    note: Source research exists in conversation context; canonical file import pending.
+
+  - id: project.ziwaya
+    title: Ziwaya project case study
+    package: creative-knowledge-base
+    state: conversation-drafted
+    evidence: [source-observed]
+    note: User-supplied HTML source inspected; runtime behaviour not established.
+
+  - id: experiment.v1-v5
+    title: Cipher Depth Web V1-V5 experiment
+    package: creative-knowledge-base
+    state: conversation-drafted
+    evidence: [user-assessed, source-observed, inferred]
+    note: Version comparisons are not independent browser-rendered visual validation.
+
+  - id: experiment.ikoko
+    title: Ikoko creative-direction experiment
+    package: creative-knowledge-base
+    state: conversation-drafted
+    evidence: [user-assessed, inferred]
+    note: Agent internal reasoning is not directly observable.
+
+  - id: capability.product-asset-reconstruction
+    title: Product asset reconstruction
+    package: capability-library
+    state: specified-in-conversation
+    maturity: specified
+    evidence: [source-observed]
+
+  - id: capability.persistent-3d-stage
+    title: Persistent 3D product stage
+    package: capability-library
+    state: specified-in-conversation
+    maturity: specified
+    evidence: [source-observed]
+
+  - id: capability.gpu-atmospheric-simulation
+    title: GPU atmospheric simulation
+    package: capability-library
+    state: specified-in-conversation
+    maturity: specified
+    evidence: [source-observed]
+
+  - id: composition.product-led-spatial-storytelling
+    title: Product-led spatial storytelling
+    package: creative-knowledge-base
+    state: specified-in-conversation
+    maturity: concept
+    evidence: [source-observed, inferred]
+
+  - id: system.retrieval-intelligence
+    title: Retrieval and Intelligence Layer
+    package: retrieval-engine
+    state: architecture-specified
+    maturity: concept
+    evidence: [inferred]
+
+  - id: system.continuity-recovery
+    title: Continuity and Recovery System
+    package: project-control
+    state: architecture-specified
+    maturity: concept
+    evidence: [inferred]
