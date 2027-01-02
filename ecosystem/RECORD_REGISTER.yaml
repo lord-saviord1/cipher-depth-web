@@ -88,3 +88,21 @@ records:
     state: architecture-specified
     maturity: concept
     evidence: [inferred]
+  - id: system.learning-evolution
+    title: Learning and Evolution Engine
+    package: learning-system
+    state: architecture-specified
+    maturity: concept
+    evidence: [inferred]
+
+  - id: governance.evidence-maturity
+    title: Evidence and Capability Maturity Governance
+    package: project-control
+    state: specified-in-repository
+    evidence: [inferred]
+
+  - id: governance.github-automation
+    title: GitHub Automation and Release Governance
+    package: project-control
+    state: architecture-specified
+    evidence: [inferred]
