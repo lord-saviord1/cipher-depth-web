@@ -50,6 +50,7 @@ Core principle: **clean trust structure + expressive techniques chosen for the p
 - Capability taxonomy and maturity model: specified.
 - Capability composition and resource ownership: specified.
 - Retrieval architecture: specified in design; implementation not started.
+- Learning and Evolution Engine: initial architecture specified; implementation not started.
 - Continuity and recovery: initial specification staged in this branch.
 - GitHub Actions: designed, not implemented.
 
